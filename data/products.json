@@ -25,12 +25,12 @@
     "stockLevel": 25
   },
   "brandImages": {
-    "Breeze": "images/brands/breeze.png",
+    "Breeze": "images/brands/breeze.jpg",
     "Kraze": "images/brands/kraze.webp",
     "Flavour Beast": "images/brands/flavour-beast.webp",
     "disposables:Flavour Beast": "images/brands/disposables-flavour-beast.webp",
     "Elf Bar": "images/brands/elf-bar.jpg",
-    "Drip'n": "images/brands/dripn.jpg",
+    "Drip'n": "images/brands/dripn.png",
     "Orbito": "images/brands/orbito.webp",
     "Oxbar": "images/brands/oxbar.png",
     "Marz": "images/brands/marz.png",

@@ -215,7 +215,8 @@
         const onErrorAttr = realSrc
             ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
             : '';
-        return `<div class="${boxClass}">
+        const juiceClass = product && product.category === 'juice' ? ' cv-img-juice' : '';
+        return `<div class="${boxClass}${juiceClass}">
             <img src="${escapeHtml(src)}" alt="${escapeHtml(product.name || '')}" loading="lazy"${onErrorAttr}>
         </div>`;
     }
@@ -232,7 +233,8 @@
             const onErrorAttr = customSrc !== placeholderSrc
                 ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
                 : '';
-            imgHtml = `<div class="cv-brand-img-box mb-3">
+            const juiceClass = imageCategory === 'juice' ? ' cv-img-juice' : '';
+            imgHtml = `<div class="cv-brand-img-box${juiceClass} mb-3">
                     <img src="${escapeHtml(customSrc)}" alt="${escapeHtml(displayLabel)}"${onErrorAttr}>
                </div>`;
         }
@@ -720,59 +722,74 @@
             .join('');
 
         headerEl.innerHTML = `
-            <!-- Desktop Top Bar -->
-            <div class="row pt-2 pb-2 d-none d-lg-flex pl-3 pr-3 no-gutters bg-black text-light align-items-center" style="border-bottom: 1px solid #1f2937;">
-                <div class="col-12 col-lg-3 my-auto">
-                    <a class="navbar-brand" href="index.html">
+            <!-- Desktop Unified Header (Logo spans full height of Search + Nav rows) -->
+            <div class="row d-none d-lg-flex no-gutters bg-black text-light align-items-stretch" style="border-bottom: 2px solid #10b981;">
+                <div class="col-lg-3 d-flex align-items-center pl-4 pr-2 py-2" style="border-right: 1px solid #1f2937;">
+                    <a class="navbar-brand py-0 m-0 d-flex align-items-center w-100" href="index.html">
                         <div class="d-inline-flex align-items-center logo-container">
-                            <div class="logo-icon-box mr-3">
-                                <i class="fa-solid fa-cloud text-success fa-2x"></i>
+                            <div class="logo-icon-box logo-icon-box-lg mr-3">
+                                <i class="fa-solid fa-cloud text-success" style="font-size: 3.2rem;"></i>
                             </div>
-                            <span class="logo-main-text font-weight-bold text-white text-uppercase" style="letter-spacing: -0.5px; font-size: 2rem; line-height: 1;">
-                                Thames<span style="color: #d4f039;">Vape</span>
+                            <span class="logo-main-text logo-stacked-text text-white" style="font-size: 2.55rem;">
+                                <span style="letter-spacing: 0.5px;">Thames</span>
+                                <span style="color: #d4f039; letter-spacing: 4.5px;">Vape</span>
                             </span>
                         </div>
                     </a>
                 </div>
 
-                <div class="col-12 col-lg-5 my-auto">
-                    <form class="form-inline w-100 my-lg-2 js-search-form" action="products.html" method="GET">
-                        <div class="input-group w-100 align-items-center">
-                            <input class="form-control rounded-0" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products, brands, flavours..." aria-label="Search">
-                            <div class="input-group-append">
-                                <button class="form-control rounded-0 btn btn-warning border border-dark my-0 font-weight-bold" type="submit">Search</button>
-                            </div>
+                <div class="col-lg-9 d-flex flex-column justify-content-between">
+                    <div class="row no-gutters align-items-center px-3 pt-2 pb-2" style="border-bottom: 1px solid #1f2937;">
+                        <div class="col-lg-7 my-auto">
+                            <form class="form-inline w-100 my-1 js-search-form" action="products.html" method="GET">
+                                <div class="input-group w-100 align-items-center">
+                                    <input class="form-control rounded-0" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products, brands, flavours..." aria-label="Search">
+                                    <div class="input-group-append">
+                                        <button class="form-control rounded-0 btn btn-warning border border-dark my-0 font-weight-bold" type="submit">Search</button>
+                                    </div>
+                                </div>
+                            </form>
                         </div>
-                    </form>
+
+                        <nav class="col-lg-5 my-auto">
+                            <ul class="list-inline list-unstyled text-right my-auto d-flex justify-content-end align-items-center">
+                                <li class="list-inline-item mr-4">
+                                    <a class="nav-link text-light py-1" href="orders.html" aria-label="Order Tracking">
+                                        <div class="text-center">
+                                            <i class="fa-solid fa-box fa-lg"></i>
+                                        </div>
+                                        <p class="my-0 small font-weight-bold">Orders</p>
+                                    </a>
+                                </li>
+
+                                <li class="list-inline-item">
+                                    <a href="cart.html" class="nav-link py-1 text-light js-header-cart-link" aria-label="View your cart and review your order before purchase">
+                                        <div class="text-center position-relative">
+                                            <i class="fa-solid fa-cart-shopping fa-lg"></i>
+                                            <span class="cart-counter badge badge-warning badge-pill text-dark d-none js-cart-badge">0</span>
+                                        </div>
+                                        <p class="my-0 small js-cart-total-label">Cart</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <nav class="navbar navbar-expand-lg bg-black text-light px-3 py-1">
+                        <ul class="navbar-nav text-center text-light font-weight-bold align-items-center">
+                            ${navCategoriesHtml}
+                            <li class="nav-item">
+                                <a class="nav-link mx-2 ${isAllProductsActive ? 'text-success font-weight-bold' : 'text-white'}" href="products.html?view=all">All Products</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link text-muted mx-2" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
                 </div>
-
-                <nav class="col-12 col-lg-4 my-auto">
-                    <ul class="list-inline list-unstyled text-right my-auto d-flex justify-content-end align-items-center">
-                        <li class="list-inline-item mr-4">
-                            <a class="nav-link text-light py-1" href="orders.html" aria-label="Order Tracking">
-                                <div class="text-center">
-                                    <i class="fa-solid fa-box fa-lg"></i>
-                                </div>
-                                <p class="my-0 small font-weight-bold">Orders</p>
-                            </a>
-                        </li>
-
-                        <li class="list-inline-item">
-                            <a href="cart.html" class="nav-link py-1 text-light js-header-cart-link" aria-label="View your cart and review your order before purchase">
-                                <div class="text-center position-relative">
-                                    <i class="fa-solid fa-cart-shopping fa-lg"></i>
-                                    <span class="cart-counter badge badge-warning badge-pill text-dark d-none js-cart-badge">0</span>
-                                </div>
-                                <p class="my-0 small js-cart-total-label">Cart</p>
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
             </div>
 
-            <!-- Main Navigation Bar -->
-            <nav class="navbar navbar-expand-lg bg-black text-light px-0" style="border-bottom: 2px solid #10b981;">
-                <div class="row mx-auto w-100 d-lg-none py-2">
+            <!-- Mobile Navigation Bar -->
+            <nav class="navbar navbar-expand-lg d-lg-none bg-black text-light px-0" style="border-bottom: 2px solid #10b981;">
+                <div class="row mx-auto w-100 py-2">
                     <div class="col-3 my-auto d-flex justify-content-start">
                         <button class="navbar-toggler p-2 border border-secondary" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="fa-solid fa-bars fa-lg text-light"></span>
@@ -780,13 +797,14 @@
                     </div>
 
                     <div class="col-6 my-auto text-center">
-                        <a class="navbar-brand m-0" href="index.html">
+                        <a class="navbar-brand py-0 m-0" href="index.html">
                             <div class="d-inline-flex align-items-center logo-container">
                                 <div class="logo-icon-box logo-icon-box-sm mr-2">
-                                    <i class="fa-solid fa-cloud text-success fa-xl"></i>
+                                    <i class="fa-solid fa-cloud text-success" style="font-size: 1.8rem;"></i>
                                 </div>
-                                <span class="logo-main-text font-weight-bold text-white text-uppercase" style="letter-spacing: -0.5px; font-size: 1.45rem; line-height: 1;">
-                                    Thames<span style="color: #d4f039;">Vape</span>
+                                <span class="logo-main-text logo-stacked-text text-white" style="font-size: 1.4rem;">
+                                    <span style="letter-spacing: 0.4px;">Thames</span>
+                                    <span style="color: #d4f039; letter-spacing: 2.5px;">Vape</span>
                                 </span>
                             </div>
                         </a>
@@ -899,10 +917,11 @@
                     <div class="d-flex align-items-center mb-3">
                         <div class="d-inline-flex align-items-center logo-container">
                             <div class="logo-icon-box mr-3">
-                                <i class="fa-solid fa-cloud text-success fa-2x"></i>
+                                <i class="fa-solid fa-cloud text-success" style="font-size: 2.35rem;"></i>
                             </div>
-                            <span class="logo-main-text font-weight-bold text-white text-uppercase" style="letter-spacing: -0.5px; font-size: 1.9rem; line-height: 1;">
-                                Thames<span style="color: #d4f039;">Vape</span>
+                            <span class="logo-main-text logo-stacked-text text-white" style="font-size: 1.85rem;">
+                                <span style="letter-spacing: 0.5px;">Thames</span>
+                                <span style="color: #d4f039; letter-spacing: 3.5px;">Vape</span>
                             </span>
                         </div>
                     </div>
@@ -1628,7 +1647,7 @@
 
             <div class="row bg-white rounded border p-4 shadow-sm mb-4 mx-0">
                 <div class="col-12 col-md-5 mb-4 mb-md-0 d-flex align-items-center justify-content-center">
-                    ${renderProductImageBox(product, 'cv-product-img-box w-100 h-100')}
+                    ${renderProductImageBox(product, 'cv-detail-img-box w-100')}
                 </div>
                 <div class="col-12 col-md-7 d-flex flex-column justify-content-between">
                     <div>
