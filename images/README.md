@@ -23,8 +23,17 @@ Supported formats: `.webp`, `.png`, `.jpg`, `.jpeg`, `.svg`.
 | `disposables` | Flavour Beast | `images/brands/flavour-beast.png` |
 | `disposables` | Elf Bar | `images/brands/elf-bar.png` |
 | `disposables` | Drip'n | `images/brands/dripn.png` |
+| `disposables` | Orbito | `images/brands/orbito.png` |
+| `disposables` | Oxbar | `images/brands/oxbar.png` |
+| `disposables` | Marz | `images/brands/marz.png` |
+| `disposables` | STLTH | `images/brands/stlth.png` |
+| `disposables` | Vice | `images/brands/vice.png` |
+| `disposables` | Ripper X | `images/brands/ripper-x.png` |
+| `disposables` | Crown Bar | `images/brands/crown-bar.png` |
+| `disposables` | Geek Bar | `images/brands/geek-bar.png` |
+| `disposables` | Tank | `images/brands/tank.png` |
+| `pods` | Ripper X | `images/brands/ripper-x.png` |
 | `pods` | Level X | `images/brands/level-x.png` |
-| `pods` | Flavour Beast | `images/brands/flavour-beast.png` |
 | `pods` | STLTH | `images/brands/stlth.png` |
 | `pods` | Z-Pods | `images/brands/z-pods.png` |
 | `pods` | Pop Hit | `images/brands/pop-hit.png` |
@@ -59,6 +68,23 @@ Supported formats: `.webp`, `.png`, `.jpg`, `.jpeg`, `.svg`.
 | `disposables` | Drip'n | Drip'n Daily | 100000 | `images/models/dripn-daily.png` | `images/products/disposables/dripn/dripn-daily/` |
 | `disposables` | Drip'n | Drip'n Evo | 63000 | `images/models/dripn-evo.png` | `images/products/disposables/dripn/dripn-evo/` |
 | `disposables` | Drip'n | Drip'n Super Value | 8mL | `images/models/dripn-super-value.png` | `images/products/disposables/dripn/dripn-super-value/` |
+| `disposables` | Orbito | Orbito | 180000 | `images/models/orbito.png` | `images/products/disposables/orbito/orbito/` |
+| `disposables` | Orbito | Orbito | 120000 | `images/models/orbito.png` | `images/products/disposables/orbito/orbito/` |
+| `disposables` | Oxbar | Oxbar | 100000 | `images/models/oxbar.png` | `images/products/disposables/oxbar/oxbar/` |
+| `disposables` | Marz | Marz | 70000 | `images/models/marz.png` | `images/products/disposables/marz/marz/` |
+| `disposables` | STLTH | STLTH | 8000 | `images/models/stlth.png` | `images/products/disposables/stlth/stlth/` |
+| `disposables` | STLTH | STLTH | 60000 | `images/models/stlth.png` | `images/products/disposables/stlth/stlth/` |
+| `disposables` | STLTH | STLTH | 70000 | `images/models/stlth.png` | `images/products/disposables/stlth/stlth/` |
+| `disposables` | Vice | Vice | 60000 | `images/models/vice.png` | `images/products/disposables/vice/vice/` |
+| `disposables` | Vice | Vice | 70000 | `images/models/vice.png` | `images/products/disposables/vice/vice/` |
+| `disposables` | Vice | Vice | 80000 | `images/models/vice.png` | `images/products/disposables/vice/vice/` |
+| `disposables` | Ripper X | Ripper X | 125000 | `images/models/ripper-x.png` | `images/products/disposables/ripper-x/ripper-x/` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | `images/models/crown-bar-6mg.png` | `images/products/disposables/crown-bar/crown-bar-6mg/` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | `images/models/stlth-geek-bar.png` | `images/products/disposables/geek-bar/stlth-geek-bar/` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | `images/models/geek-bar-pulse.png` | `images/products/disposables/geek-bar/geek-bar-pulse/` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | `images/models/geek-bar-pulse-2.png` | `images/products/disposables/geek-bar/geek-bar-pulse-2/` |
+| `disposables` | Tank | Tank | 120000 | `images/models/tank.png` | `images/products/disposables/tank/tank/` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | `images/models/ripper-x-by-ruffpuff.png` | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/` |
 | `pods` | Level X | Level X M Series (Flavour Beast) | 160000 | `images/models/level-x-m-series-flavour-beast.png` | `images/products/pods/level-x/level-x-m-series-flavour-beast/` |
 | `pods` | Level X | Level X M Series (Flavour Beast) | 120000 | `images/models/level-x-m-series-flavour-beast.png` | `images/products/pods/level-x/level-x-m-series-flavour-beast/` |
 | `pods` | Level X | Level X M Series Unleashed | 120000 | `images/models/level-x-m-series-unleashed.png` | `images/products/pods/level-x/level-x-m-series-unleashed/` |
@@ -67,7 +93,6 @@ Supported formats: `.webp`, `.png`, `.jpg`, `.jpeg`, `.svg`.
 | `pods` | Level X | Level X G2 Ultra (Flavour Beast) | 50000 | `images/models/level-x-g2-ultra-flavour-beast.png` | `images/products/pods/level-x/level-x-g2-ultra-flavour-beast/` |
 | `pods` | Level X | Level X G2 Ultra (Twelve Monkeys) | 50000 | `images/models/level-x-g2-ultra-twelve-monkeys.png` | `images/products/pods/level-x/level-x-g2-ultra-twelve-monkeys/` |
 | `pods` | Level X | Level X G2 Ultra (Drip'n) | 50000 | `images/models/level-x-g2-ultra-dripn.png` | `images/products/pods/level-x/level-x-g2-ultra-dripn/` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | `images/models/flavour-beast-unleashed.png` | `images/products/pods/flavour-beast/flavour-beast-unleashed/` |
 | `pods` | STLTH | STLTH Loop Max | 70000 | `images/models/stlth-loop-max.png` | `images/products/pods/stlth/stlth-loop-max/` |
 | `pods` | STLTH | STLTH Loop | 25000 | `images/models/stlth-loop.png` | `images/products/pods/stlth/stlth-loop/` |
 | `pods` | Z-Pods | Z-Pods 20mg | 3x2mL | `images/models/z-pods-20mg.png` | `images/products/pods/z-pods/z-pods-20mg/` |
@@ -333,6 +358,210 @@ same name next to the `.svg` to replace the artwork with a real photo (real phot
 | `disposables` | Drip'n | Drip'n Super Value | 8mL | Raspberry Peach Mango Ice | - | `images/products/disposables/dripn/dripn-super-value/raspberry-peach-mango-ice-8ml.webp` |
 | `disposables` | Drip'n | Drip'n Super Value | 8mL | Snazzy S Storm | - | `images/products/disposables/dripn/dripn-super-value/snazzy-s-storm-8ml.webp` |
 | `disposables` | Drip'n | Drip'n Super Value | 8mL | Triple Berry | - | `images/products/disposables/dripn/dripn-super-value/triple-berry-8ml.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Berry | - | `images/products/disposables/orbito/orbito/berry-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Grape | - | `images/products/disposables/orbito/orbito/grape-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Peach Blueberry Raspberry | - | `images/products/disposables/orbito/orbito/peach-blueberry-raspberry-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Peach Ice | - | `images/products/disposables/orbito/orbito/peach-ice-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Pomegranate Ice | - | `images/products/disposables/orbito/orbito/pomegranate-ice-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Mango Peach | - | `images/products/disposables/orbito/orbito/mango-peach-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 180000 | Strawberry Kiwi | - | `images/products/disposables/orbito/orbito/strawberry-kiwi-180000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 120000 | Berry Ice | - | `images/products/disposables/orbito/orbito/berry-ice-120000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 120000 | Coconut Ice | - | `images/products/disposables/orbito/orbito/coconut-ice-120000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 120000 | Grape Ice | - | `images/products/disposables/orbito/orbito/grape-ice-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Green Apple | - | `images/products/disposables/orbito/orbito/green-apple-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | X Mint | - | `images/products/disposables/orbito/orbito/x-mint-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Mango Peach | - | `images/products/disposables/orbito/orbito/mango-peach-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Peach Ice | - | `images/products/disposables/orbito/orbito/peach-ice-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Peach Raspberry | - | `images/products/disposables/orbito/orbito/peach-raspberry-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Pomegranate Ice | - | `images/products/disposables/orbito/orbito/pomegranate-ice-120000-puffs.webp` |
+| `disposables` | Orbito | Orbito | 120000 | Route 11 | - | `images/products/disposables/orbito/orbito/route-11-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Sour Blueberry Raspberry | - | `images/products/disposables/orbito/orbito/sour-blueberry-raspberry-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Strawberry Kiwi Ice | - | `images/products/disposables/orbito/orbito/strawberry-kiwi-ice-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Watermelon Berries | - | `images/products/disposables/orbito/orbito/watermelon-berries-120000-puffs.png` |
+| `disposables` | Orbito | Orbito | 120000 | Watermelon Peach Dragonfruit | - | `images/products/disposables/orbito/orbito/watermelon-peach-dragonfruit-120000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Blueberry Raspberry Peach | - | `images/products/disposables/oxbar/oxbar/blueberry-raspberry-peach-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Blueberry Raspberry Lemon | - | `images/products/disposables/oxbar/oxbar/blueberry-raspberry-lemon-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Blueberry Raspberry Watermelon | - | `images/products/disposables/oxbar/oxbar/blueberry-raspberry-watermelon-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Cherry Lemon | - | `images/products/disposables/oxbar/oxbar/cherry-lemon-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Cherry Watermelon | - | `images/products/disposables/oxbar/oxbar/cherry-watermelon-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Grape Ice | - | `images/products/disposables/oxbar/oxbar/grape-ice-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | M.D.W | - | `images/products/disposables/oxbar/oxbar/m-d-w-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Peach Berry | - | `images/products/disposables/oxbar/oxbar/peach-berry-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Peach Watermelon | - | `images/products/disposables/oxbar/oxbar/peach-watermelon-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Raspberry Mango | - | `images/products/disposables/oxbar/oxbar/raspberry-mango-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | Raspberry Lemon | - | `images/products/disposables/oxbar/oxbar/raspberry-lemon-100000-puffs.png` |
+| `disposables` | Oxbar | Oxbar | 100000 | S.K | - | `images/products/disposables/oxbar/oxbar/s-k-100000-puffs.png` |
+| `disposables` | Marz | Marz | 70000 | Blue Razz Cherry | - | `images/products/disposables/marz/marz/blue-razz-cherry-70000-puffs.png` |
+| `disposables` | Marz | Marz | 70000 | Cosmic Grape Ice | - | `images/products/disposables/marz/marz/cosmic-grape-ice-70000-puffs.jpg` |
+| `disposables` | Marz | Marz | 70000 | Frizzy Peach Ice | - | `images/products/disposables/marz/marz/frizzy-peach-ice-70000-puffs.png` |
+| `disposables` | Marz | Marz | 70000 | Strawberry Ice | - | `images/products/disposables/marz/marz/strawberry-ice-70000-puffs.jpg` |
+| `disposables` | Marz | Marz | 70000 | Strawberry Burst | - | `images/products/disposables/marz/marz/strawberry-burst-70000-puffs.jpg` |
+| `disposables` | Marz | Marz | 70000 | Juicy Peach Ice | - | `images/products/disposables/marz/marz/juicy-peach-ice-70000-puffs.jpg` |
+| `disposables` | Marz | Marz | 70000 | Sour Blue Razz | - | `images/products/disposables/marz/marz/sour-blue-razz-70000-puffs.jpg` |
+| `disposables` | Marz | Marz | 70000 | Mango Peach | - | `images/products/disposables/marz/marz/mango-peach-70000-puffs.jpg` |
+| `disposables` | Marz | Marz | 70000 | Raspberry Grape | - | `(uses model image) images/products/disposables/marz/marz/raspberry-grape-70000-puffs.png` |
+| `disposables` | Marz | Marz | 70000 | Triple Triple Berries | - | `images/products/disposables/marz/marz/triple-triple-berries-70000-puffs.jpg` |
+| `disposables` | STLTH | STLTH | 8000 | Arctic Mint | - | `images/products/disposables/stlth/stlth/arctic-mint-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Blue Razz Lemon Ice | - | `images/products/disposables/stlth/stlth/blue-razz-lemon-ice-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Blue Razz | - | `images/products/disposables/stlth/stlth/blue-razz-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Cherry Grape Ice | - | `images/products/disposables/stlth/stlth/cherry-grape-ice-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Punch Ice | - | `images/products/disposables/stlth/stlth/punch-ice-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Peach Blue Razz Ice | - | `images/products/disposables/stlth/stlth/peach-blue-razz-ice-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Ice Mint | - | `images/products/disposables/stlth/stlth/ice-mint-8000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 8000 | Juicy Peach Mint Ice | - | `images/products/disposables/stlth/stlth/juicy-peach-mint-ice-8000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Banana Ice | - | `images/products/disposables/stlth/stlth/banana-ice-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Blue Razz Lemon Ice | - | `images/products/disposables/stlth/stlth/blue-razz-lemon-ice-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Juicy Peach Ice | - | `images/products/disposables/stlth/stlth/juicy-peach-ice-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Juicy Peach | - | `images/products/disposables/stlth/stlth/juicy-peach-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Maui Punch Ice | - | `images/products/disposables/stlth/stlth/maui-punch-ice-60000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 60000 | Peach Berry | - | `images/products/disposables/stlth/stlth/peach-berry-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Punch Ice | - | `images/products/disposables/stlth/stlth/punch-ice-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 60000 | Watermelon Lime Ice | - | `images/products/disposables/stlth/stlth/watermelon-lime-ice-60000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Purple Grape | - | `images/products/disposables/stlth/stlth/purple-grape-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Blueberry Raspberry | - | `images/products/disposables/stlth/stlth/blueberry-raspberry-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Cherry Blast Ice | - | `images/products/disposables/stlth/stlth/cherry-blast-ice-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Juicy Peach Ice | - | `images/products/disposables/stlth/stlth/juicy-peach-ice-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Apple Lemon | - | `images/products/disposables/stlth/stlth/apple-lemon-70000-puffs.webp` |
+| `disposables` | STLTH | STLTH | 70000 | Blue Peach Ice | - | `images/products/disposables/stlth/stlth/blue-peach-ice-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Sour Blue Razz Ice | - | `images/products/disposables/stlth/stlth/sour-blue-razz-ice-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Banana Ice | - | `images/products/disposables/stlth/stlth/banana-ice-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Juicy Peach | - | `images/products/disposables/stlth/stlth/juicy-peach-70000-puffs.png` |
+| `disposables` | STLTH | STLTH | 70000 | Strawberry Kiwi Ice | - | `images/products/disposables/stlth/stlth/strawberry-kiwi-ice-70000-puffs.png` |
+| `disposables` | Vice | Vice | 60000 | Coco Razz Ice | - | `images/products/disposables/vice/vice/coco-razz-ice-60000-puffs.png` |
+| `disposables` | Vice | Vice | 60000 | Mango Flow Ice | - | `images/products/disposables/vice/vice/mango-flow-ice-60000-puffs.png` |
+| `disposables` | Vice | Vice | 60000 | Litty Spritz Ice | - | `images/products/disposables/vice/vice/litty-spritz-ice-60000-puffs.png` |
+| `disposables` | Vice | Vice | 70000 | Blue Razz | - | `images/products/disposables/vice/vice/blue-razz-70000-puffs.webp` |
+| `disposables` | Vice | Vice | 70000 | Blue Razz Ice | - | `images/products/disposables/vice/vice/blue-razz-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 70000 | Cherry Blast Ice | - | `images/products/disposables/vice/vice/cherry-blast-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 70000 | Grape Ice | - | `images/products/disposables/vice/vice/grape-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 70000 | Mango Tango Ice | - | `images/products/disposables/vice/vice/mango-tango-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 70000 | Peach Ice | - | `images/products/disposables/vice/vice/peach-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 70000 | Red Classic Ice | - | `images/products/disposables/vice/vice/red-classic-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 70000 | Sour Blue Razz Ice | - | `images/products/disposables/vice/vice/sour-blue-razz-ice-70000-puffs.webp` |
+| `disposables` | Vice | Vice | 70000 | Strawberry Kiwi Ice | - | `images/products/disposables/vice/vice/strawberry-kiwi-ice-70000-puffs.jpg` |
+| `disposables` | Vice | Vice | 80000 | Mint Ice | - | `images/products/disposables/vice/vice/mint-ice-80000-puffs.webp` |
+| `disposables` | Vice | Vice | 80000 | Strawberry Watermelon | - | `images/products/disposables/vice/vice/strawberry-watermelon-80000-puffs.webp` |
+| `disposables` | Vice | Vice | 80000 | Peach Ice | - | `images/products/disposables/vice/vice/peach-ice-80000-puffs.webp` |
+| `disposables` | Ripper X | Ripper X | 125000 | Bomb Blue Razz Ice | - | `images/products/disposables/ripper-x/ripper-x/bomb-blue-razz-ice-125000-puffs.jpg` |
+| `disposables` | Ripper X | Ripper X | 125000 | Grape Ice | - | `images/products/disposables/ripper-x/ripper-x/grape-ice-125000-puffs.jpg` |
+| `disposables` | Ripper X | Ripper X | 125000 | Hawaiian Red | - | `images/products/disposables/ripper-x/ripper-x/hawaiian-red-125000-puffs.jpg` |
+| `disposables` | Ripper X | Ripper X | 125000 | Sour Berries | - | `images/products/disposables/ripper-x/ripper-x/sour-berries-125000-puffs.jpg` |
+| `disposables` | Ripper X | Ripper X | 125000 | Triple Berry Peach | - | `images/products/disposables/ripper-x/ripper-x/triple-berry-peach-125000-puffs.jpg` |
+| `disposables` | Ripper X | Ripper X | 125000 | Popin Peach Raspberry | - | `images/products/disposables/ripper-x/ripper-x/popin-peach-raspberry-125000-puffs.webp` |
+| `disposables` | Ripper X | Ripper X | 125000 | Pink Bomb Ice | - | `images/products/disposables/ripper-x/ripper-x/pink-bomb-ice-125000-puffs.jpg` |
+| `disposables` | Ripper X | Ripper X | 125000 | Watermelon Strawberry Kiwi | - | `images/products/disposables/ripper-x/ripper-x/watermelon-strawberry-kiwi-125000-puffs.jpg` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Blue Razz | - | `images/products/disposables/crown-bar/crown-bar-6mg/blue-razz-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Cherry Raspberry | - | `images/products/disposables/crown-bar/crown-bar-6mg/cherry-raspberry-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Magic Love | - | `images/products/disposables/crown-bar/crown-bar-6mg/magic-love-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Peach Ice | - | `images/products/disposables/crown-bar/crown-bar-6mg/peach-ice-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Summer Dream | - | `images/products/disposables/crown-bar/crown-bar-6mg/summer-dream-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Two Apple | - | `images/products/disposables/crown-bar/crown-bar-6mg/two-apple-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Strawberry Punch | - | `images/products/disposables/crown-bar/crown-bar-6mg/strawberry-punch-75000-puffs.png` |
+| `disposables` | Crown Bar | Crown Bar (6mg) | 75000 | Watermelon Lime | - | `images/products/disposables/crown-bar/crown-bar-6mg/watermelon-lime-75000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Banana Bust Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/banana-bust-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Cherry Classic Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/cherry-classic-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Blueberry Watermelon Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/blueberry-watermelon-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Blueberry Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/blueberry-ice-80000-puffs.jpg` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Blue Razz | - | `images/products/disposables/geek-bar/stlth-geek-bar/blue-razz-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Cherry Blast Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/cherry-blast-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Green Apple Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/green-apple-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Ice Mint | - | `images/products/disposables/geek-bar/stlth-geek-bar/ice-mint-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Peach Berry Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/peach-berry-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Purple Grape Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/purple-grape-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Pop'in Orange Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/popin-orange-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Purple Grape | - | `images/products/disposables/geek-bar/stlth-geek-bar/purple-grape-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Juicy Peach Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/juicy-peach-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Juicy Peach | - | `images/products/disposables/geek-bar/stlth-geek-bar/juicy-peach-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Lychee Melon Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/lychee-melon-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Mango Peach Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/mango-peach-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Rocket Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/rocket-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Red Punch Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/red-punch-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Sour Strawberry Twist Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/sour-strawberry-twist-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Strawberry Kiwi Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/strawberry-kiwi-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Sour Blue Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/sour-blue-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Pop In Route Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/pop-in-route-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Peach Blue Razz Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/peach-blue-razz-ice-80000-puffs.jpg` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Sour C Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/sour-c-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Tropical Mango Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/tropical-mango-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Tangy Peach Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/tangy-peach-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Wild Watermelon Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/wild-watermelon-ice-80000-puffs.png` |
+| `disposables` | Geek Bar | STLTH Geek Bar | 80000 | Sour Grape Ice | - | `images/products/disposables/geek-bar/stlth-geek-bar/sour-grape-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Banana Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/banana-ice-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Blue Razz | - | `images/products/disposables/geek-bar/geek-bar-pulse/blue-razz-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Cherry Blast Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/cherry-blast-ice-25000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Mango Peach Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/mango-peach-ice-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Peach Berry Lime Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/peach-berry-lime-ice-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Root Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/root-ice-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Juicy Peach Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/juicy-peach-ice-25000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Sour Blue Razz | - | `(uses model image) images/products/disposables/geek-bar/geek-bar-pulse/sour-blue-razz-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Stranana Orange Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/stranana-orange-ice-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Strawberry Kiwi | - | `images/products/disposables/geek-bar/geek-bar-pulse/strawberry-kiwi-25000-puffs.jpg` |
+| `disposables` | Geek Bar | Geek Bar Pulse | 25000 | Tropical Orange Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse/tropical-orange-ice-25000-puffs.png` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Berry Trio Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/berry-trio-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Blue Razz | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/blue-razz-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Banana Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/banana-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Dragon Melon Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/dragon-melon-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Blue Razz Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/blue-razz-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Cherry Blast Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/cherry-blast-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Juicy Peach Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/juicy-peach-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Peach Watermelon Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/peach-watermelon-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Pink Lemon Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/pink-lemon-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Strawberry Kiwi Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/strawberry-kiwi-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Tropical Mango Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/tropical-mango-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | White Grape Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/white-grape-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Watermelon Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/watermelon-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Peach Nectarine Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/peach-nectarine-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Punch Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/punch-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | Strawberry Twist Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/strawberry-twist-ice-80000-puffs.webp` |
+| `disposables` | Geek Bar | Geek Bar Pulse 2 | 80000 | White GB Ice | - | `images/products/disposables/geek-bar/geek-bar-pulse-2/white-gb-ice-80000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Banana Ice | - | `images/products/disposables/tank/tank/banana-ice-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Sour Blue Razz Ice | - | `images/products/disposables/tank/tank/sour-blue-razz-ice-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Classic Ice | - | `images/products/disposables/tank/tank/classic-ice-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Grape Ice | - | `images/products/disposables/tank/tank/grape-ice-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Mango Ice | - | `images/products/disposables/tank/tank/mango-ice-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Mixed Berries | - | `images/products/disposables/tank/tank/mixed-berries-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | White Peach | - | `images/products/disposables/tank/tank/white-peach-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Watermelon Ice | - | `images/products/disposables/tank/tank/watermelon-ice-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Super Spearmint | - | `images/products/disposables/tank/tank/super-spearmint-120000-puffs.webp` |
+| `disposables` | Tank | Tank | 120000 | Strawberry Ice | - | `images/products/disposables/tank/tank/strawberry-ice-120000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Blood Orange Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/blood-orange-ice-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Blue Raspberry Cherry | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/blue-raspberry-cherry-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Bomb Blue Razz Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/bomb-blue-razz-ice-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Bubbly Strawberry Watermelon | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/bubbly-strawberry-watermelon-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | C. Macchiato | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/c-macchiato-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Canada | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/canada-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Classico Cherry Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/classico-cherry-ice-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | D.P | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/d-p-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | D.P Cherry | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/d-p-cherry-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Epic Fruit Bomb | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/epic-fruit-bomb-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Fruit Ranger | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/fruit-ranger-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Grape Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/grape-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Hawaiian Red | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/hawaiian-red-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Mango Peach | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/mango-peach-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | N Rainbow | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/n-rainbow-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Orange Fizz | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/orange-fizz-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Peach Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Peach Raspberry | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-raspberry-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Peach Rings Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-rings-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Peach Strawberry Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-strawberry-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Peachy Fuz | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/peachy-fuz-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Pink Bomb Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/pink-bomb-ice-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Purple Fizz | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/purple-fizz-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Rainbow | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/rainbow-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | S Berries | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/s-berries-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Skt Wild Berry | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/skt-wild-berry-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Sour Blue Razz Catchy Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/sour-blue-razz-catchy-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Sour Cherry B.G | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/sour-cherry-b-g-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Sour Tropical Catchy Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/sour-tropical-catchy-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Spritz | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/spritz-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Strawberry Banana | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/strawberry-banana-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Strawberry Vanilla Ice | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/strawberry-vanilla-ice-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Swedish | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/swedish-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Triple Berry Peach | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/triple-berry-peach-75000-puffs.webp` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Ultimate Fruit Punch | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/ultimate-fruit-punch-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Watermelon Sour Peach | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/watermelon-sour-peach-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | White G.B | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/white-g-b-75000-puffs.jpg` |
+| `pods` | Ripper X | Ripper X by RuffPuff | 75000 | Wild White Grape Iced | - | `images/products/pods/ripper-x/ripper-x-by-ruffpuff/wild-white-grape-iced-75000-puffs.jpg` |
 | `pods` | Level X | Level X M Series (Flavour Beast) | 160000 | Extreme Mint | - | `images/products/pods/level-x/level-x-m-series-flavour-beast/extreme-mint-160000-puffs.webp` |
 | `pods` | Level X | Level X M Series (Flavour Beast) | 160000 | Flippin' Fruit Flash | - | `images/products/pods/level-x/level-x-m-series-flavour-beast/flippin-fruit-flash-160000-puffs.webp` |
 | `pods` | Level X | Level X M Series (Flavour Beast) | 160000 | Groovy Grape Passionfruit | - | `images/products/pods/level-x/level-x-m-series-flavour-beast/groovy-grape-passionfruit-160000-puffs.webp` |
@@ -402,13 +631,6 @@ same name next to the `.svg` to replace the artwork with a real photo (real phot
 | `pods` | Level X | Level X G2 Ultra (Drip'n) | 50000 | Red Classic Ice | - | `images/products/pods/level-x/level-x-g2-ultra-dripn/red-classic-ice-50000-puffs.webp` |
 | `pods` | Level X | Level X G2 Ultra (Drip'n) | 50000 | Snazzy S Storm | - | `images/products/pods/level-x/level-x-g2-ultra-dripn/snazzy-s-storm-50000-puffs.webp` |
 | `pods` | Level X | Level X G2 Ultra (Drip'n) | 50000 | Spritz Ice | - | `images/products/pods/level-x/level-x-g2-ultra-dripn/spritz-ice-50000-puffs.webp` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Blue Razz | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-blue-razz-60000-puffs.webp` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Cherry | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-cherry-60000-puffs.webp` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Grape | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-grape-60000-puffs.png` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Peach Mango | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-peach-mango-60000-puffs.png` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Peppermint | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-peppermint-60000-puffs.png` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Sour Berries | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-sour-berries-60000-puffs.png` |
-| `pods` | Flavour Beast | Flavour Beast Unleashed | 60000 | Epic Strawberry Watermelon | - | `images/products/pods/flavour-beast/flavour-beast-unleashed/epic-strawberry-watermelon-60000-puffs.webp` |
 | `pods` | STLTH | STLTH Loop Max | 70000 | Banana Berry Ice | - | `images/products/pods/stlth/stlth-loop-max/banana-berry-ice-70000-puffs.webp` |
 | `pods` | STLTH | STLTH Loop Max | 70000 | Blue Lemon Ice | - | `images/products/pods/stlth/stlth-loop-max/blue-lemon-ice-70000-puffs.webp` |
 | `pods` | STLTH | STLTH Loop Max | 70000 | Blue Razz | - | `images/products/pods/stlth/stlth-loop-max/blue-razz-70000-puffs.webp` |

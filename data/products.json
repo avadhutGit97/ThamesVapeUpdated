@@ -28,11 +28,23 @@
     "Breeze": "images/brands/breeze.png",
     "Kraze": "images/brands/kraze.webp",
     "Flavour Beast": "images/brands/flavour-beast.webp",
+    "disposables:Flavour Beast": "images/brands/disposables-flavour-beast.webp",
     "Elf Bar": "images/brands/elf-bar.jpg",
     "Drip'n": "images/brands/dripn.jpg",
-    "Level X": "images/brands/level-x.png",
-    "pods:Flavour Beast": "images/brands/pods-flavour-beast.webp",
+    "Orbito": "images/brands/orbito.webp",
+    "Oxbar": "images/brands/oxbar.png",
+    "Marz": "images/brands/marz.png",
     "STLTH": "images/brands/stlth.webp",
+    "disposables:STLTH": "images/brands/disposables-stlth.png",
+    "Vice": "images/brands/vice.webp",
+    "Ripper X": "images/brands/ripper-x.jpg",
+    "disposables:Ripper X": "images/brands/disposables-ripper-x.jpg",
+    "Crown Bar": "images/brands/crown-bar.png",
+    "Geek Bar": "images/brands/geek-bar.png",
+    "Tank": "images/brands/tank.webp",
+    "pods:Ripper X": "images/brands/pods-ripper-x.webp",
+    "Level X": "images/brands/level-x.png",
+    "pods:STLTH": "images/brands/pods-stlth.webp",
     "Z-Pods": "images/brands/z-pods.webp",
     "Pop Hit": "images/brands/pop-hit.webp",
     "juice:Flavour Beast": "images/brands/juice-flavour-beast.webp",
@@ -63,6 +75,18 @@
     "Drip'n Daily": "images/models/dripn-daily.jpg",
     "Drip'n Evo": "images/models/dripn-evo.webp",
     "Drip'n Super Value": "images/models/dripn-super-value.webp",
+    "Orbito": "images/models/orbito.webp",
+    "Oxbar": "images/models/oxbar.png",
+    "Marz": "images/models/marz.png",
+    "STLTH": "images/models/stlth.webp",
+    "Vice": "images/models/vice.webp",
+    "Ripper X": "images/models/ripper-x.jpg",
+    "Crown Bar (6mg)": "images/models/crown-bar-6mg.png",
+    "STLTH Geek Bar": "images/models/stlth-geek-bar.png",
+    "Geek Bar Pulse": "images/models/geek-bar-pulse.png",
+    "Geek Bar Pulse 2": "images/models/geek-bar-pulse-2.webp",
+    "Tank": "images/models/tank.webp",
+    "Ripper X by RuffPuff": "images/models/ripper-x-by-ruffpuff.webp",
     "Level X M Series (Flavour Beast)": "images/models/level-x-m-series-flavour-beast.png",
     "Level X M Series Unleashed": "images/models/level-x-m-series-unleashed.png",
     "Level X M Series Drip'n": "images/models/level-x-m-series-dripn.png",
@@ -70,7 +94,6 @@
     "Level X G2 Ultra (Flavour Beast)": "images/models/level-x-g2-ultra-flavour-beast.webp",
     "Level X G2 Ultra (Twelve Monkeys)": "images/models/level-x-g2-ultra-twelve-monkeys.webp",
     "Level X G2 Ultra (Drip'n)": "images/models/level-x-g2-ultra-dripn.webp",
-    "pods:Flavour Beast Unleashed": "images/models/pods-flavour-beast-unleashed.webp",
     "STLTH Loop Max": "images/models/stlth-loop-max.webp",
     "STLTH Loop": "images/models/stlth-loop.png",
     "Z-Pods 20mg": "images/models/z-pods-20mg.webp",
@@ -89,6 +112,13 @@
     "Twelve Monkeys Iced Salts": "images/models/twelve-monkeys-iced-salts.webp"
   },
   "productImages": {
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-blue-razz": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-blue-razz-60000-puffs.webp",
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-cherry": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-cherry-60000-puffs.webp",
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-grape": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-grape-60000-puffs.png",
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-peach-mango": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-peach-mango-60000-puffs.png",
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-peppermint": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-peppermint-60000-puffs.png",
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-sour-berries": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-sour-berries-60000-puffs.png",
+    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-strawberry-watermelon": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-strawberry-watermelon-60000-puffs.webp",
     "disposables-breeze-breeze-mega-60000-blue-raspberry": "images/products/disposables/breeze/breeze-mega/blue-raspberry-60000-puffs.png",
     "disposables-breeze-breeze-mega-60000-blueberry": "images/products/disposables/breeze/breeze-mega/blueberry-60000-puffs.png",
     "disposables-breeze-breeze-mega-60000-cherry-lemon": "images/products/disposables/breeze/breeze-mega/cherry-lemon-60000-puffs.png",
@@ -326,6 +356,208 @@
     "disposables-dripn-dripn-super-value-8ml-raspberry-peach-mango-ice": "images/products/disposables/dripn/dripn-super-value/raspberry-peach-mango-ice-8ml.webp",
     "disposables-dripn-dripn-super-value-8ml-snazzy-s-storm": "images/products/disposables/dripn/dripn-super-value/snazzy-s-storm-8ml.webp",
     "disposables-dripn-dripn-super-value-8ml-triple-berry": "images/products/disposables/dripn/dripn-super-value/triple-berry-8ml.webp",
+    "disposables-orbito-orbito-180000-berry": "images/products/disposables/orbito/orbito/berry-180000-puffs.webp",
+    "disposables-orbito-orbito-180000-grape": "images/products/disposables/orbito/orbito/grape-180000-puffs.webp",
+    "disposables-orbito-orbito-180000-peach-blueberry-raspberry": "images/products/disposables/orbito/orbito/peach-blueberry-raspberry-180000-puffs.webp",
+    "disposables-orbito-orbito-180000-peach-ice": "images/products/disposables/orbito/orbito/peach-ice-180000-puffs.webp",
+    "disposables-orbito-orbito-180000-pomegranate-ice": "images/products/disposables/orbito/orbito/pomegranate-ice-180000-puffs.webp",
+    "disposables-orbito-orbito-180000-mango-peach": "images/products/disposables/orbito/orbito/mango-peach-180000-puffs.webp",
+    "disposables-orbito-orbito-180000-strawberry-kiwi": "images/products/disposables/orbito/orbito/strawberry-kiwi-180000-puffs.webp",
+    "disposables-orbito-orbito-120000-berry-ice": "images/products/disposables/orbito/orbito/berry-ice-120000-puffs.webp",
+    "disposables-orbito-orbito-120000-coconut-ice": "images/products/disposables/orbito/orbito/coconut-ice-120000-puffs.webp",
+    "disposables-orbito-orbito-120000-grape-ice": "images/products/disposables/orbito/orbito/grape-ice-120000-puffs.png",
+    "disposables-orbito-orbito-120000-green-apple": "images/products/disposables/orbito/orbito/green-apple-120000-puffs.png",
+    "disposables-orbito-orbito-120000-x-mint": "images/products/disposables/orbito/orbito/x-mint-120000-puffs.png",
+    "disposables-orbito-orbito-120000-mango-peach": "images/products/disposables/orbito/orbito/mango-peach-120000-puffs.png",
+    "disposables-orbito-orbito-120000-peach-ice": "images/products/disposables/orbito/orbito/peach-ice-120000-puffs.png",
+    "disposables-orbito-orbito-120000-peach-raspberry": "images/products/disposables/orbito/orbito/peach-raspberry-120000-puffs.png",
+    "disposables-orbito-orbito-120000-pomegranate-ice": "images/products/disposables/orbito/orbito/pomegranate-ice-120000-puffs.webp",
+    "disposables-orbito-orbito-120000-route-11": "images/products/disposables/orbito/orbito/route-11-120000-puffs.png",
+    "disposables-orbito-orbito-120000-sour-blueberry-raspberry": "images/products/disposables/orbito/orbito/sour-blueberry-raspberry-120000-puffs.png",
+    "disposables-orbito-orbito-120000-strawberry-kiwi-ice": "images/products/disposables/orbito/orbito/strawberry-kiwi-ice-120000-puffs.png",
+    "disposables-orbito-orbito-120000-watermelon-berries": "images/products/disposables/orbito/orbito/watermelon-berries-120000-puffs.png",
+    "disposables-orbito-orbito-120000-watermelon-peach-dragonfruit": "images/products/disposables/orbito/orbito/watermelon-peach-dragonfruit-120000-puffs.png",
+    "disposables-oxbar-oxbar-100000-blueberry-raspberry-peach": "images/products/disposables/oxbar/oxbar/blueberry-raspberry-peach-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-blueberry-raspberry-lemon": "images/products/disposables/oxbar/oxbar/blueberry-raspberry-lemon-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-blueberry-raspberry-watermelon": "images/products/disposables/oxbar/oxbar/blueberry-raspberry-watermelon-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-cherry-lemon": "images/products/disposables/oxbar/oxbar/cherry-lemon-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-cherry-watermelon": "images/products/disposables/oxbar/oxbar/cherry-watermelon-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-grape-ice": "images/products/disposables/oxbar/oxbar/grape-ice-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-m-d-w": "images/products/disposables/oxbar/oxbar/m-d-w-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-peach-berry": "images/products/disposables/oxbar/oxbar/peach-berry-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-peach-watermelon": "images/products/disposables/oxbar/oxbar/peach-watermelon-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-raspberry-mango": "images/products/disposables/oxbar/oxbar/raspberry-mango-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-raspberry-lemon": "images/products/disposables/oxbar/oxbar/raspberry-lemon-100000-puffs.png",
+    "disposables-oxbar-oxbar-100000-s-k": "images/products/disposables/oxbar/oxbar/s-k-100000-puffs.png",
+    "disposables-marz-marz-70000-blue-razz-cherry": "images/products/disposables/marz/marz/blue-razz-cherry-70000-puffs.png",
+    "disposables-marz-marz-70000-cosmic-grape-ice": "images/products/disposables/marz/marz/cosmic-grape-ice-70000-puffs.jpg",
+    "disposables-marz-marz-70000-frizzy-peach-ice": "images/products/disposables/marz/marz/frizzy-peach-ice-70000-puffs.png",
+    "disposables-marz-marz-70000-strawberry-ice": "images/products/disposables/marz/marz/strawberry-ice-70000-puffs.jpg",
+    "disposables-marz-marz-70000-strawberry-burst": "images/products/disposables/marz/marz/strawberry-burst-70000-puffs.jpg",
+    "disposables-marz-marz-70000-juicy-peach-ice": "images/products/disposables/marz/marz/juicy-peach-ice-70000-puffs.jpg",
+    "disposables-marz-marz-70000-sour-blue-razz": "images/products/disposables/marz/marz/sour-blue-razz-70000-puffs.jpg",
+    "disposables-marz-marz-70000-mango-peach": "images/products/disposables/marz/marz/mango-peach-70000-puffs.jpg",
+    "disposables-marz-marz-70000-triple-triple-berries": "images/products/disposables/marz/marz/triple-triple-berries-70000-puffs.jpg",
+    "disposables-stlth-stlth-8000-arctic-mint": "images/products/disposables/stlth/stlth/arctic-mint-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-blue-razz-lemon-ice": "images/products/disposables/stlth/stlth/blue-razz-lemon-ice-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-blue-razz": "images/products/disposables/stlth/stlth/blue-razz-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-cherry-grape-ice": "images/products/disposables/stlth/stlth/cherry-grape-ice-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-punch-ice": "images/products/disposables/stlth/stlth/punch-ice-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-peach-blue-razz-ice": "images/products/disposables/stlth/stlth/peach-blue-razz-ice-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-ice-mint": "images/products/disposables/stlth/stlth/ice-mint-8000-puffs.webp",
+    "disposables-stlth-stlth-8000-juicy-peach-mint-ice": "images/products/disposables/stlth/stlth/juicy-peach-mint-ice-8000-puffs.png",
+    "disposables-stlth-stlth-60000-banana-ice": "images/products/disposables/stlth/stlth/banana-ice-60000-puffs.png",
+    "disposables-stlth-stlth-60000-blue-razz-lemon-ice": "images/products/disposables/stlth/stlth/blue-razz-lemon-ice-60000-puffs.png",
+    "disposables-stlth-stlth-60000-juicy-peach-ice": "images/products/disposables/stlth/stlth/juicy-peach-ice-60000-puffs.png",
+    "disposables-stlth-stlth-60000-juicy-peach": "images/products/disposables/stlth/stlth/juicy-peach-60000-puffs.png",
+    "disposables-stlth-stlth-60000-maui-punch-ice": "images/products/disposables/stlth/stlth/maui-punch-ice-60000-puffs.webp",
+    "disposables-stlth-stlth-60000-peach-berry": "images/products/disposables/stlth/stlth/peach-berry-60000-puffs.png",
+    "disposables-stlth-stlth-60000-punch-ice": "images/products/disposables/stlth/stlth/punch-ice-60000-puffs.png",
+    "disposables-stlth-stlth-60000-watermelon-lime-ice": "images/products/disposables/stlth/stlth/watermelon-lime-ice-60000-puffs.png",
+    "disposables-stlth-stlth-70000-purple-grape": "images/products/disposables/stlth/stlth/purple-grape-70000-puffs.png",
+    "disposables-stlth-stlth-70000-blueberry-raspberry": "images/products/disposables/stlth/stlth/blueberry-raspberry-70000-puffs.png",
+    "disposables-stlth-stlth-70000-cherry-blast-ice": "images/products/disposables/stlth/stlth/cherry-blast-ice-70000-puffs.png",
+    "disposables-stlth-stlth-70000-juicy-peach-ice": "images/products/disposables/stlth/stlth/juicy-peach-ice-70000-puffs.png",
+    "disposables-stlth-stlth-70000-apple-lemon": "images/products/disposables/stlth/stlth/apple-lemon-70000-puffs.webp",
+    "disposables-stlth-stlth-70000-blue-peach-ice": "images/products/disposables/stlth/stlth/blue-peach-ice-70000-puffs.png",
+    "disposables-stlth-stlth-70000-sour-blue-razz-ice": "images/products/disposables/stlth/stlth/sour-blue-razz-ice-70000-puffs.png",
+    "disposables-stlth-stlth-70000-banana-ice": "images/products/disposables/stlth/stlth/banana-ice-70000-puffs.png",
+    "disposables-stlth-stlth-70000-juicy-peach": "images/products/disposables/stlth/stlth/juicy-peach-70000-puffs.png",
+    "disposables-stlth-stlth-70000-strawberry-kiwi-ice": "images/products/disposables/stlth/stlth/strawberry-kiwi-ice-70000-puffs.png",
+    "disposables-vice-vice-60000-coco-razz-ice": "images/products/disposables/vice/vice/coco-razz-ice-60000-puffs.png",
+    "disposables-vice-vice-60000-mango-flow-ice": "images/products/disposables/vice/vice/mango-flow-ice-60000-puffs.png",
+    "disposables-vice-vice-60000-litty-spritz-ice": "images/products/disposables/vice/vice/litty-spritz-ice-60000-puffs.png",
+    "disposables-vice-vice-70000-blue-razz": "images/products/disposables/vice/vice/blue-razz-70000-puffs.webp",
+    "disposables-vice-vice-70000-blue-razz-ice": "images/products/disposables/vice/vice/blue-razz-ice-70000-puffs.jpg",
+    "disposables-vice-vice-70000-cherry-blast-ice": "images/products/disposables/vice/vice/cherry-blast-ice-70000-puffs.jpg",
+    "disposables-vice-vice-70000-grape-ice": "images/products/disposables/vice/vice/grape-ice-70000-puffs.jpg",
+    "disposables-vice-vice-70000-mango-tango-ice": "images/products/disposables/vice/vice/mango-tango-ice-70000-puffs.jpg",
+    "disposables-vice-vice-70000-peach-ice": "images/products/disposables/vice/vice/peach-ice-70000-puffs.jpg",
+    "disposables-vice-vice-70000-red-classic-ice": "images/products/disposables/vice/vice/red-classic-ice-70000-puffs.jpg",
+    "disposables-vice-vice-70000-sour-blue-razz-ice": "images/products/disposables/vice/vice/sour-blue-razz-ice-70000-puffs.webp",
+    "disposables-vice-vice-70000-strawberry-kiwi-ice": "images/products/disposables/vice/vice/strawberry-kiwi-ice-70000-puffs.jpg",
+    "disposables-vice-vice-80000-mint-ice": "images/products/disposables/vice/vice/mint-ice-80000-puffs.webp",
+    "disposables-vice-vice-80000-strawberry-watermelon": "images/products/disposables/vice/vice/strawberry-watermelon-80000-puffs.webp",
+    "disposables-vice-vice-80000-peach-ice": "images/products/disposables/vice/vice/peach-ice-80000-puffs.webp",
+    "disposables-ripper-x-ripper-x-125000-bomb-blue-razz-ice": "images/products/disposables/ripper-x/ripper-x/bomb-blue-razz-ice-125000-puffs.jpg",
+    "disposables-ripper-x-ripper-x-125000-grape-ice": "images/products/disposables/ripper-x/ripper-x/grape-ice-125000-puffs.jpg",
+    "disposables-ripper-x-ripper-x-125000-hawaiian-red": "images/products/disposables/ripper-x/ripper-x/hawaiian-red-125000-puffs.jpg",
+    "disposables-ripper-x-ripper-x-125000-sour-berries": "images/products/disposables/ripper-x/ripper-x/sour-berries-125000-puffs.jpg",
+    "disposables-ripper-x-ripper-x-125000-triple-berry-peach": "images/products/disposables/ripper-x/ripper-x/triple-berry-peach-125000-puffs.jpg",
+    "disposables-ripper-x-ripper-x-125000-popin-peach-raspberry": "images/products/disposables/ripper-x/ripper-x/popin-peach-raspberry-125000-puffs.webp",
+    "disposables-ripper-x-ripper-x-125000-pink-bomb-ice": "images/products/disposables/ripper-x/ripper-x/pink-bomb-ice-125000-puffs.jpg",
+    "disposables-ripper-x-ripper-x-125000-watermelon-strawberry-kiwi": "images/products/disposables/ripper-x/ripper-x/watermelon-strawberry-kiwi-125000-puffs.jpg",
+    "disposables-crown-bar-crown-bar-6mg-75000-blue-razz": "images/products/disposables/crown-bar/crown-bar-6mg/blue-razz-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-cherry-raspberry": "images/products/disposables/crown-bar/crown-bar-6mg/cherry-raspberry-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-magic-love": "images/products/disposables/crown-bar/crown-bar-6mg/magic-love-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-peach-ice": "images/products/disposables/crown-bar/crown-bar-6mg/peach-ice-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-summer-dream": "images/products/disposables/crown-bar/crown-bar-6mg/summer-dream-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-two-apple": "images/products/disposables/crown-bar/crown-bar-6mg/two-apple-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-strawberry-punch": "images/products/disposables/crown-bar/crown-bar-6mg/strawberry-punch-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-watermelon-lime": "images/products/disposables/crown-bar/crown-bar-6mg/watermelon-lime-75000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-banana-bust-ice": "images/products/disposables/geek-bar/stlth-geek-bar/banana-bust-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-cherry-classic-ice": "images/products/disposables/geek-bar/stlth-geek-bar/cherry-classic-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-blueberry-watermelon-ice": "images/products/disposables/geek-bar/stlth-geek-bar/blueberry-watermelon-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-blueberry-ice": "images/products/disposables/geek-bar/stlth-geek-bar/blueberry-ice-80000-puffs.jpg",
+    "disposables-geek-bar-stlth-geek-bar-80000-blue-razz": "images/products/disposables/geek-bar/stlth-geek-bar/blue-razz-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-cherry-blast-ice": "images/products/disposables/geek-bar/stlth-geek-bar/cherry-blast-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-green-apple-ice": "images/products/disposables/geek-bar/stlth-geek-bar/green-apple-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-ice-mint": "images/products/disposables/geek-bar/stlth-geek-bar/ice-mint-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-peach-berry-ice": "images/products/disposables/geek-bar/stlth-geek-bar/peach-berry-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-purple-grape-ice": "images/products/disposables/geek-bar/stlth-geek-bar/purple-grape-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-popin-orange-ice": "images/products/disposables/geek-bar/stlth-geek-bar/popin-orange-ice-80000-puffs.webp",
+    "disposables-geek-bar-stlth-geek-bar-80000-purple-grape": "images/products/disposables/geek-bar/stlth-geek-bar/purple-grape-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-juicy-peach-ice": "images/products/disposables/geek-bar/stlth-geek-bar/juicy-peach-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-juicy-peach": "images/products/disposables/geek-bar/stlth-geek-bar/juicy-peach-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-lychee-melon-ice": "images/products/disposables/geek-bar/stlth-geek-bar/lychee-melon-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-mango-peach-ice": "images/products/disposables/geek-bar/stlth-geek-bar/mango-peach-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-rocket-ice": "images/products/disposables/geek-bar/stlth-geek-bar/rocket-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-red-punch-ice": "images/products/disposables/geek-bar/stlth-geek-bar/red-punch-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-sour-strawberry-twist-ice": "images/products/disposables/geek-bar/stlth-geek-bar/sour-strawberry-twist-ice-80000-puffs.webp",
+    "disposables-geek-bar-stlth-geek-bar-80000-strawberry-kiwi-ice": "images/products/disposables/geek-bar/stlth-geek-bar/strawberry-kiwi-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-sour-blue-ice": "images/products/disposables/geek-bar/stlth-geek-bar/sour-blue-ice-80000-puffs.webp",
+    "disposables-geek-bar-stlth-geek-bar-80000-pop-in-route-ice": "images/products/disposables/geek-bar/stlth-geek-bar/pop-in-route-ice-80000-puffs.webp",
+    "disposables-geek-bar-stlth-geek-bar-80000-peach-blue-razz-ice": "images/products/disposables/geek-bar/stlth-geek-bar/peach-blue-razz-ice-80000-puffs.jpg",
+    "disposables-geek-bar-stlth-geek-bar-80000-sour-c-ice": "images/products/disposables/geek-bar/stlth-geek-bar/sour-c-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-tropical-mango-ice": "images/products/disposables/geek-bar/stlth-geek-bar/tropical-mango-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-tangy-peach-ice": "images/products/disposables/geek-bar/stlth-geek-bar/tangy-peach-ice-80000-puffs.webp",
+    "disposables-geek-bar-stlth-geek-bar-80000-wild-watermelon-ice": "images/products/disposables/geek-bar/stlth-geek-bar/wild-watermelon-ice-80000-puffs.png",
+    "disposables-geek-bar-stlth-geek-bar-80000-sour-grape-ice": "images/products/disposables/geek-bar/stlth-geek-bar/sour-grape-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-25000-banana-ice": "images/products/disposables/geek-bar/geek-bar-pulse/banana-ice-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-blue-razz": "images/products/disposables/geek-bar/geek-bar-pulse/blue-razz-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-cherry-blast-ice": "images/products/disposables/geek-bar/geek-bar-pulse/cherry-blast-ice-25000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-25000-mango-peach-ice": "images/products/disposables/geek-bar/geek-bar-pulse/mango-peach-ice-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-peach-berry-lime-ice": "images/products/disposables/geek-bar/geek-bar-pulse/peach-berry-lime-ice-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-root-ice": "images/products/disposables/geek-bar/geek-bar-pulse/root-ice-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-juicy-peach-ice": "images/products/disposables/geek-bar/geek-bar-pulse/juicy-peach-ice-25000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-25000-stranana-orange-ice": "images/products/disposables/geek-bar/geek-bar-pulse/stranana-orange-ice-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-strawberry-kiwi": "images/products/disposables/geek-bar/geek-bar-pulse/strawberry-kiwi-25000-puffs.jpg",
+    "disposables-geek-bar-geek-bar-pulse-25000-tropical-orange-ice": "images/products/disposables/geek-bar/geek-bar-pulse/tropical-orange-ice-25000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-berry-trio-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/berry-trio-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-blue-razz": "images/products/disposables/geek-bar/geek-bar-pulse-2/blue-razz-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-banana-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/banana-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-dragon-melon-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/dragon-melon-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-blue-razz-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/blue-razz-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-cherry-blast-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/cherry-blast-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-juicy-peach-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/juicy-peach-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-peach-watermelon-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/peach-watermelon-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-pink-lemon-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/pink-lemon-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-strawberry-kiwi-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/strawberry-kiwi-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-tropical-mango-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/tropical-mango-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-white-grape-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/white-grape-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-watermelon-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/watermelon-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-peach-nectarine-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/peach-nectarine-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-punch-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/punch-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-strawberry-twist-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/strawberry-twist-ice-80000-puffs.webp",
+    "disposables-geek-bar-geek-bar-pulse-2-80000-white-gb-ice": "images/products/disposables/geek-bar/geek-bar-pulse-2/white-gb-ice-80000-puffs.webp",
+    "disposables-tank-tank-120000-banana-ice": "images/products/disposables/tank/tank/banana-ice-120000-puffs.webp",
+    "disposables-tank-tank-120000-sour-blue-razz-ice": "images/products/disposables/tank/tank/sour-blue-razz-ice-120000-puffs.webp",
+    "disposables-tank-tank-120000-classic-ice": "images/products/disposables/tank/tank/classic-ice-120000-puffs.webp",
+    "disposables-tank-tank-120000-grape-ice": "images/products/disposables/tank/tank/grape-ice-120000-puffs.webp",
+    "disposables-tank-tank-120000-mango-ice": "images/products/disposables/tank/tank/mango-ice-120000-puffs.webp",
+    "disposables-tank-tank-120000-mixed-berries": "images/products/disposables/tank/tank/mixed-berries-120000-puffs.webp",
+    "disposables-tank-tank-120000-white-peach": "images/products/disposables/tank/tank/white-peach-120000-puffs.webp",
+    "disposables-tank-tank-120000-watermelon-ice": "images/products/disposables/tank/tank/watermelon-ice-120000-puffs.webp",
+    "disposables-tank-tank-120000-super-spearmint": "images/products/disposables/tank/tank/super-spearmint-120000-puffs.webp",
+    "disposables-tank-tank-120000-strawberry-ice": "images/products/disposables/tank/tank/strawberry-ice-120000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-blood-orange-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/blood-orange-ice-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-blue-raspberry-cherry": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/blue-raspberry-cherry-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-bomb-blue-razz-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/bomb-blue-razz-ice-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-bubbly-strawberry-watermelon": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/bubbly-strawberry-watermelon-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-c-macchiato": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/c-macchiato-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-canada": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/canada-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-classico-cherry-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/classico-cherry-ice-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-d-p": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/d-p-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-d-p-cherry": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/d-p-cherry-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-epic-fruit-bomb": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/epic-fruit-bomb-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-fruit-ranger": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/fruit-ranger-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-grape-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/grape-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-hawaiian-red": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/hawaiian-red-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-mango-peach": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/mango-peach-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-n-rainbow": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/n-rainbow-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-orange-fizz": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/orange-fizz-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-peach-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-peach-raspberry": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-raspberry-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-peach-rings-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-rings-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-peach-strawberry-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/peach-strawberry-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-peachy-fuz": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/peachy-fuz-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-pink-bomb-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/pink-bomb-ice-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-purple-fizz": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/purple-fizz-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-rainbow": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/rainbow-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-s-berries": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/s-berries-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-skt-wild-berry": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/skt-wild-berry-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-sour-blue-razz-catchy-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/sour-blue-razz-catchy-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-sour-cherry-b-g": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/sour-cherry-b-g-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-sour-tropical-catchy-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/sour-tropical-catchy-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-spritz": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/spritz-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-strawberry-banana": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/strawberry-banana-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-strawberry-vanilla-ice": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/strawberry-vanilla-ice-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-swedish": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/swedish-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-triple-berry-peach": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/triple-berry-peach-75000-puffs.webp",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-ultimate-fruit-punch": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/ultimate-fruit-punch-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-watermelon-sour-peach": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/watermelon-sour-peach-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-white-g-b": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/white-g-b-75000-puffs.jpg",
+    "pods-ripper-x-ripper-x-by-ruffpuff-75000-wild-white-grape-iced": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/wild-white-grape-iced-75000-puffs.jpg",
     "pods-level-x-level-x-m-series-flavour-beast-160000-extreme-mint": "images/products/pods/level-x/level-x-m-series-flavour-beast/extreme-mint-160000-puffs.webp",
     "pods-level-x-level-x-m-series-flavour-beast-160000-flippin-fruit-flash": "images/products/pods/level-x/level-x-m-series-flavour-beast/flippin-fruit-flash-160000-puffs.webp",
     "pods-level-x-level-x-m-series-flavour-beast-160000-groovy-grape-passionfruit": "images/products/pods/level-x/level-x-m-series-flavour-beast/groovy-grape-passionfruit-160000-puffs.webp",
@@ -395,13 +627,6 @@
     "pods-level-x-level-x-g2-ultra-dripn-50000-red-classic-ice": "images/products/pods/level-x/level-x-g2-ultra-dripn/red-classic-ice-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-dripn-50000-snazzy-s-storm": "images/products/pods/level-x/level-x-g2-ultra-dripn/snazzy-s-storm-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-dripn-50000-spritz-ice": "images/products/pods/level-x/level-x-g2-ultra-dripn/spritz-ice-50000-puffs.webp",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-blue-razz": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-blue-razz-60000-puffs.webp",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-cherry": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-cherry-60000-puffs.webp",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-grape": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-grape-60000-puffs.png",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-peach-mango": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-peach-mango-60000-puffs.png",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-peppermint": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-peppermint-60000-puffs.png",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-sour-berries": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-sour-berries-60000-puffs.png",
-    "pods-flavour-beast-flavour-beast-unleashed-60000-epic-strawberry-watermelon": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-strawberry-watermelon-60000-puffs.webp",
     "pods-stlth-stlth-loop-max-70000-banana-berry-ice": "images/products/pods/stlth/stlth-loop-max/banana-berry-ice-70000-puffs.webp",
     "pods-stlth-stlth-loop-max-70000-blue-lemon-ice": "images/products/pods/stlth/stlth-loop-max/blue-lemon-ice-70000-puffs.webp",
     "pods-stlth-stlth-loop-max-70000-blue-razz": "images/products/pods/stlth/stlth-loop-max/blue-razz-70000-puffs.webp",
@@ -1743,9 +1968,947 @@
             }
           ]
         }
+      ],
+      "Orbito": [
+        {
+          "model": "Orbito",
+          "puff": "180000",
+          "flavours": [
+            {
+              "flavour": "Berry",
+              "ice": false
+            },
+            {
+              "flavour": "Grape",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Blueberry Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Pomegranate Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Kiwi",
+              "ice": false
+            }
+          ]
+        },
+        {
+          "model": "Orbito",
+          "puff": "120000",
+          "flavours": [
+            {
+              "flavour": "Berry Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Coconut Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Green Apple",
+              "ice": false
+            },
+            {
+              "flavour": "X Mint",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Pomegranate Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Route 11",
+              "ice": false
+            },
+            {
+              "flavour": "Sour Blueberry Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Kiwi Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Berries",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon Peach Dragonfruit",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Oxbar": [
+        {
+          "model": "Oxbar",
+          "puff": "100000",
+          "flavours": [
+            {
+              "flavour": "Blueberry Raspberry Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Blueberry Raspberry Lemon",
+              "ice": false
+            },
+            {
+              "flavour": "Blueberry Raspberry Watermelon",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Lemon",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Watermelon",
+              "ice": false
+            },
+            {
+              "flavour": "Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "M.D.W",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Berry",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Watermelon",
+              "ice": false
+            },
+            {
+              "flavour": "Raspberry Mango",
+              "ice": false
+            },
+            {
+              "flavour": "Raspberry Lemon",
+              "ice": false
+            },
+            {
+              "flavour": "S.K",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Marz": [
+        {
+          "model": "Marz",
+          "puff": "70000",
+          "flavours": [
+            {
+              "flavour": "Blue Razz Cherry",
+              "ice": false
+            },
+            {
+              "flavour": "Cosmic Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Frizzy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Burst",
+              "ice": false
+            },
+            {
+              "flavour": "Juicy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Mango Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Raspberry Grape",
+              "ice": false
+            },
+            {
+              "flavour": "Triple Triple Berries",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "STLTH": [
+        {
+          "model": "STLTH",
+          "puff": "8000",
+          "flavours": [
+            {
+              "flavour": "Arctic Mint",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz Lemon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Punch Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Ice Mint",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach Mint Ice",
+              "ice": true
+            }
+          ]
+        },
+        {
+          "model": "STLTH",
+          "puff": "60000",
+          "flavours": [
+            {
+              "flavour": "Banana Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz Lemon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Maui Punch Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Berry",
+              "ice": false
+            },
+            {
+              "flavour": "Punch Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Lime Ice",
+              "ice": true
+            }
+          ]
+        },
+        {
+          "model": "STLTH",
+          "puff": "70000",
+          "flavours": [
+            {
+              "flavour": "Purple Grape",
+              "ice": false
+            },
+            {
+              "flavour": "Blueberry Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Blast Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Apple Lemon",
+              "ice": false
+            },
+            {
+              "flavour": "Blue Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Banana Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Kiwi Ice",
+              "ice": true
+            }
+          ]
+        }
+      ],
+      "Vice": [
+        {
+          "model": "Vice",
+          "puff": "60000",
+          "flavours": [
+            {
+              "flavour": "Coco Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Flow Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Litty Spritz Ice",
+              "ice": true
+            }
+          ]
+        },
+        {
+          "model": "Vice",
+          "puff": "70000",
+          "flavours": [
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Cherry Blast Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Tango Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Red Classic Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Kiwi Ice",
+              "ice": true
+            }
+          ]
+        },
+        {
+          "model": "Vice",
+          "puff": "80000",
+          "flavours": [
+            {
+              "flavour": "Mint Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Watermelon",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Ice",
+              "ice": true
+            }
+          ]
+        }
+      ],
+      "Ripper X": [
+        {
+          "model": "Ripper X",
+          "puff": "125000",
+          "flavours": [
+            {
+              "flavour": "Bomb Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Hawaiian Red",
+              "ice": false
+            },
+            {
+              "flavour": "Sour Berries",
+              "ice": false
+            },
+            {
+              "flavour": "Triple Berry Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Popin Peach Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Pink Bomb Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Strawberry Kiwi",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Crown Bar": [
+        {
+          "model": "Crown Bar (6mg)",
+          "puff": "75000",
+          "flavours": [
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Magic Love",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Summer Dream",
+              "ice": false
+            },
+            {
+              "flavour": "Two Apple",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Punch",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon Lime",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Geek Bar": [
+        {
+          "model": "STLTH Geek Bar",
+          "puff": "80000",
+          "flavours": [
+            {
+              "flavour": "Banana Bust Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Cherry Classic Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blueberry Watermelon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blueberry Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Blast Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Green Apple Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Ice Mint",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Berry Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Purple Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Pop'in Orange Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Purple Grape",
+              "ice": false
+            },
+            {
+              "flavour": "Juicy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Lychee Melon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Rocket Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Red Punch Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Strawberry Twist Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Kiwi Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Blue Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Pop In Route Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour C Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Tropical Mango Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Tangy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Wild Watermelon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Grape Ice",
+              "ice": true
+            }
+          ]
+        },
+        {
+          "model": "Geek Bar Pulse",
+          "puff": "25000",
+          "flavours": [
+            {
+              "flavour": "Banana Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Cherry Blast Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Berry Lime Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Root Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Stranana Orange Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Kiwi",
+              "ice": false
+            },
+            {
+              "flavour": "Tropical Orange Ice",
+              "ice": true
+            }
+          ]
+        },
+        {
+          "model": "Geek Bar Pulse 2",
+          "puff": "80000",
+          "flavours": [
+            {
+              "flavour": "Berry Trio Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Banana Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Dragon Melon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Cherry Blast Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Juicy Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Watermelon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Pink Lemon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Kiwi Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Tropical Mango Ice",
+              "ice": true
+            },
+            {
+              "flavour": "White Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Nectarine Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Punch Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Twist Ice",
+              "ice": true
+            },
+            {
+              "flavour": "White GB Ice",
+              "ice": true
+            }
+          ]
+        }
+      ],
+      "Tank": [
+        {
+          "model": "Tank",
+          "puff": "120000",
+          "flavours": [
+            {
+              "flavour": "Banana Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Classic Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Mixed Berries",
+              "ice": false
+            },
+            {
+              "flavour": "White Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Super Spearmint",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Ice",
+              "ice": true
+            }
+          ]
+        }
       ]
     },
     "pods": {
+      "Ripper X": [
+        {
+          "model": "Ripper X by RuffPuff",
+          "puff": "75000",
+          "flavours": [
+            {
+              "flavour": "Blood Orange Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Raspberry Cherry",
+              "ice": false
+            },
+            {
+              "flavour": "Bomb Blue Razz Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Bubbly Strawberry Watermelon",
+              "ice": false
+            },
+            {
+              "flavour": "C. Macchiato",
+              "ice": false
+            },
+            {
+              "flavour": "Canada",
+              "ice": false
+            },
+            {
+              "flavour": "Classico Cherry Ice",
+              "ice": true
+            },
+            {
+              "flavour": "D.P",
+              "ice": false
+            },
+            {
+              "flavour": "D.P Cherry",
+              "ice": false
+            },
+            {
+              "flavour": "Epic Fruit Bomb",
+              "ice": false
+            },
+            {
+              "flavour": "Fruit Ranger",
+              "ice": false
+            },
+            {
+              "flavour": "Grape Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Hawaiian Red",
+              "ice": false
+            },
+            {
+              "flavour": "Mango Peach",
+              "ice": false
+            },
+            {
+              "flavour": "N Rainbow",
+              "ice": false
+            },
+            {
+              "flavour": "Orange Fizz",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Raspberry",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Rings Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Strawberry Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Peachy Fuz",
+              "ice": false
+            },
+            {
+              "flavour": "Pink Bomb Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Purple Fizz",
+              "ice": false
+            },
+            {
+              "flavour": "Rainbow",
+              "ice": false
+            },
+            {
+              "flavour": "S Berries",
+              "ice": false
+            },
+            {
+              "flavour": "Skt Wild Berry",
+              "ice": false
+            },
+            {
+              "flavour": "Sour Blue Razz Catchy Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Sour Cherry B.G",
+              "ice": false
+            },
+            {
+              "flavour": "Sour Tropical Catchy Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Spritz",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Banana",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Vanilla Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Swedish",
+              "ice": false
+            },
+            {
+              "flavour": "Triple Berry Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Ultimate Fruit Punch",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon Sour Peach",
+              "ice": false
+            },
+            {
+              "flavour": "White G.B",
+              "ice": false
+            },
+            {
+              "flavour": "Wild White Grape Iced",
+              "ice": true
+            }
+          ]
+        }
+      ],
       "Level X": [
         {
           "model": "Level X M Series (Flavour Beast)",
@@ -2068,42 +3231,6 @@
             {
               "flavour": "Spritz Ice",
               "ice": true
-            }
-          ]
-        }
-      ],
-      "Flavour Beast": [
-        {
-          "model": "Flavour Beast Unleashed",
-          "puff": "60000",
-          "flavours": [
-            {
-              "flavour": "Epic Blue Razz",
-              "ice": false
-            },
-            {
-              "flavour": "Epic Cherry",
-              "ice": false
-            },
-            {
-              "flavour": "Epic Grape",
-              "ice": false
-            },
-            {
-              "flavour": "Epic Peach Mango",
-              "ice": false
-            },
-            {
-              "flavour": "Epic Peppermint",
-              "ice": true
-            },
-            {
-              "flavour": "Epic Sour Berries",
-              "ice": false
-            },
-            {
-              "flavour": "Epic Strawberry Watermelon",
-              "ice": false
             }
           ]
         }

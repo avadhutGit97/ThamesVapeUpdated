@@ -220,12 +220,15 @@
         </div>`;
     }
 
-    function renderSelectionCard({ href, title, subtitle, imageBrand, imageModel = '', imageCategory = '', placeholderSubtitle = '', cardClass = '', titleClass = 'h5 mb-1' }) {
+    function renderSelectionCard({ href, title, subtitle, imageBrand, imageModel = '', imageCategory = '', imageSrc = '', placeholderSubtitle = '', cardClass = '', titleClass = 'h5 mb-1' }) {
         let imgHtml = '';
-        if (imageModel || imageBrand) {
+        if (imageSrc || imageModel || imageBrand) {
             const displayLabel = imageModel || imageBrand;
             const placeholderSrc = getBrandPlaceholderImage(displayLabel, placeholderSubtitle);
-            const customSrc = (imageModel ? getModelImageSrc(imageModel, imageBrand, imageCategory) : getBrandImageSrc(imageBrand, imageCategory)) || placeholderSrc;
+            const customSrc =
+                imageSrc ||
+                (imageModel ? getModelImageSrc(imageModel, imageBrand, imageCategory) : getBrandImageSrc(imageBrand, imageCategory)) ||
+                placeholderSrc;
             const onErrorAttr = customSrc !== placeholderSrc
                 ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
                 : '';
@@ -1248,6 +1251,7 @@
                             title: brandName,
                             subtitle: 'View all flavours →',
                             imageBrand: brandName,
+                            imageCategory: 'disposables',
                             cardClass: 'cv-brand-card',
                             titleClass: 'mb-0'
                         })}
@@ -1428,6 +1432,7 @@
                                     imageBrand: showBrandImage ? selectedBrandObj.name : '',
                                     imageModel: showBrandImage ? (pf.title || '') : '',
                                     imageCategory: state.category,
+                                    imageSrc: showBrandImage ? ((pf.products.find((p) => p.image) || {}).image || '') : '',
                                     placeholderSubtitle: pf.optionLabel || pf.label,
                                     cardClass: stepCardClass
                                 })}
