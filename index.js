@@ -1110,20 +1110,6 @@
             ? `<span class="badge badge-warning text-dark font-weight-bold px-2 py-1" style="font-size: 0.7rem;">LOW STOCK (${product.stockLevel})</span>`
             : `<span class="badge badge-light border text-muted font-weight-bold px-2 py-1" style="font-size: 0.65rem;">IN STOCK</span>`;
 
-        const propsEntries = Object.entries(product.properties || {}).slice(0, 2);
-        const chipsHtml = propsEntries.length
-            ? `<div class="d-flex flex-wrap mb-2">
-                ${propsEntries
-                    .map(
-                        ([k, v]) => `
-                    <span class="badge badge-light border text-muted small py-1 px-2 mr-1 mb-1" style="font-size: 0.7rem;">
-                        <strong>${escapeHtml(k)}:</strong> ${escapeHtml(v)}
-                    </span>`
-                    )
-                    .join('')}
-               </div>`
-            : '';
-
         const savingsHtml =
             product.hasSale && product.rrp > product.price
                 ? `<span class="text-muted small ml-1"><s>${formatPrice(product.rrp, currency)}</s></span>
@@ -1162,8 +1148,6 @@
                         <h3 class="h6 font-weight-bold text-dark mb-2 text-truncate-2" style="min-height: 42px; line-height: 1.35;">
                             <a href="${detailUrl}" class="cv-prod-title">${escapeHtml(product.name)}</a>
                         </h3>
-
-                        ${chipsHtml}
                     </div>
 
                     <div>
