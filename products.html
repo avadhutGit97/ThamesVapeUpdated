@@ -21,13 +21,13 @@
     <div id="toast-container" class="cart-preview-container"></div>
 
     <main class="container-fluid px-2 px-sm-3 px-lg-4 py-3 py-lg-4 flex-grow-1 d-flex flex-column">
-      <div class="row flex-grow-1 align-items-stretch tv-catalog-row">
-        <!-- Left Category Sidebar (Desktop + Mobile, full height to bottom) -->
-        <aside class="col-auto col-lg-2 d-flex flex-column tv-cat-aside">
-            <div class="tv-cat-sidebar flex-grow-1" id="catalog-sidebar"></div>
+      <div class="row flex-grow-1 tv-catalog-row">
+        <!-- Mobile-only Bottom Horizontal Category Bar (hidden on desktop >= 992px) -->
+        <aside class="d-lg-none tv-cat-aside">
+            <div class="tv-cat-sidebar" id="catalog-sidebar"></div>
         </aside>
 
-        <div class="col col-lg-10 tv-catalog-main">
+        <div class="col-12 tv-catalog-main">
         <!-- Page Header & Inline Brand/Flavour Search -->
         <div class="row align-items-center mb-3">
             <div class="col-12 col-md-6 text-center text-md-left mb-2 mb-md-0">

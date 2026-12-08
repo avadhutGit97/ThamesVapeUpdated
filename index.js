@@ -750,7 +750,7 @@
             <!-- Desktop Unified Header (Taller, balanced title bar) -->
             <div class="row d-none d-lg-flex no-gutters bg-black text-light align-items-stretch tv-desktop-header" style="border-bottom: 3px solid #10b981;">
                 <div class="col-lg-3 d-flex flex-column justify-content-center pl-4 pr-3 py-3" style="border-right: 1px solid #1f2937;">
-                    <a class="navbar-brand py-0 m-0 d-flex align-items-center w-100" href="index.html">
+                    <a class="navbar-brand py-0 m-0 d-flex align-items-center w-100" href="products.html?category=disposables">
                         <div class="d-inline-flex align-items-center logo-container">
                             <div class="logo-icon-box logo-icon-box-lg mr-3">
                                 <i class="fa-solid fa-cloud text-success" style="font-size: 3.2rem;"></i>
@@ -833,7 +833,7 @@
                     </div>
 
                     <div class="col-6 my-auto text-center">
-                        <a class="navbar-brand py-0 m-0" href="index.html">
+                        <a class="navbar-brand py-0 m-0" href="products.html?category=disposables">
                             <div class="d-inline-flex align-items-center logo-container">
                                 <div class="logo-icon-box logo-icon-box-sm mr-2">
                                     <i class="fa-solid fa-cloud text-success" style="font-size: 1.8rem;"></i>
@@ -1845,7 +1845,7 @@
         mainEl.innerHTML = `
             <nav aria-label="breadcrumb" class="mb-4">
                 <ol class="breadcrumb bg-light p-2 px-3 rounded small">
-                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="products.html?category=disposables">Home</a></li>
                     <li class="breadcrumb-item"><a href="products.html">Products</a></li>
                     <li class="breadcrumb-item"><a href="${buildUrl('products.html', { category: product.category })}">${escapeHtml(product.categoryName)}</a></li>
                     <li class="breadcrumb-item"><a href="${buildUrl('products.html', { category: product.category, brand: product.brand })}">${escapeHtml(product.brand)}</a></li>
