@@ -101,7 +101,6 @@
     "STLTH Loop": "images/models/stlth-loop.png",
     "Z-Pods 20mg": "images/models/z-pods-20mg.webp",
     "Pop Hit Hybrid 20mg": "images/models/pop-hit-hybrid-20mg.webp",
-    "Pop Hit Hybrid G.O.A.T 20mg": "images/models/pop-hit-hybrid-g-o-a-t-20mg.png",
     "Flavour Beast Salts": "images/models/flavour-beast-salts.webp",
     "Flavour Beast Unleashed Salts": "images/models/flavour-beast-unleashed-salts.webp",
     "Flavour Beast Unleashed Cravin Salts": "images/models/flavour-beast-unleashed-cravin-salts.png",
@@ -716,9 +715,6 @@
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-tropical-blast": "images/products/pods/pop-hit/pop-hit-hybrid-20mg/tropical-blast-3x2ml.png",
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-tropical-chill": "images/products/pods/pop-hit/pop-hit-hybrid-20mg/tropical-chill-3x2ml.png",
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-true-north-sparkle": "images/products/pods/pop-hit/pop-hit-hybrid-20mg/true-north-sparkle-3x2ml.png",
-    "pods-pop-hit-pop-hit-hybrid-g-o-a-t-20mg-3x2ml-ch-yu": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/ch-yu-3x2ml.png",
-    "pods-pop-hit-pop-hit-hybrid-g-o-a-t-20mg-3x2ml-gb-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/gb-ice-3x2ml.png",
-    "pods-pop-hit-pop-hit-hybrid-g-o-a-t-20mg-3x2ml-watermelon-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/watermelon-ice-3x2ml.png",
     "juice-flavour-beast-flavour-beast-salts-30ml-bomb-blue-razz-0mg": "images/products/juice/flavour-beast/flavour-beast-salts/bomb-blue-razz-30ml-0mg.jpg",
     "juice-flavour-beast-flavour-beast-salts-30ml-trippin-triple-berry-0mg": "images/products/juice/flavour-beast/flavour-beast-salts/trippin-triple-berry-30ml-0mg.webp",
     "juice-flavour-beast-flavour-beast-salts-30ml-weekend-watermelon-0mg": "images/products/juice/flavour-beast/flavour-beast-salts/weekend-watermelon-30ml-0mg.jpg",
@@ -896,7 +892,10 @@
     "other-uwell-caliburn-devices-vape-devices-caliburn-g5-lite": "images/products/other/uwell-caliburn/devices/caliburn-g5-lite-vape-devices.webp",
     "other-uwell-caliburn-devices-vape-devices-caliburn-g3-mini": "images/products/other/uwell-caliburn/devices/caliburn-g3-mini-vape-devices.jpg",
     "other-vaporesso-devices-vape-devices-vaporesso-eco-mini": "images/products/other/vaporesso/devices/vaporesso-eco-mini-vape-devices.webp",
-    "other-vaporesso-devices-vape-devices-vaporesso-xros": "images/products/other/vaporesso/devices/vaporesso-xros-vape-devices.webp"
+    "other-vaporesso-devices-vape-devices-vaporesso-xros": "images/products/other/vaporesso/devices/vaporesso-xros-vape-devices.webp",
+    "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-ch-yu": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/ch-yu-3x2ml.png",
+    "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-gb-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/gb-ice-3x2ml.png",
+    "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-watermelon-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/watermelon-ice-3x2ml.png"
   },
   "inventory": {
     "disposables": {
@@ -3616,13 +3615,7 @@
             {
               "flavour": "True North Sparkle",
               "ice": false
-            }
-          ]
-        },
-        {
-          "model": "Pop Hit Hybrid G.O.A.T 20mg",
-          "size": "3x2mL",
-          "flavours": [
+            },
             {
               "flavour": "Ch-Yu",
               "ice": false
