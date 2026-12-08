@@ -226,7 +226,8 @@
             ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
             : '';
         const juiceClass = product && product.category === 'juice' ? ' cv-img-juice' : '';
-        return `<div class="${boxClass}${juiceClass}">
+        const breezeMegaClass = product && String(product.model || '').toLowerCase() === 'breeze mega' ? ' cv-img-breeze-mega' : '';
+        return `<div class="${boxClass}${juiceClass}${breezeMegaClass}">
             <img src="${escapeHtml(src)}" alt="${escapeHtml(product.name || '')}" loading="lazy"${onErrorAttr}>
         </div>`;
     }
@@ -244,7 +245,8 @@
                 ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
                 : '';
             const juiceClass = imageCategory === 'juice' ? ' cv-img-juice' : '';
-            imgHtml = `<div class="cv-brand-img-box${juiceClass} mb-3">
+            const breezeMegaClass = String(imageModel || '').toLowerCase() === 'breeze mega' ? ' cv-img-breeze-mega' : '';
+            imgHtml = `<div class="cv-brand-img-box${juiceClass}${breezeMegaClass} mb-3">
                     <img src="${escapeHtml(customSrc)}" alt="${escapeHtml(displayLabel)}"${onErrorAttr}>
                </div>`;
         }

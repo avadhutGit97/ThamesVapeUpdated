@@ -87,6 +87,7 @@
     .cv-brand-card, .cv-product-card, .hover-grow { padding: 10px !important; }
     .cv-brand-img-box { aspect-ratio: 1 / 1; margin-bottom: 0.5rem !important; }
     .cv-brand-img-box img, .cv-product-img-box img { transform: scale(1.04); }
+    .cv-img-breeze-mega img { transform: none; max-width: 100%; }
     .cv-product-img-box { height: 140px; margin-bottom: 0.5rem !important; }
     .cv-product-img-box img { max-height: 132px; }
     .cv-img-juice img { transform: scale(1.1); }

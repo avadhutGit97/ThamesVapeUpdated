@@ -305,6 +305,22 @@ a:hover {
     transform: scale(1.28);
 }
 
+.cv-img-breeze-mega img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+}
+
+.cv-product-card:hover .cv-img-breeze-mega img,
+.cv-brand-card:hover .cv-img-breeze-mega img,
+.hover-grow:hover .cv-img-breeze-mega img {
+    transform: scale(1.04);
+}
+
 .cv-detail-img-box.cv-img-juice img {
     transform: scale(1.26);
 }
