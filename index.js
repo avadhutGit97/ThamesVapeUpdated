@@ -291,9 +291,22 @@
         }
     }
 
+    function formatPuffShort(optionKey) {
+        if (/^\d+$/.test(optionKey)) {
+            const num = Number(optionKey);
+            if (num >= 1000) {
+                const kVal = num / 1000;
+                const kStr = Number.isInteger(kVal) ? String(kVal) : kVal.toFixed(1).replace(/\.0$/, '');
+                return `${kStr}K`;
+            }
+            return num.toLocaleString('en-US');
+        }
+        return optionKey;
+    }
+
     function formatOptionLabel(categoryCode, optionKey) {
         if ((categoryCode === 'disposables' || categoryCode === 'pods') && /^\d+$/.test(optionKey)) {
-            return `${Number(optionKey).toLocaleString('en-US')} Puffs`;
+            return `${formatPuffShort(optionKey)} Puffs`;
         }
         return optionKey;
     }
@@ -364,7 +377,7 @@
                         const stockLevel = Number(entry.stockLevel ?? defaultStock);
                         const image = entry.image || productImages[fullSlug] || modelImages[modelName] || brandImages[brand] || '';
                         const nicSuffix = nic ? ` (${nic})` : '';
-                        const displayModel = modelName === brand ? `${brand} ${optionKey}` : modelName;
+                        const displayModel = modelName === brand ? `${brand} ${formatPuffShort(optionKey)}` : modelName;
                         const productName = isDeviceCat
                             ? (flavour.toLowerCase().startsWith(brand.toLowerCase().split(' ')[0])
                                 ? flavour
@@ -1051,6 +1064,24 @@
     // -------------------------------------------------------------------------
     // Shared Product Card Renderer & Quantity Stepper Delegation
     // -------------------------------------------------------------------------
+    function formatCardProductTitle(product) {
+        const name = String((product && product.name) || '').trim();
+        const brand = String((product && product.brand) || '').trim();
+        if (!name || !brand) return name;
+
+        const lowerName = name.toLowerCase();
+        const lowerBrand = brand.toLowerCase();
+        let stripped = name;
+
+        if (lowerName.startsWith(`${lowerBrand} - `)) {
+            stripped = name.slice(brand.length + 3).trim();
+        } else if (lowerName.startsWith(`${lowerBrand} `)) {
+            stripped = name.slice(brand.length + 1).trim();
+        }
+
+        return stripped || name;
+    }
+
     function renderProductCard(product, currency = STORE_DEFAULTS.currency) {
         const badgeHtml = product.label
             ? `<span class="badge ${getLabelBadgeClass(product.label)} font-weight-bold px-2 py-1 text-uppercase" style="font-size: 0.72rem; letter-spacing: 0.5px;">${escapeHtml(product.label)}</span>`
@@ -1078,6 +1109,7 @@
             : '';
 
         const detailUrl = buildUrl('product-detail.html', { slug: product.slug });
+        const cardTitle = formatCardProductTitle(product);
 
         return `
             <div class="card h-100 my-2 mx-auto p-3 text-dark rounded border cv-product-card shadow-sm">
@@ -1100,7 +1132,7 @@
                         </div>
 
                         <h3 class="h6 font-weight-bold text-dark mb-2 text-truncate-2" style="min-height: 42px; line-height: 1.35;">
-                            <a href="${detailUrl}" class="cv-prod-title">${escapeHtml(product.name)}</a>
+                            <a href="${detailUrl}" class="cv-prod-title">${escapeHtml(cardTitle)}</a>
                         </h3>
                     </div>
 
