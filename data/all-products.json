@@ -18,10 +18,10 @@
     {
       "id": 14,
       "code": "other",
-      "name": "Other"
+      "name": "Devices & Other"
     }
   ],
-  "totalProducts": 768,
+  "totalProducts": 779,
   "products": [
     {
       "id": 100,
@@ -17085,6 +17085,237 @@
         "Ice": "Yes (Iced)"
       },
       "details": "Authentic Twelve Monkeys Iced Salts (30mL) in Matata (20mg)."
+    },
+    {
+      "id": 868,
+      "sku": "OTHER-SMOK-DEVICES-VAPE-DEVICES-NORD-6",
+      "name": "SMOK Nord 6",
+      "slug": "other-smok-devices-vape-devices-nord-6",
+      "brand": "SMOK",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/smok/devices/nord-6-vape-devices.jpg",
+      "properties": {
+        "Device": "Nord 6",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic SMOK Nord 6 (Vape Devices)."
+    },
+    {
+      "id": 869,
+      "sku": "OTHER-SMOK-DEVICES-VAPE-DEVICES-NORD-5",
+      "name": "SMOK Nord 5",
+      "slug": "other-smok-devices-vape-devices-nord-5",
+      "brand": "SMOK",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/smok/devices/nord-5-vape-devices.webp",
+      "properties": {
+        "Device": "Nord 5",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic SMOK Nord 5 (Vape Devices)."
+    },
+    {
+      "id": 870,
+      "sku": "OTHER-SMOK-DEVICES-VAPE-DEVICES-IPX-80",
+      "name": "SMOK IPX 80",
+      "slug": "other-smok-devices-vape-devices-ipx-80",
+      "brand": "SMOK",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/smok/devices/ipx-80-vape-devices.webp",
+      "properties": {
+        "Device": "IPX 80",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic SMOK IPX 80 (Vape Devices)."
+    },
+    {
+      "id": 871,
+      "sku": "OTHER-UWELL-CALIBURN-DEVICES-VAPE-DEVICES-CALIBURN-G4",
+      "name": "Uwell Caliburn G4",
+      "slug": "other-uwell-caliburn-devices-vape-devices-caliburn-g4",
+      "brand": "Uwell Caliburn",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/uwell-caliburn/devices/caliburn-g4-vape-devices.webp",
+      "properties": {
+        "Device": "Caliburn G4",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Uwell Caliburn G4 (Vape Devices)."
+    },
+    {
+      "id": 872,
+      "sku": "OTHER-UWELL-CALIBURN-DEVICES-VAPE-DEVICES-CALIBURN-G5",
+      "name": "Uwell Caliburn G5",
+      "slug": "other-uwell-caliburn-devices-vape-devices-caliburn-g5",
+      "brand": "Uwell Caliburn",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/uwell-caliburn/devices/caliburn-g5-vape-devices.webp",
+      "properties": {
+        "Device": "Caliburn G5",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Uwell Caliburn G5 (Vape Devices)."
+    },
+    {
+      "id": 873,
+      "sku": "OTHER-UWELL-CALIBURN-DEVICES-VAPE-DEVICES-CALIBURN-G5-PRO",
+      "name": "Uwell Caliburn G5 Pro",
+      "slug": "other-uwell-caliburn-devices-vape-devices-caliburn-g5-pro",
+      "brand": "Uwell Caliburn",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/uwell-caliburn/devices/caliburn-g5-pro-vape-devices.webp",
+      "properties": {
+        "Device": "Caliburn G5 Pro",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Uwell Caliburn G5 Pro (Vape Devices)."
+    },
+    {
+      "id": 874,
+      "sku": "OTHER-UWELL-CALIBURN-DEVICES-VAPE-DEVICES-CALIBURN-KOKO",
+      "name": "Uwell Caliburn Koko",
+      "slug": "other-uwell-caliburn-devices-vape-devices-caliburn-koko",
+      "brand": "Uwell Caliburn",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/uwell-caliburn/devices/caliburn-koko-vape-devices.jpg",
+      "properties": {
+        "Device": "Caliburn Koko",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Uwell Caliburn Koko (Vape Devices)."
+    },
+    {
+      "id": 875,
+      "sku": "OTHER-UWELL-CALIBURN-DEVICES-VAPE-DEVICES-CALIBURN-G5-LITE",
+      "name": "Uwell Caliburn G5 Lite",
+      "slug": "other-uwell-caliburn-devices-vape-devices-caliburn-g5-lite",
+      "brand": "Uwell Caliburn",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/uwell-caliburn/devices/caliburn-g5-lite-vape-devices.webp",
+      "properties": {
+        "Device": "Caliburn G5 Lite",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Uwell Caliburn G5 Lite (Vape Devices)."
+    },
+    {
+      "id": 876,
+      "sku": "OTHER-UWELL-CALIBURN-DEVICES-VAPE-DEVICES-CALIBURN-G3-MINI",
+      "name": "Uwell Caliburn G3 Mini",
+      "slug": "other-uwell-caliburn-devices-vape-devices-caliburn-g3-mini",
+      "brand": "Uwell Caliburn",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/uwell-caliburn/devices/caliburn-g3-mini-vape-devices.jpg",
+      "properties": {
+        "Device": "Caliburn G3 Mini",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Uwell Caliburn G3 Mini (Vape Devices)."
+    },
+    {
+      "id": 877,
+      "sku": "OTHER-VAPORESSO-DEVICES-VAPE-DEVICES-VAPORESSO-ECO-MINI",
+      "name": "Vaporesso Eco Mini",
+      "slug": "other-vaporesso-devices-vape-devices-vaporesso-eco-mini",
+      "brand": "Vaporesso",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/vaporesso/devices/vaporesso-eco-mini-vape-devices.webp",
+      "properties": {
+        "Device": "Vaporesso Eco Mini",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Vaporesso Eco Mini (Vape Devices)."
+    },
+    {
+      "id": 878,
+      "sku": "OTHER-VAPORESSO-DEVICES-VAPE-DEVICES-VAPORESSO-XROS",
+      "name": "Vaporesso XROS",
+      "slug": "other-vaporesso-devices-vape-devices-vaporesso-xros",
+      "brand": "Vaporesso",
+      "model": "Devices",
+      "stepKey": "devices-vape-devices",
+      "category": "other",
+      "categoryName": "Devices & Other",
+      "label": "",
+      "stockLevel": 25,
+      "inStock": true,
+      "image": "images/products/other/vaporesso/devices/vaporesso-xros-vape-devices.webp",
+      "properties": {
+        "Device": "Vaporesso XROS",
+        "Category": "Devices",
+        "Type": "Vape Devices"
+      },
+      "details": "Authentic Vaporesso XROS (Vape Devices)."
     }
   ]
 }

@@ -18,7 +18,7 @@
     {
       "id": 14,
       "code": "other",
-      "name": "Other"
+      "name": "Devices & Other"
     }
   ],
   "defaults": {
@@ -53,7 +53,10 @@
     "Brew House": "images/brands/brew-house.jpg",
     "ORO": "images/brands/oro.jpg",
     "Chill": "images/brands/chill.jpg",
-    "Twelve Monkeys": "images/brands/twelve-monkeys.webp"
+    "Twelve Monkeys": "images/brands/twelve-monkeys.webp",
+    "SMOK": "images/brands/smok.webp",
+    "Uwell Caliburn": "images/brands/uwell-caliburn.jpg",
+    "Vaporesso": "images/brands/vaporesso.webp"
   },
   "modelImages": {
     "Breeze Mega": "images/models/breeze-mega.png",
@@ -109,7 +112,8 @@
     "Brew House": "images/models/brew-house.jpg",
     "ORO": "images/models/oro.jpg",
     "Chill": "images/models/chill.jpg",
-    "Twelve Monkeys Iced Salts": "images/models/twelve-monkeys-iced-salts.webp"
+    "Twelve Monkeys Iced Salts": "images/models/twelve-monkeys-iced-salts.webp",
+    "Devices": ""
   },
   "productImages": {
     "pods-flavour-beast-flavour-beast-unleashed-60000-epic-blue-razz": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-blue-razz-60000-puffs.webp",
@@ -881,7 +885,18 @@
     "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-hakuna-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/hakuna-30ml-20mg.webp",
     "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-kanzi-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/kanzi-30ml-20mg.webp",
     "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-mangabeys-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/mangabeys-30ml-20mg.png",
-    "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-matata-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/matata-30ml-20mg.png"
+    "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-matata-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/matata-30ml-20mg.png",
+    "other-smok-devices-vape-devices-nord-6": "images/products/other/smok/devices/nord-6-vape-devices.jpg",
+    "other-smok-devices-vape-devices-nord-5": "images/products/other/smok/devices/nord-5-vape-devices.webp",
+    "other-smok-devices-vape-devices-ipx-80": "images/products/other/smok/devices/ipx-80-vape-devices.webp",
+    "other-uwell-caliburn-devices-vape-devices-caliburn-g4": "images/products/other/uwell-caliburn/devices/caliburn-g4-vape-devices.webp",
+    "other-uwell-caliburn-devices-vape-devices-caliburn-g5": "images/products/other/uwell-caliburn/devices/caliburn-g5-vape-devices.webp",
+    "other-uwell-caliburn-devices-vape-devices-caliburn-g5-pro": "images/products/other/uwell-caliburn/devices/caliburn-g5-pro-vape-devices.webp",
+    "other-uwell-caliburn-devices-vape-devices-caliburn-koko": "images/products/other/uwell-caliburn/devices/caliburn-koko-vape-devices.jpg",
+    "other-uwell-caliburn-devices-vape-devices-caliburn-g5-lite": "images/products/other/uwell-caliburn/devices/caliburn-g5-lite-vape-devices.webp",
+    "other-uwell-caliburn-devices-vape-devices-caliburn-g3-mini": "images/products/other/uwell-caliburn/devices/caliburn-g3-mini-vape-devices.jpg",
+    "other-vaporesso-devices-vape-devices-vaporesso-eco-mini": "images/products/other/vaporesso/devices/vaporesso-eco-mini-vape-devices.webp",
+    "other-vaporesso-devices-vape-devices-vaporesso-xros": "images/products/other/vaporesso/devices/vaporesso-xros-vape-devices.webp"
   },
   "inventory": {
     "disposables": {
@@ -4542,6 +4557,76 @@
               "flavour": "Matata",
               "nicotine": "20mg",
               "ice": true
+            }
+          ]
+        }
+      ]
+    },
+    "other": {
+      "SMOK": [
+        {
+          "model": "Devices",
+          "size": "Vape Devices",
+          "flavours": [
+            {
+              "flavour": "Nord 6",
+              "ice": false
+            },
+            {
+              "flavour": "Nord 5",
+              "ice": false
+            },
+            {
+              "flavour": "IPX 80",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Uwell Caliburn": [
+        {
+          "model": "Devices",
+          "size": "Vape Devices",
+          "flavours": [
+            {
+              "flavour": "Caliburn G4",
+              "ice": false
+            },
+            {
+              "flavour": "Caliburn G5",
+              "ice": false
+            },
+            {
+              "flavour": "Caliburn G5 Pro",
+              "ice": false
+            },
+            {
+              "flavour": "Caliburn Koko",
+              "ice": false
+            },
+            {
+              "flavour": "Caliburn G5 Lite",
+              "ice": false
+            },
+            {
+              "flavour": "Caliburn G3 Mini",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Vaporesso": [
+        {
+          "model": "Devices",
+          "size": "Vape Devices",
+          "flavours": [
+            {
+              "flavour": "Vaporesso Eco Mini",
+              "ice": false
+            },
+            {
+              "flavour": "Vaporesso XROS",
+              "ice": false
             }
           ]
         }

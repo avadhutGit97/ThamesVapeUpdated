@@ -161,8 +161,40 @@
     margin-top: 4px;
 }
 
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
+    .hero-banner-section {
+        padding: 28px 0 36px;
+    }
+
     .hero-heading {
-        font-size: 2rem;
+        font-size: 1.95rem;
+        letter-spacing: -0.5px;
+    }
+
+    .hero-subtext {
+        font-size: 0.96rem;
+    }
+
+    .section-title {
+        font-size: 1.35rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .trust-badge-box {
+        padding: 14px;
+    }
+
+    .cv-cat-tile {
+        padding: 18px 14px;
+    }
+
+    .cv-cat-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 1.35rem;
+        margin-bottom: 10px;
     }
 }

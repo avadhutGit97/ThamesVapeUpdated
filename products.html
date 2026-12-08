@@ -13,20 +13,43 @@
     <link rel="stylesheet" href="css/age-verification.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/mobile.css">
 </head>
 <body class="d-flex flex-column" data-page="products">
     <header id="site-header" class="container-fluid px-0"></header>
 
     <div id="toast-container" class="cart-preview-container"></div>
 
-    <main class="container my-4 mx-auto px-3">
-        <!-- Page Header & Clean Breadcrumb -->
+    <main class="container-fluid px-2 px-sm-3 px-lg-4 py-3 py-lg-4 flex-grow-1 d-flex flex-column">
+      <div class="row flex-grow-1 align-items-stretch tv-catalog-row">
+        <!-- Left Category Sidebar (Desktop + Mobile, full height to bottom) -->
+        <aside class="col-auto col-lg-2 d-flex flex-column tv-cat-aside">
+            <div class="tv-cat-sidebar flex-grow-1" id="catalog-sidebar"></div>
+        </aside>
+
+        <div class="col col-lg-10 tv-catalog-main">
+        <!-- Page Header & Inline Brand/Flavour Search -->
         <div class="row align-items-center mb-3">
-            <div class="col-12 text-center text-md-left">
+            <div class="col-12 col-md-6 text-center text-md-left mb-2 mb-md-0">
                 <h1 class="h3 font-weight-bold text-uppercase text-dark m-0" id="products-page-heading">
                     Disposables
                 </h1>
                 <p class="text-muted small m-0 mt-1" id="products-page-subheading">Select a brand to view puff counts and flavours</p>
+            </div>
+            <div class="col-12 col-md-6" id="products-inline-search-wrap">
+                <form class="js-inline-catalog-search" role="search">
+                    <div class="input-group">
+                        <input type="search" id="catalog-inline-search" class="form-control" placeholder="Search brands, models, flavours..." aria-label="Search current brand or category">
+                        <div class="input-group-append">
+                            <button type="button" id="catalog-inline-search-clear" class="btn btn-outline-secondary d-none" aria-label="Clear search">
+                                <i class="fa-solid fa-times"></i>
+                            </button>
+                            <button type="submit" class="btn btn-cv-green font-weight-bold px-3" aria-label="Search">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
             </div>
         </div>
 
@@ -45,6 +68,8 @@
 
         <!-- Pagination -->
         <nav aria-label="Product catalog pagination" id="products-pagination"></nav>
+        </div>
+      </div>
     </main>
 
     <footer id="site-footer"></footer>

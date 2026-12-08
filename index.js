@@ -9,7 +9,7 @@
 
     const STORE_DEFAULTS = {
         name: 'ThamesVape',
-        currency: '€',
+        currency: '$',
         freeShippingQualifier: 100,
         standardShippingPercentage: 15,
         standardShippingMinimum: 4.99
@@ -79,7 +79,7 @@
         pods: { icon: 'fa-solid fa-cubes', description: 'Pre-filled and replacement pods' },
         juice: { icon: 'fa-solid fa-droplet', description: 'Nic salts and premium e-liquids' },
         devices: { icon: 'fa-solid fa-microchip', description: 'Vape kits, pod systems & mods' },
-        other: { icon: 'fa-solid fa-layer-group', description: 'Accessories, chargers & hardware' }
+        other: { icon: 'fa-solid fa-microchip', description: 'SMOK, Uwell Caliburn, Vaporesso devices & accessories' }
     };
 
     function slugify(text) {
@@ -122,6 +122,16 @@
             getOptionLabel: (product) => {
                 const props = product.properties || {};
                 return props['Pod Type'] || props.Type || props.type || props.Series || 'Z Pods';
+            }
+        },
+        other: {
+            optionSingular: 'Device Line',
+            optionPlural: 'Device Lines',
+            stepBPrompt: 'Select category for',
+            stepCBackLabel: 'Categories',
+            getOptionLabel: (product) => {
+                const props = product.properties || {};
+                return props.Type || props.Size || 'Vape Devices';
             }
         }
     };
@@ -299,7 +309,7 @@
         const brandImages = raw.brandImages || {};
         const modelImages = raw.modelImages || {};
         const productImages = raw.productImages || {};
-        const categoryNames = { disposables: 'Disposables', pods: 'Pods', juice: 'Juice', other: 'Other' };
+        const categoryNames = { disposables: 'Disposables', pods: 'Pods', juice: 'Juice', other: 'Devices & Other' };
         const expanded = [];
         let nextId = 100;
 
@@ -331,7 +341,10 @@
                         const fSlug = slugify(flavour);
                         const nicSlug = nic ? slugify(nic) : '';
                         const fullSlug = [categoryCode, brandSlug, modelSlug, optSlug, fSlug, nicSlug].filter(Boolean).join('-');
-                        const properties = { Flavour: flavour, Model: modelName };
+                        const isDeviceCat = categoryCode === 'other';
+                        const properties = isDeviceCat
+                            ? { Device: flavour, Category: modelName, Type: optLabel }
+                            : { Flavour: flavour, Model: modelName };
 
                         if (categoryCode === 'disposables') {
                             properties.Puffs = optLabel;
@@ -341,7 +354,9 @@
                             properties.Size = optLabel;
                         }
                         if (nic) properties.Nicotine = nic;
-                        properties.Ice = entry.ice ? 'Yes (Iced)' : 'No';
+                        if (!isDeviceCat) {
+                            properties.Ice = entry.ice ? 'Yes (Iced)' : 'No';
+                        }
 
                         const rawPrice = entry.price ?? optionPrice;
                         const price =
@@ -350,11 +365,21 @@
                         const image = entry.image || productImages[fullSlug] || modelImages[modelName] || brandImages[brand] || '';
                         const nicSuffix = nic ? ` (${nic})` : '';
                         const displayModel = modelName === brand ? `${brand} ${optionKey}` : modelName;
+                        const productName = isDeviceCat
+                            ? (flavour.toLowerCase().startsWith(brand.toLowerCase().split(' ')[0])
+                                ? flavour
+                                : flavour.toLowerCase().startsWith('caliburn') && brand === 'Uwell Caliburn'
+                                ? `Uwell ${flavour}`
+                                : `${brand} ${flavour}`)
+                            : `${displayModel} - ${flavour}${nicSuffix}`;
+                        const productDetails = isDeviceCat
+                            ? `Authentic ${productName} (${optLabel}).`
+                            : `Authentic ${displayModel} (${optLabel}) in ${flavour}${nicSuffix}.`;
 
                         expanded.push({
                             id: nextId++,
                             sku: fullSlug.toUpperCase(),
-                            name: `${displayModel} - ${flavour}${nicSuffix}`,
+                            name: productName,
                             slug: fullSlug,
                             brand,
                             model: modelName,
@@ -370,7 +395,7 @@
                             inStock: stockLevel > 0,
                             image,
                             properties,
-                            details: `Authentic ${displayModel} (${optLabel}) in ${flavour}${nicSuffix}.`
+                            details: productDetails
                         });
                     });
                 });
@@ -722,9 +747,9 @@
             .join('');
 
         headerEl.innerHTML = `
-            <!-- Desktop Unified Header (Logo spans full height of Search + Nav rows) -->
-            <div class="row d-none d-lg-flex no-gutters bg-black text-light align-items-stretch" style="border-bottom: 2px solid #10b981;">
-                <div class="col-lg-3 d-flex align-items-center pl-4 pr-2 py-2" style="border-right: 1px solid #1f2937;">
+            <!-- Desktop Unified Header (Taller, balanced title bar) -->
+            <div class="row d-none d-lg-flex no-gutters bg-black text-light align-items-stretch tv-desktop-header" style="border-bottom: 3px solid #10b981;">
+                <div class="col-lg-3 d-flex flex-column justify-content-center pl-4 pr-3 py-3" style="border-right: 1px solid #1f2937;">
                     <a class="navbar-brand py-0 m-0 d-flex align-items-center w-100" href="index.html">
                         <div class="d-inline-flex align-items-center logo-container">
                             <div class="logo-icon-box logo-icon-box-lg mr-3">
@@ -736,16 +761,19 @@
                             </span>
                         </div>
                     </a>
+                    <div class="small mt-2" style="color: #cbd5e1; font-size: 0.85rem; font-weight: 500;">
+                        <i class="fa-solid fa-location-dot text-success mr-1"></i>178 St Clair St, Chatham, ON
+                    </div>
                 </div>
 
                 <div class="col-lg-9 d-flex flex-column justify-content-between">
-                    <div class="row no-gutters align-items-center px-3 pt-2 pb-2" style="border-bottom: 1px solid #1f2937;">
+                    <div class="row no-gutters align-items-center px-4 py-3" style="border-bottom: 1px solid #1f2937;">
                         <div class="col-lg-7 my-auto">
-                            <form class="form-inline w-100 my-1 js-search-form" action="products.html" method="GET">
+                            <form class="form-inline w-100 js-search-form tv-desktop-search" action="products.html" method="GET">
                                 <div class="input-group w-100 align-items-center">
                                     <input class="form-control rounded-0" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products, brands, flavours..." aria-label="Search">
                                     <div class="input-group-append">
-                                        <button class="form-control rounded-0 btn btn-warning border border-dark my-0 font-weight-bold" type="submit">Search</button>
+                                        <button class="form-control rounded-0 btn btn-warning border border-dark my-0 px-4 font-weight-bold" type="submit">Search</button>
                                     </div>
                                 </div>
                             </form>
@@ -775,23 +803,31 @@
                         </nav>
                     </div>
 
-                    <nav class="navbar navbar-expand-lg bg-black text-light px-3 py-1">
+                    <nav class="navbar navbar-expand-lg bg-black text-light px-4 py-2 d-flex justify-content-between align-items-center tv-desktop-nav">
                         <ul class="navbar-nav text-center text-light font-weight-bold align-items-center">
                             ${navCategoriesHtml}
                             <li class="nav-item">
-                                <a class="nav-link mx-2 ${isAllProductsActive ? 'text-success font-weight-bold' : 'text-white'}" href="products.html?view=all">All Products</a>
+                                <a class="nav-link mx-1 ${isAllProductsActive ? 'text-success font-weight-bold' : 'text-white'}" href="products.html?view=all">All Products</a>
                             </li>
-                            <li class="nav-item"><a class="nav-link text-muted mx-2" href="contact.html">Contact Us</a></li>
+                            <li class="nav-item"><a class="nav-link mx-1 ${currentPage === 'contact' ? 'text-success font-weight-bold' : 'text-white'}" href="contact.html">Contact Us</a></li>
                         </ul>
+                        <div class="tv-header-meta small font-weight-bold text-light">
+                            <a href="tel:5193545151" class="text-light text-nowrap">
+                                <i class="fa-solid fa-phone text-success mr-1"></i>(519) 354-5151
+                            </a>
+                            <span class="text-nowrap" style="color: #d4f039;">
+                                <i class="fa-solid fa-clock text-success mr-1"></i>7:30 AM - 11:00 PM
+                            </span>
+                        </div>
                     </nav>
                 </div>
             </div>
 
             <!-- Mobile Navigation Bar -->
-            <nav class="navbar navbar-expand-lg d-lg-none bg-black text-light px-0" style="border-bottom: 2px solid #10b981;">
-                <div class="row mx-auto w-100 py-2">
+            <nav class="navbar navbar-expand-lg d-lg-none bg-black text-light px-2 py-2" style="border-bottom: 2px solid #10b981;">
+                <div class="row mx-auto w-100 align-items-center no-gutters py-1">
                     <div class="col-3 my-auto d-flex justify-content-start">
-                        <button class="navbar-toggler p-2 border border-secondary" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <button class="navbar-toggler p-2 border border-secondary" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" style="min-width: 44px; min-height: 44px;">
                             <span class="fa-solid fa-bars fa-lg text-light"></span>
                         </button>
                     </div>
@@ -813,13 +849,13 @@
                     <div class="col-3 my-auto p-0">
                         <ul class="list-inline list-unstyled my-auto d-flex justify-content-end align-items-center">
                             <li class="list-inline-item mr-2">
-                                <a class="nav-link px-1 py-1 text-light" href="orders.html" aria-label="Order Tracking">
+                                <a class="nav-link px-2 py-2 text-light" href="orders.html" aria-label="Order Tracking">
                                     <i class="fa-solid fa-box fa-lg"></i>
                                 </a>
                             </li>
 
-                            <li class="list-inline-item mr-2">
-                                <a href="cart.html" class="nav-link px-1 py-1 text-light js-header-cart-link" aria-label="View your cart">
+                            <li class="list-inline-item">
+                                <a href="cart.html" class="nav-link px-2 py-2 text-light js-header-cart-link" aria-label="View your cart">
                                     <div class="position-relative">
                                         <i class="fa-solid fa-cart-shopping fa-lg"></i>
                                         <span class="badge badge-warning badge-pill text-dark position-absolute d-none js-cart-badge" style="top: -8px; right: -10px;">0</span>
@@ -830,36 +866,31 @@
                     </div>
                 </div>
 
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mx-auto text-center text-light py-1 font-weight-bold align-items-center">
+                <div class="collapse navbar-collapse w-100 mt-2" id="navbarSupportedContent">
+                    <ul class="navbar-nav w-100 text-left text-light font-weight-bold tv-mobile-nav-list">
                         ${navCategoriesHtml}
                         <li class="nav-item">
-                            <a class="nav-link mx-2 ${isAllProductsActive ? 'text-success font-weight-bold' : 'text-white'}" href="products.html?view=all">All Products</a>
+                            <a class="nav-link ${isAllProductsActive ? 'text-success font-weight-bold' : 'text-white'}" href="products.html?view=all">All Products</a>
                         </li>
-                        <li class="nav-item"><a class="nav-link text-muted mx-2" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link ${currentPage === 'contact' ? 'text-success font-weight-bold' : 'text-white'}" href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
             </nav>
 
-            <!-- Regulatory & Shipping Banner -->
-            <div class="bg-black border-top border-bottom" style="border-color: #1f2937 !important;">
-                <div class="py-2 text-center small font-weight-bold d-flex flex-wrap justify-content-center align-items-center px-2">
-                    <span class="badge badge-warning text-dark font-weight-bold px-2 py-1 mr-2">19+ ONLY</span>
-                    <span class="text-white mr-3">AGE VERIFIED CANADIAN VAPE STORE</span>
-                    <span class="text-muted d-none d-md-inline">|</span>
-                    <span class="text-warning font-weight-bold ml-md-3">⚡ FREE SHIPPING ON ALL ORDERS OVER ${escapeHtml(catalog.store.currency)}${freeShip}</span>
-                    <span class="text-muted d-none d-lg-inline ml-3">|</span>
-                    <span class="text-success font-weight-bold ml-lg-3 d-none d-lg-inline"><i class="fa-solid fa-shield-halved mr-1"></i> 100% GENUINE PRODUCTS</span>
-                </div>
+            <!-- Mobile Store Info Bar -->
+            <div class="d-lg-none tv-mobile-info-bar">
+                <span><i class="fa-solid fa-location-dot text-success mr-1"></i>178 St Clair St, Chatham, ON</span>
+                <a href="tel:5193545151" class="text-light font-weight-bold"><i class="fa-solid fa-phone text-success mr-1"></i>(519) 354-5151</a>
+                <span style="color: #d4f039;"><i class="fa-solid fa-clock text-success mr-1"></i>7:30 AM - 11:00 PM</span>
             </div>
 
             <!-- Mobile Search Form -->
-            <div class="d-lg-none py-0 my-0">
+            <div class="d-lg-none p-2 bg-black border-bottom" style="border-color: #1f2937 !important;">
                 <form class="form-inline w-100 js-search-form" action="products.html" method="GET">
                     <div class="input-group w-100 align-items-center">
-                        <input class="form-control rounded-0" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products..." aria-label="Search">
+                        <input class="form-control rounded-0" style="height: 42px;" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products, brands, flavours..." aria-label="Search">
                         <div class="input-group-append">
-                            <button class="form-control rounded-0 btn btn-warning border border-dark font-weight-bold" type="submit">Search</button>
+                            <button class="form-control rounded-0 btn btn-warning border border-dark font-weight-bold px-3" style="height: 42px;" type="submit">Search</button>
                         </div>
                     </div>
                 </form>
@@ -928,6 +959,11 @@
                     <p class="text-muted small">
                         ThamesVape is your premier destination for high-capacity disposable vapes, premium salt nicotine e-liquids, pod systems, and accessories. 100% authentic inventory sourced directly from trusted manufacturers.
                     </p>
+                    <ul class="list-unstyled small text-light mb-3">
+                        <li class="mb-1"><i class="fa-solid fa-location-dot text-success mr-2"></i>178 St Clair St, Chatham, ON</li>
+                        <li class="mb-1"><i class="fa-solid fa-phone text-success mr-2"></i><a href="tel:5193545151" class="text-light">(519) 354-5151</a></li>
+                        <li><i class="fa-solid fa-clock text-success mr-2"></i>Store Hours: 7:30 AM - 11:00 PM</li>
+                    </ul>
                     <div class="mt-3">
                         <span class="badge badge-success px-2 py-1 mr-2"><i class="fa-solid fa-lock mr-1"></i> SSL Encrypted</span>
                         <span class="badge badge-info px-2 py-1 mr-2"><i class="fa-solid fa-truck-fast mr-1"></i> Canada Express</span>
@@ -941,7 +977,7 @@
                         <li class="mb-2"><a href="products.html?category=disposables" class="text-muted">Disposables</a></li>
                         <li class="mb-2"><a href="products.html?category=pods" class="text-muted">Pods</a></li>
                         <li class="mb-2"><a href="products.html?category=juice" class="text-muted">Juice</a></li>
-                        <li class="mb-2"><a href="products.html?category=other" class="text-muted">Other</a></li>
+                        <li class="mb-2"><a href="products.html?category=other" class="text-muted">Devices &amp; Other</a></li>
                     </ul>
                 </div>
 
@@ -1243,7 +1279,7 @@
             catGrid.innerHTML = catalog.categories
                 .map(
                     (cat) => `
-                    <div class="col-12 col-sm-6 col-lg mb-3">
+                    <div class="col-12 col-sm-6 col-lg-3 mb-3">
                         <a href="${buildUrl('products.html', { category: cat.code })}" class="cv-cat-tile">
                             <div class="cv-cat-icon">
                                 <i class="${escapeHtml(cat.icon || 'fa-solid fa-box')}"></i>
@@ -1264,7 +1300,7 @@
             brandsGrid.innerHTML = dispBrands
                 .map(
                     (brandName) => `
-                    <div class="col-12 col-md-4 mb-3">
+                    <div class="col-6 col-md-4 mb-3">
                         ${renderSelectionCard({
                             href: buildUrl('products.html', { category: 'disposables', brand: brandName }),
                             title: brandName,
@@ -1291,7 +1327,7 @@
             trendingGrid.innerHTML = recentProducts
                 .map(
                     (prod) => `
-                    <div class="col-12 col-sm-6 col-md-4 col-lg-4 mb-4 d-flex align-items-stretch">
+                    <div class="col-6 col-md-4 mb-3 d-flex align-items-stretch">
                         ${renderProductCard(prod, currency)}
                     </div>
                 `
@@ -1303,6 +1339,26 @@
     // -------------------------------------------------------------------------
     // Page 2: Products Catalog Page (products.html)
     // -------------------------------------------------------------------------
+    function matchesSearchQuery(text, query) {
+        const tokens = String(query || '')
+            .toLowerCase()
+            .trim()
+            .split(/\s+/)
+            .filter(Boolean);
+        if (tokens.length === 0) return true;
+        const haystack = String(text || '').toLowerCase();
+        return tokens.every((token) => haystack.includes(token));
+    }
+
+    function getProductSearchText(p) {
+        const propsStr = p.properties
+            ? Object.entries(p.properties)
+                  .map(([k, v]) => `${k} ${v}`)
+                  .join(' ')
+            : '';
+        return [p.name, p.brand, p.model, p.flavour, p.category, p.details, propsStr].filter(Boolean).join(' ');
+    }
+
     function initProductsPage(catalog) {
         const params = getQueryParams();
         const qParam = (params.get('q') || '').trim();
@@ -1314,6 +1370,7 @@
             brand: params.get('brand') || '',
             puffs: params.get('puffs') || '',
             q: qParam,
+            filter: '',
             page: Math.max(1, parseInt(params.get('page'), 10) || 1)
         };
 
@@ -1325,165 +1382,316 @@
         const countEl = document.getElementById('products-count-summary');
         const gridEl = document.getElementById('products-grid');
         const paginationEl = document.getElementById('products-pagination');
+        const inlineSearchInput = document.getElementById('catalog-inline-search');
+        const inlineSearchClear = document.getElementById('catalog-inline-search-clear');
+        const inlineSearchForm = document.querySelector('.js-inline-catalog-search');
 
-        // 1) Search or "All Products" direct flat view
-        if (state.q || state.category === 'all') {
-            let filtered = [...catalog.products];
-            if (state.q) {
-                const qLower = state.q.toLowerCase();
-                filtered = filtered.filter((p) => {
-                    const propsStr = JSON.stringify(p.properties || {}).toLowerCase();
-                    return (
-                        (p.name && p.name.toLowerCase().includes(qLower)) ||
-                        (p.brand && p.brand.toLowerCase().includes(qLower)) ||
-                        (p.details && p.details.toLowerCase().includes(qLower)) ||
-                        propsStr.includes(qLower)
-                    );
-                });
-            }
-
-            if (headingEl) {
-                headingEl.textContent = state.q ? `Search Results: "${state.q}"` : 'All ThamesVape Products';
-            }
-            if (subheadingEl) {
-                subheadingEl.textContent = '100% Authentic Canadian Vaping Supplies';
-            }
-            if (stepContainer) {
-                stepContainer.innerHTML = '';
-            }
-
-            renderFlatProductsGrid(filtered, state, currency, pageSize, countEl, gridEl, paginationEl);
-            return;
-        }
-
-        // 2) Category Drill-down Flow: Category Tab (default Disposables) -> Brand -> Puff Count -> Flavours
-        const catObj = catalog.categories.find((c) => c.code === state.category);
-        const categoryTitle = catObj ? catObj.name : state.category;
-        const hierarchy = buildCategoryHierarchy(catalog.products, state.category);
-        const brands = Object.values(hierarchy);
-
-        if (brands.length === 0) {
-            if (headingEl) headingEl.textContent = categoryTitle;
-            if (subheadingEl) subheadingEl.textContent = `Browse ${categoryTitle} brands and flavours`;
-            if (stepContainer) {
-                stepContainer.innerHTML = `
-                    <div class="text-center py-5 my-3 rounded bg-white border shadow-sm">
-                        <i class="fa-solid fa-box-open fa-3x text-muted mb-3"></i>
-                        <h2 class="h5 font-weight-bold text-dark mb-2">No ${escapeHtml(categoryTitle)} Products Yet</h2>
-                        <p class="text-muted small mb-4">Add items to <code>data/products.json</code> under "${escapeHtml(state.category)}" or explore Disposables.</p>
-                        <a href="products.html?category=disposables" class="btn btn-cv-green font-weight-bold px-4">Go to Disposables</a>
-                    </div>
-                `;
-            }
-            if (countEl) countEl.innerHTML = '';
-            if (gridEl) gridEl.innerHTML = '';
-            if (paginationEl) paginationEl.innerHTML = '';
-            return;
-        }
-
-        const selectedBrandObj = brands.find((b) => b.name.toLowerCase() === state.brand.toLowerCase());
-        const puffOptions = selectedBrandObj ? Object.values(selectedBrandObj.puffs) : [];
-        const stateOption = state.puffs.toLowerCase();
-        const selectedPuffObj = puffOptions.find(
-            (pf) =>
-                (pf.key && pf.key.toLowerCase() === stateOption) ||
-                (pf.title && pf.title.toLowerCase() === stateOption) ||
-                pf.label.toLowerCase() === stateOption
-        );
-
-        const stepMeta = getCategoryStepMeta(state.category);
-        const showBrandImage = state.category === 'disposables' || state.category === 'juice' || state.category === 'pods';
-        const stepCardClass = 'd-flex flex-column justify-content-between bg-white border rounded p-3 shadow-sm text-decoration-none text-dark hover-grow h-100';
-
-        // Step A: Show all Brands inside this Category tab
-        if (!selectedBrandObj) {
-            if (headingEl) headingEl.textContent = categoryTitle;
-            if (subheadingEl) subheadingEl.textContent = `Choose a brand in ${categoryTitle}`;
-            if (stepContainer) {
-                stepContainer.innerHTML = `
-                    <div class="row">
-                        ${brands
-                            .map((b) => {
-                                const optionCount = Object.keys(b.puffs).length;
-                                return `
-                            <div class="col-12 col-md-4 mb-3">
-                                ${renderSelectionCard({
-                                    href: buildUrl('products.html', { category: state.category, brand: b.name }),
-                                    title: b.name,
-                                    subtitle: `${optionCount} ${optionCount > 1 ? stepMeta.optionPlural : stepMeta.optionSingular}`,
-                                    imageBrand: showBrandImage ? b.name : '',
-                                    imageCategory: state.category,
-                                    cardClass: stepCardClass
-                                })}
-                            </div>
-                        `;
-                            })
-                            .join('')}
-                    </div>
-                `;
-            }
-            if (countEl) countEl.innerHTML = '';
-            if (gridEl) gridEl.innerHTML = '';
-            if (paginationEl) paginationEl.innerHTML = '';
-            return;
-        }
-
-        // Step B: Brand clicked -> show Options (Puff Counts / Bottle Sizes / Pod Types) inside that Brand
-        if (!selectedPuffObj) {
-            if (headingEl) headingEl.textContent = `${categoryTitle} • ${selectedBrandObj.name}`;
-            if (subheadingEl) subheadingEl.textContent = `${stepMeta.stepBPrompt} ${selectedBrandObj.name}`;
-            if (stepContainer) {
-                stepContainer.innerHTML = `
-                    <div class="mb-3">
-                        <a href="${buildUrl('products.html', { category: state.category })}" class="small font-weight-bold text-success">
-                            <i class="fa-solid fa-chevron-left fa-xs mr-1"></i> Back to ${escapeHtml(categoryTitle)} Brands
-                        </a>
-                    </div>
-                    <div class="row">
-                        ${puffOptions
-                            .map(
-                                (pf) => `
-                            <div class="col-12 col-sm-6 col-md-4 mb-3">
-                                ${renderSelectionCard({
-                                    href: buildUrl('products.html', { category: state.category, brand: selectedBrandObj.name, puffs: pf.key || pf.label }),
-                                    title: pf.title || pf.label,
-                                    subtitle: `${pf.optionLabel || pf.label} • ${pf.products.length} Flavour${pf.products.length > 1 ? 's' : ''}`,
-                                    imageBrand: showBrandImage ? selectedBrandObj.name : '',
-                                    imageModel: showBrandImage ? (pf.title || '') : '',
-                                    imageCategory: state.category,
-                                    imageSrc: showBrandImage ? ((pf.products.find((p) => p.image) || {}).image || '') : '',
-                                    placeholderSubtitle: pf.optionLabel || pf.label,
-                                    cardClass: stepCardClass
-                                })}
-                            </div>
-                        `
-                            )
-                            .join('')}
-                    </div>
-                `;
-            }
-            if (countEl) countEl.innerHTML = '';
-            if (gridEl) gridEl.innerHTML = '';
-            if (paginationEl) paginationEl.innerHTML = '';
-            return;
-        }
-
-        // Step C: Model clicked -> show Flavours / Products for that Brand & Model
-        const stepCTitle = selectedPuffObj.title || selectedBrandObj.name;
-        const stepCOpt = selectedPuffObj.optionLabel || selectedPuffObj.label;
-        if (headingEl) headingEl.textContent = `${stepCTitle} • ${stepCOpt}`;
-        if (subheadingEl) subheadingEl.textContent = `Available flavours for ${stepCTitle} (${stepCOpt})`;
-        if (stepContainer) {
-            stepContainer.innerHTML = `
-                <div class="mb-3">
-                    <a href="${buildUrl('products.html', { category: state.category, brand: selectedBrandObj.name })}" class="small font-weight-bold text-success">
-                        <i class="fa-solid fa-chevron-left fa-xs mr-1"></i> Back to ${escapeHtml(selectedBrandObj.name)} ${escapeHtml(stepMeta.stepCBackLabel)}
+        const sidebarEl = document.getElementById('catalog-sidebar');
+        if (sidebarEl) {
+            const isAllActive = state.category === 'all' && !state.q;
+            const catLinks = catalog.categories
+                .map((cat) => {
+                    const active = !state.q && state.category === cat.code ? ' active' : '';
+                    return `<a href="${buildUrl('products.html', { category: cat.code })}" class="tv-cat-link${active}">
+                        <span>${escapeHtml(cat.name)}</span>
+                    </a>`;
+                })
+                .join('');
+            sidebarEl.innerHTML = `
+                <nav class="tv-cat-sidebar-nav" aria-label="Category sidebar">
+                    <h2>Categories</h2>
+                    ${catLinks}
+                    <a href="products.html?view=all" class="tv-cat-link${isAllActive ? ' active' : ''}">
+                        <span>All Products</span>
                     </a>
-                </div>
+                </nav>
             `;
         }
 
-        renderFlatProductsGrid(selectedPuffObj.products, state, currency, pageSize, countEl, gridEl, paginationEl);
+        function updateInlinePlaceholder(text) {
+            if (inlineSearchInput && text) {
+                inlineSearchInput.setAttribute('placeholder', text);
+            }
+        }
+
+        function renderCurrentView() {
+            // 1) Search or "All Products" direct flat view
+            if (state.q || state.category === 'all') {
+                let filtered = [...catalog.products];
+                if (state.q) {
+                    filtered = filtered.filter((p) => matchesSearchQuery(getProductSearchText(p), state.q));
+                }
+                if (state.filter) {
+                    filtered = filtered.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter));
+                }
+
+                updateInlinePlaceholder(state.q ? 'Refine these search results...' : 'Search all products, brands, flavours...');
+                if (headingEl) {
+                    headingEl.textContent = state.q ? `Search Results: "${state.q}"` : 'All ThamesVape Products';
+                }
+                if (subheadingEl) {
+                    subheadingEl.textContent = '100% Authentic Canadian Vaping Supplies';
+                }
+                if (stepContainer) {
+                    stepContainer.innerHTML = '';
+                }
+
+                renderFlatProductsGrid(filtered, state, currency, pageSize, countEl, gridEl, paginationEl);
+                return;
+            }
+
+            // 2) Category Drill-down Flow: Category Tab (default Disposables) -> Brand -> Puff Count -> Flavours
+            const catObj = catalog.categories.find((c) => c.code === state.category);
+            const categoryTitle = catObj ? catObj.name : state.category;
+            const hierarchy = buildCategoryHierarchy(catalog.products, state.category);
+            const brands = Object.values(hierarchy);
+
+            if (brands.length === 0) {
+                updateInlinePlaceholder(`Search ${categoryTitle}...`);
+                if (headingEl) headingEl.textContent = categoryTitle;
+                if (subheadingEl) subheadingEl.textContent = `Browse ${categoryTitle} brands and flavours`;
+                if (stepContainer) {
+                    stepContainer.innerHTML = `
+                        <div class="text-center py-5 my-3 rounded bg-white border shadow-sm">
+                            <i class="fa-solid fa-box-open fa-3x text-muted mb-3"></i>
+                            <h2 class="h5 font-weight-bold text-dark mb-2">No ${escapeHtml(categoryTitle)} Products Yet</h2>
+                            <p class="text-muted small mb-4">Add items to <code>data/products.json</code> under "${escapeHtml(state.category)}" or explore Disposables.</p>
+                            <a href="products.html?category=disposables" class="btn btn-cv-green font-weight-bold px-4">Go to Disposables</a>
+                        </div>
+                    `;
+                }
+                if (countEl) countEl.innerHTML = '';
+                if (gridEl) gridEl.innerHTML = '';
+                if (paginationEl) paginationEl.innerHTML = '';
+                return;
+            }
+
+            const selectedBrandObj = brands.find((b) => b.name.toLowerCase() === state.brand.toLowerCase());
+            const puffOptions = selectedBrandObj ? Object.values(selectedBrandObj.puffs) : [];
+            const stateOption = state.puffs.toLowerCase();
+            const selectedPuffObj = puffOptions.find(
+                (pf) =>
+                    (pf.key && pf.key.toLowerCase() === stateOption) ||
+                    (pf.title && pf.title.toLowerCase() === stateOption) ||
+                    pf.label.toLowerCase() === stateOption
+            );
+            const hasSingleOption = puffOptions.length === 1;
+            const activeOptionObj = selectedPuffObj || (hasSingleOption ? puffOptions[0] : null);
+
+            const stepMeta = getCategoryStepMeta(state.category);
+            const showBrandImage = state.category === 'disposables' || state.category === 'juice' || state.category === 'pods' || state.category === 'other';
+            const stepCardClass = 'd-flex flex-column justify-content-between bg-white border rounded p-3 shadow-sm text-decoration-none text-dark hover-grow h-100';
+
+            // Step A: Show all Brands inside this Category tab
+            if (!selectedBrandObj) {
+                const visibleBrands = state.filter
+                    ? brands.filter(
+                          (b) =>
+                              matchesSearchQuery(`${b.name} ${categoryTitle}`, state.filter) ||
+                              Object.values(b.puffs).some((pf) => pf.products.some((p) => matchesSearchQuery(getProductSearchText(p), state.filter)))
+                      )
+                    : brands;
+
+                updateInlinePlaceholder(`Search ${categoryTitle} brands or flavours...`);
+                if (headingEl) headingEl.textContent = categoryTitle;
+                if (subheadingEl) subheadingEl.textContent = `Choose a brand in ${categoryTitle}`;
+                if (stepContainer) {
+                    stepContainer.innerHTML = visibleBrands.length === 0
+                        ? `
+                            <div class="text-center py-5 my-3 rounded bg-white border shadow-sm">
+                                <i class="fa-solid fa-magnifying-glass fa-3x text-muted mb-3"></i>
+                                <h2 class="h5 font-weight-bold text-dark mb-2">No Matching Brands Found</h2>
+                                <p class="text-muted small mb-4">No brands or flavours in ${escapeHtml(categoryTitle)} matched "${escapeHtml(state.filter)}".</p>
+                                <button type="button" class="btn btn-cv-green font-weight-bold px-4 js-clear-inline-filter">Clear Search</button>
+                            </div>
+                        `
+                        : `
+                            <div class="row">
+                                ${visibleBrands
+                                    .map((b) => {
+                                        const optionCount = Object.keys(b.puffs).length;
+                                        const totalBrandProducts = Object.values(b.puffs).reduce((sum, pf) => sum + pf.products.length, 0);
+                                        const brandSubtitle =
+                                            state.category === 'other'
+                                                ? `${totalBrandProducts} Device${totalBrandProducts > 1 ? 's' : ''}`
+                                                : optionCount === 1
+                                                ? `${totalBrandProducts} Flavour${totalBrandProducts > 1 ? 's' : ''}`
+                                                : `${optionCount} ${stepMeta.optionPlural}`;
+                                        return `
+                                    <div class="col-6 col-md-4 mb-3">
+                                        ${renderSelectionCard({
+                                            href: buildUrl('products.html', { category: state.category, brand: b.name }),
+                                            title: b.name,
+                                            subtitle: brandSubtitle,
+                                            imageBrand: showBrandImage ? b.name : '',
+                                            imageCategory: state.category,
+                                            cardClass: stepCardClass
+                                        })}
+                                    </div>
+                                `;
+                                    })
+                                    .join('')}
+                            </div>
+                        `;
+                }
+                if (countEl) countEl.innerHTML = '';
+                if (gridEl) gridEl.innerHTML = '';
+                if (paginationEl) paginationEl.innerHTML = '';
+                return;
+            }
+
+            // For "Devices & Other" (other), skip Step B and show the brand's devices directly
+            if (state.category === 'other') {
+                const brandDevices = puffOptions.reduce((acc, pf) => acc.concat(pf.products), []);
+                const filteredDevices = state.filter
+                    ? brandDevices.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
+                    : brandDevices;
+                updateInlinePlaceholder(`Search ${selectedBrandObj.name} devices...`);
+                if (headingEl) headingEl.textContent = `${categoryTitle} • ${selectedBrandObj.name}`;
+                if (subheadingEl) subheadingEl.textContent = `Available devices for ${selectedBrandObj.name}`;
+                if (stepContainer) {
+                    stepContainer.innerHTML = `
+                        <div class="mb-3">
+                            <a href="${buildUrl('products.html', { category: state.category })}" class="small font-weight-bold text-success">
+                                <i class="fa-solid fa-chevron-left fa-xs mr-1"></i> Back to ${escapeHtml(categoryTitle)} Brands
+                            </a>
+                        </div>
+                    `;
+                }
+                renderFlatProductsGrid(filteredDevices, state, currency, pageSize, countEl, gridEl, paginationEl);
+                return;
+            }
+
+            // Step B: Brand clicked -> show Options (Puff Counts / Bottle Sizes / Pod Types) inside that Brand
+            if (!activeOptionObj) {
+                const visibleOptions = state.filter
+                    ? puffOptions.filter(
+                          (pf) =>
+                              matchesSearchQuery(`${selectedBrandObj.name} ${pf.title || ''} ${pf.optionLabel || pf.label || ''}`, state.filter) ||
+                              pf.products.some((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
+                      )
+                    : puffOptions;
+
+                updateInlinePlaceholder(`Search ${selectedBrandObj.name} models or flavours...`);
+                if (headingEl) headingEl.textContent = `${categoryTitle} • ${selectedBrandObj.name}`;
+                if (subheadingEl) subheadingEl.textContent = `${stepMeta.stepBPrompt} ${selectedBrandObj.name}`;
+                if (stepContainer) {
+                    stepContainer.innerHTML = `
+                        <div class="mb-3">
+                            <a href="${buildUrl('products.html', { category: state.category })}" class="small font-weight-bold text-success">
+                                <i class="fa-solid fa-chevron-left fa-xs mr-1"></i> Back to ${escapeHtml(categoryTitle)} Brands
+                            </a>
+                        </div>
+                        ${
+                            visibleOptions.length === 0
+                                ? `
+                            <div class="text-center py-5 my-3 rounded bg-white border shadow-sm">
+                                <i class="fa-solid fa-magnifying-glass fa-3x text-muted mb-3"></i>
+                                <h2 class="h5 font-weight-bold text-dark mb-2">No Matching Models Found</h2>
+                                <p class="text-muted small mb-4">No ${escapeHtml(selectedBrandObj.name)} models or flavours matched "${escapeHtml(state.filter)}".</p>
+                                <button type="button" class="btn btn-cv-green font-weight-bold px-4 js-clear-inline-filter">Clear Search</button>
+                            </div>
+                        `
+                                : `
+                            <div class="row">
+                                ${visibleOptions
+                                    .map(
+                                        (pf) => `
+                                    <div class="col-6 col-md-4 mb-3">
+                                        ${renderSelectionCard({
+                                            href: buildUrl('products.html', { category: state.category, brand: selectedBrandObj.name, puffs: pf.key || pf.label }),
+                                            title: pf.title || pf.label,
+                                            subtitle: `${pf.optionLabel || pf.label} • ${pf.products.length} ${state.category === 'other' ? 'Device' : 'Flavour'}${pf.products.length > 1 ? 's' : ''}`,
+                                            imageBrand: showBrandImage ? selectedBrandObj.name : '',
+                                            imageModel: showBrandImage ? (pf.title || '') : '',
+                                            imageCategory: state.category,
+                                            imageSrc: showBrandImage ? ((pf.products.find((p) => p.image) || {}).image || '') : '',
+                                            placeholderSubtitle: pf.optionLabel || pf.label,
+                                            cardClass: stepCardClass
+                                        })}
+                                    </div>
+                                `
+                                    )
+                                    .join('')}
+                            </div>
+                        `
+                        }
+                    `;
+                }
+                if (countEl) countEl.innerHTML = '';
+                if (gridEl) gridEl.innerHTML = '';
+                if (paginationEl) paginationEl.innerHTML = '';
+                return;
+            }
+
+            // Step C: Model clicked (or single-model brand) -> show Flavours / Devices for that Brand & Model
+            const stepCTitle = activeOptionObj.title || selectedBrandObj.name;
+            const stepCOpt = activeOptionObj.optionLabel || activeOptionObj.label;
+            const stepCBackUrl = hasSingleOption
+                ? buildUrl('products.html', { category: state.category })
+                : buildUrl('products.html', { category: state.category, brand: selectedBrandObj.name });
+            const stepCBackText = hasSingleOption
+                ? `Back to ${escapeHtml(categoryTitle)} Brands`
+                : `Back to ${escapeHtml(selectedBrandObj.name)} ${escapeHtml(stepMeta.stepCBackLabel)}`;
+
+            const filteredProducts = state.filter
+                ? activeOptionObj.products.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
+                : activeOptionObj.products;
+
+            updateInlinePlaceholder(`Search ${selectedBrandObj.name} flavours...`);
+            if (headingEl) headingEl.textContent = state.category === 'other' ? `${selectedBrandObj.name} • ${stepCTitle}` : `${stepCTitle} • ${stepCOpt}`;
+            if (subheadingEl) subheadingEl.textContent = state.category === 'other' ? `Available devices for ${selectedBrandObj.name}` : `Available flavours for ${stepCTitle} (${stepCOpt})`;
+            if (stepContainer) {
+                stepContainer.innerHTML = `
+                    <div class="mb-3">
+                        <a href="${stepCBackUrl}" class="small font-weight-bold text-success">
+                            <i class="fa-solid fa-chevron-left fa-xs mr-1"></i> ${stepCBackText}
+                        </a>
+                    </div>
+                `;
+            }
+
+            renderFlatProductsGrid(filteredProducts, state, currency, pageSize, countEl, gridEl, paginationEl);
+        }
+
+        function resetInlineFilter() {
+            state.filter = '';
+            state.page = 1;
+            if (inlineSearchInput) inlineSearchInput.value = '';
+            if (inlineSearchClear) inlineSearchClear.classList.add('d-none');
+            renderCurrentView();
+        }
+
+        if (inlineSearchInput) {
+            inlineSearchInput.addEventListener('input', () => {
+                state.filter = inlineSearchInput.value.trim();
+                state.page = 1;
+                if (inlineSearchClear) {
+                    inlineSearchClear.classList.toggle('d-none', !state.filter);
+                }
+                renderCurrentView();
+            });
+        }
+        if (inlineSearchClear) {
+            inlineSearchClear.addEventListener('click', resetInlineFilter);
+        }
+        if (inlineSearchForm) {
+            inlineSearchForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (inlineSearchInput) {
+                    state.filter = inlineSearchInput.value.trim();
+                }
+                state.page = 1;
+                renderCurrentView();
+            });
+        }
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('.js-clear-inline-filter')) {
+                resetInlineFilter();
+            }
+        });
+
+        renderCurrentView();
     }
 
     function renderFlatProductsGrid(items, state, currency, pageSize, countEl, gridEl, paginationEl) {
@@ -1513,7 +1721,7 @@
                 gridEl.innerHTML = pageItems
                     .map(
                         (prod) => `
-                        <div class="col-12 col-sm-6 col-md-4 col-lg-4 mb-4 d-flex align-items-stretch">
+                        <div class="col-6 col-md-4 mb-3 d-flex align-items-stretch">
                             ${renderProductCard(prod, currency)}
                         </div>
                     `
@@ -1700,8 +1908,8 @@
                     </div>
 
                     <form class="mt-2 js-quick-add-form" data-product-id="${product.id}">
-                        <div class="d-flex align-items-center">
-                            <div class="input-group mr-3" style="width: 140px;">
+                        <div class="d-flex flex-wrap align-items-center" style="gap: 10px;">
+                            <div class="input-group" style="width: 140px;">
                                 <div class="input-group-prepend">
                                     <button type="button" class="btn btn-outline-secondary px-3 js-qty-dec" data-product-id="${product.id}" aria-label="Decrease quantity">
                                         <i class="fas fa-minus fa-sm"></i>
@@ -1762,7 +1970,7 @@
                         <div class="row">
                             ${relatedProducts
                                 .map(
-                                    (rp) => `<div class="col-12 col-sm-6 col-md-4 mb-4 d-flex align-items-stretch">${renderProductCard(rp, currency)}</div>`
+                                    (rp) => `<div class="col-6 col-md-4 mb-3 d-flex align-items-stretch">${renderProductCard(rp, currency)}</div>`
                                 )
                                 .join('')}
                         </div>
@@ -1925,17 +2133,29 @@
                 </table>
             </div>
 
-            <div id="checkout-access" class="row justify-content-end">
+            <div id="checkout-access" class="row align-items-stretch">
+                <div class="col-12 col-md-6 col-lg-7 mb-3 mb-md-0">
+                    <div class="alert alert-success border rounded shadow-sm p-4 mb-0 h-100 d-flex align-items-center" role="alert">
+                        <div class="d-flex align-items-start">
+                            <i class="fa-solid fa-phone fa-lg text-success mr-3 mt-1"></i>
+                            <div>
+                                <p class="font-weight-bold text-dark mb-1">Call to Place Your Order</p>
+                                <p class="mb-0 text-dark">
+                                    Please call the store at <a href="tel:5193545151" class="font-weight-bold text-success text-nowrap">(519) 354-5151</a> to place your order.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 <div class="col-12 col-md-6 col-lg-5">
-                    <div class="bg-white border rounded shadow-sm p-4">
-                        ${freeShipBanner}
-                        ${totalsSummaryHtml}
+                    <div class="bg-white border rounded shadow-sm p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            ${freeShipBanner}
+                            ${totalsSummaryHtml}
+                        </div>
                         <div class="d-flex flex-column flex-sm-row justify-content-between">
-                            <a href="products.html" class="btn btn-outline-dark font-weight-bold mb-2 mb-sm-0 mr-sm-2">
+                            <a href="products.html" class="btn btn-outline-dark font-weight-bold flex-grow-1">
                                 <i class="fas fa-chevron-left fa-xs mr-1"></i> Keep Shopping
-                            </a>
-                            <a href="checkout.html" class="btn btn-cv-green font-weight-bold flex-grow-1">
-                                Secure Checkout <i class="fas fa-lock ml-1"></i>
                             </a>
                         </div>
                     </div>
@@ -2085,7 +2305,7 @@
                                 </p>
                             </fieldset>
 
-                            <div class="d-flex justify-content-between align-items-center">
+                            <div class="d-flex flex-wrap justify-content-between align-items-center" style="gap: 10px;">
                                 <a href="cart.html" class="btn btn-outline-dark font-weight-bold">
                                     <i class="fas fa-chevron-left fa-xs mr-1"></i> Adjust Cart
                                 </a>

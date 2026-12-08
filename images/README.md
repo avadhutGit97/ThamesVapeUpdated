@@ -44,6 +44,9 @@ Supported formats: `.webp`, `.png`, `.jpg`, `.jpeg`, `.svg`.
 | `juice` | ORO | `images/brands/oro.png` |
 | `juice` | Chill | `images/brands/chill.png` |
 | `juice` | Twelve Monkeys | `images/brands/twelve-monkeys.png` |
+| `other` | SMOK | `images/brands/smok.png` |
+| `other` | Uwell Caliburn | `images/brands/uwell-caliburn.png` |
+| `other` | Vaporesso | `images/brands/vaporesso.png` |
 
 ## Models (`images/models/...` & Flavour Folders)
 
@@ -110,6 +113,9 @@ Supported formats: `.webp`, `.png`, `.jpg`, `.jpeg`, `.svg`.
 | `juice` | ORO | ORO | 30mL | `images/models/oro.png` | `images/products/juice/oro/oro/` |
 | `juice` | Chill | Chill | 30mL | `images/models/chill.png` | `images/products/juice/chill/chill/` |
 | `juice` | Twelve Monkeys | Twelve Monkeys Iced Salts | 30mL | `images/models/twelve-monkeys-iced-salts.png` | `images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/` |
+| `other` | SMOK | Devices | Vape Devices | `images/models/devices.png` | `images/products/other/smok/devices/` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | `images/models/devices.png` | `images/products/other/uwell-caliburn/devices/` |
+| `other` | Vaporesso | Devices | Vape Devices | `images/models/devices.png` | `images/products/other/vaporesso/devices/` |
 
 ## Every Flavour Image
 
@@ -886,3 +892,14 @@ same name next to the `.svg` to replace the artwork with a real photo (real phot
 | `juice` | Twelve Monkeys | Twelve Monkeys Iced Salts | 30mL | Kanzi | 20mg | `images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/kanzi-30ml-20mg.webp` |
 | `juice` | Twelve Monkeys | Twelve Monkeys Iced Salts | 30mL | Mangabeys | 20mg | `images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/mangabeys-30ml-20mg.png` |
 | `juice` | Twelve Monkeys | Twelve Monkeys Iced Salts | 30mL | Matata | 20mg | `images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/matata-30ml-20mg.png` |
+| `other` | SMOK | Devices | Vape Devices | Nord 6 | - | `images/products/other/smok/devices/nord-6-vape-devices.jpg` |
+| `other` | SMOK | Devices | Vape Devices | Nord 5 | - | `images/products/other/smok/devices/nord-5-vape-devices.webp` |
+| `other` | SMOK | Devices | Vape Devices | IPX 80 | - | `images/products/other/smok/devices/ipx-80-vape-devices.webp` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | Caliburn G4 | - | `images/products/other/uwell-caliburn/devices/caliburn-g4-vape-devices.webp` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | Caliburn G5 | - | `images/products/other/uwell-caliburn/devices/caliburn-g5-vape-devices.webp` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | Caliburn G5 Pro | - | `images/products/other/uwell-caliburn/devices/caliburn-g5-pro-vape-devices.webp` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | Caliburn Koko | - | `images/products/other/uwell-caliburn/devices/caliburn-koko-vape-devices.jpg` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | Caliburn G5 Lite | - | `images/products/other/uwell-caliburn/devices/caliburn-g5-lite-vape-devices.webp` |
+| `other` | Uwell Caliburn | Devices | Vape Devices | Caliburn G3 Mini | - | `images/products/other/uwell-caliburn/devices/caliburn-g3-mini-vape-devices.jpg` |
+| `other` | Vaporesso | Devices | Vape Devices | Vaporesso Eco Mini | - | `images/products/other/vaporesso/devices/vaporesso-eco-mini-vape-devices.webp` |
+| `other` | Vaporesso | Devices | Vape Devices | Vaporesso XROS | - | `images/products/other/vaporesso/devices/vaporesso-xros-vape-devices.webp` |

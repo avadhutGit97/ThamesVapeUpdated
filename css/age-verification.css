@@ -101,3 +101,25 @@
 #modal_content nav a.av_no:hover {
     background: rgba(239, 68, 68, 0.1);
 }
+
+@media (max-width: 480px) {
+    #modal_content {
+        width: 92%;
+        padding: 24px 18px;
+    }
+
+    #modal_content h2 {
+        font-size: 1.25rem;
+    }
+
+    #modal_content nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #modal_content nav li,
+    #modal_content nav a.av_btn {
+        display: block;
+        width: 100%;
+    }
+}
