@@ -1326,7 +1326,6 @@
 
         const sidebarEl = document.getElementById('catalog-sidebar');
         if (sidebarEl) {
-            const isAllActive = state.category === 'all' && !state.q;
             const catLinks = catalog.categories
                 .map((cat) => {
                     const active = !state.q && state.category === cat.code ? ' active' : '';
@@ -1340,9 +1339,6 @@
                 <nav class="tv-cat-sidebar-nav" aria-label="Category sidebar">
                     <h2>Categories</h2>
                     ${catLinks}
-                    <a href="products.html?view=all" class="tv-cat-link${isAllActive ? ' active' : ''}">
-                        <span>All Products</span>
-                    </a>
                 </nav>
             `;
         }
