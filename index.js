@@ -781,15 +781,6 @@
 
                         <nav class="col-lg-5 my-auto">
                             <ul class="list-inline list-unstyled text-right my-auto d-flex justify-content-end align-items-center">
-                                <li class="list-inline-item mr-4">
-                                    <a class="nav-link text-light py-1" href="orders.html" aria-label="Order Tracking">
-                                        <div class="text-center">
-                                            <i class="fa-solid fa-box fa-lg"></i>
-                                        </div>
-                                        <p class="my-0 small font-weight-bold">Orders</p>
-                                    </a>
-                                </li>
-
                                 <li class="list-inline-item">
                                     <a href="cart.html" class="nav-link py-1 text-light js-header-cart-link" aria-label="View your cart and review your order before purchase">
                                         <div class="text-center position-relative">
@@ -848,12 +839,6 @@
 
                     <div class="col-3 my-auto p-0">
                         <ul class="list-inline list-unstyled my-auto d-flex justify-content-end align-items-center">
-                            <li class="list-inline-item mr-2">
-                                <a class="nav-link px-2 py-2 text-light" href="orders.html" aria-label="Order Tracking">
-                                    <i class="fa-solid fa-box fa-lg"></i>
-                                </a>
-                            </li>
-
                             <li class="list-inline-item">
                                 <a href="cart.html" class="nav-link px-2 py-2 text-light js-header-cart-link" aria-label="View your cart">
                                     <div class="position-relative">
@@ -944,7 +929,7 @@
             </div>
 
             <div class="row py-5 px-3 px-md-5 no-gutters">
-                <div class="col-12 col-md-4 mb-4 mb-md-0 pr-md-4">
+                <div class="col-12 col-md-6 mb-4 mb-md-0 pr-md-4">
                     <div class="d-flex align-items-center mb-3">
                         <div class="d-inline-flex align-items-center logo-container">
                             <div class="logo-icon-box mr-3">
@@ -956,52 +941,21 @@
                             </span>
                         </div>
                     </div>
-                    <p class="text-muted small">
+                    <p class="text-muted small mb-0">
                         ThamesVape is your premier destination for high-capacity disposable vapes, premium salt nicotine e-liquids, pod systems, and accessories. 100% authentic inventory sourced directly from trusted manufacturers.
                     </p>
-                    <ul class="list-unstyled small text-light mb-3">
+                </div>
+
+                <div class="col-12 col-md-6 d-flex flex-column justify-content-center align-items-md-end">
+                    <ul class="list-unstyled small text-light mb-3 text-md-right">
                         <li class="mb-1"><i class="fa-solid fa-location-dot text-success mr-2"></i>178 St Clair St, Chatham, ON</li>
                         <li class="mb-1"><i class="fa-solid fa-phone text-success mr-2"></i><a href="tel:5193545151" class="text-light">(519) 354-5151</a></li>
                         <li><i class="fa-solid fa-clock text-success mr-2"></i>Store Hours: 7:30 AM - 11:00 PM</li>
                     </ul>
-                    <div class="mt-3">
-                        <span class="badge badge-success px-2 py-1 mr-2"><i class="fa-solid fa-lock mr-1"></i> SSL Encrypted</span>
-                        <span class="badge badge-info px-2 py-1 mr-2"><i class="fa-solid fa-truck-fast mr-1"></i> Canada Express</span>
-                        <span class="badge badge-warning text-dark px-2 py-1"><i class="fa-solid fa-id-card mr-1"></i> 19+ Verified</span>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-2 mb-4 mb-md-0">
-                    <h4 class="h6 font-weight-bold text-uppercase text-white mb-3" style="letter-spacing: 1px;">Categories</h4>
-                    <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="products.html?category=disposables" class="text-muted">Disposables</a></li>
-                        <li class="mb-2"><a href="products.html?category=pods" class="text-muted">Pods</a></li>
-                        <li class="mb-2"><a href="products.html?category=juice" class="text-muted">Juice</a></li>
-                        <li class="mb-2"><a href="products.html?category=other" class="text-muted">Devices &amp; Other</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-6 col-md-2 mb-4 mb-md-0">
-                    <h4 class="h6 font-weight-bold text-uppercase text-white mb-3" style="letter-spacing: 1px;">Support</h4>
-                    <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="contact.html" class="text-muted">Contact Us</a></li>
-                        <li class="mb-2"><a href="products.html" class="text-muted">All Products</a></li>
-                        <li class="mb-2"><a href="orders.html" class="text-muted">Order Tracking</a></li>
-                        <li class="mb-2"><a href="cart.html" class="text-muted">Shopping Cart</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <h4 class="h6 font-weight-bold text-uppercase text-white mb-3" style="letter-spacing: 1px;">Stay In The Loop</h4>
-                    <p class="text-muted small">Subscribe for secret flash discounts, new disposable releases, and VIP promotions.</p>
-                    <form id="newsletter-form" class="input-group mb-3">
-                        <input type="email" id="newsletter-email" class="form-control bg-dark border-secondary text-white small" placeholder="Enter your email address..." required>
-                        <div class="input-group-append">
-                            <button class="btn btn-success font-weight-bold px-3" type="submit">Join</button>
-                        </div>
-                    </form>
-                    <div class="small text-muted">
-                        <i class="fa-solid fa-location-dot text-danger mr-1"></i> Fast Shipping Across Canada & International
+                    <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
+                        <span class="badge badge-success px-2 py-1 mr-2 mb-2"><i class="fa-solid fa-lock mr-1"></i> SSL Encrypted</span>
+                        <span class="badge badge-info px-2 py-1 mr-2 mb-2"><i class="fa-solid fa-truck-fast mr-1"></i> Canada Express</span>
+                        <span class="badge badge-warning text-dark px-2 py-1 mb-2"><i class="fa-solid fa-id-card mr-1"></i> 19+ Verified</span>
                     </div>
                 </div>
             </div>
