@@ -928,9 +928,9 @@
                 </div>
             </div>
 
-            <div class="row py-5 px-3 px-md-5 no-gutters">
-                <div class="col-12 col-md-6 mb-4 mb-md-0 pr-md-4">
-                    <div class="d-flex align-items-center mb-3">
+            <div class="row py-5 px-3 px-md-5 no-gutters d-none">
+                <div class="col-12 col-md-6 mb-4 mb-md-0 pr-md-4 d-flex flex-column justify-content-center">
+                    <div class="d-flex align-items-center mb-0">
                         <div class="d-inline-flex align-items-center logo-container">
                             <div class="logo-icon-box mr-3">
                                 <i class="fa-solid fa-cloud text-success" style="font-size: 2.35rem;"></i>
@@ -941,7 +941,7 @@
                             </span>
                         </div>
                     </div>
-                    <p class="text-muted small mb-0">
+                    <p class="text-muted small mb-0 d-none">
                         ThamesVape is your premier destination for high-capacity disposable vapes, premium salt nicotine e-liquids, pod systems, and accessories. 100% authentic inventory sourced directly from trusted manufacturers.
                     </p>
                 </div>
