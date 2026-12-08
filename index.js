@@ -1330,8 +1330,9 @@
             const catLinks = catalog.categories
                 .map((cat) => {
                     const active = !state.q && state.category === cat.code ? ' active' : '';
+                    const label = cat.code === 'other' ? 'Devices' : cat.name;
                     return `<a href="${buildUrl('products.html', { category: cat.code })}" class="tv-cat-link${active}">
-                        <span>${escapeHtml(cat.name)}</span>
+                        <span>${escapeHtml(label)}</span>
                     </a>`;
                 })
                 .join('');
