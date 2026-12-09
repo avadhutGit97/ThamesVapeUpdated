@@ -895,7 +895,53 @@
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-watermelon-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/watermelon-ice-3x2ml.png",
     "disposables-breeze-breeze-prime-6000-banana-coconut": "images/products/disposables/breeze/breeze-prime/banana-coconut-6000-puffs.webp",
     "disposables-breeze-breeze-pro-2000-pink-o": "images/products/disposables/breeze/breeze-pro/pink-o-2000-puffs.png",
-    "disposables-geek-bar-geek-bar-pulse-25000-sour-blue-razz": "images/products/disposables/geek-bar/geek-bar-pulse/sour-blue-razz-25000-puffs.png"
+    "disposables-geek-bar-geek-bar-pulse-25000-sour-blue-razz": "images/products/disposables/geek-bar/geek-bar-pulse/sour-blue-razz-25000-puffs.png",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-banana-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/banana.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blood-orange-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blood-orange.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blueberry-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blueberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blue-raspberry-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blue-raspberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-double-lemon-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/double-lemon.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-grape-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/grape.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-green-apple-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/green-apple.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-mango-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/mango.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-peach-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/peach.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-pineapple-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/pineapple.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-pink-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/pink.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-punch-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/punch.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-rainbow-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/punch-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-strawberry-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/strawberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-strawberry-kiwi-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/strawberry-kiwi.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-watermelon-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/watermelon.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-white-grape-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/white-grape.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-wild-berry-12mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/wild-berry.jpg",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blood-orange-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blood-orange-ice.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blue-raspberry-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blue-raspberry-ice.jpg",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-grape-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/grape-ice.png",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-green-apple-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/green-apple-ice.png",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-mango-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/mango.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-peach-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/peach-ice.jpg",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-pink-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/pink-ice.png",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-punch-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/punch-ice.png",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-strawberry-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/strawberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-watermelon-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/watermelon.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-wild-berry-ice-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/wild-berry-ice.jpg",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blueberry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blueberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blue-raspberry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blue-raspberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-blood-orange-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/blood-orange.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-double-lemon-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/double-lemon.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-grape-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/grape.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-green-apple-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/green-apple.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-mango-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/mango.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-peach-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/peach.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-pineapple-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/pineapple.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-pink-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/pink.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-punch-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/punch.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-rainbow-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/punch-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-strawberry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/strawberry.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-strawberry-kiwi-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/strawberry-kiwi.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-watermelon-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/watermelon.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-white-grape-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/white-grape.webp",
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-wild-berry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/wild-berry.jpg"
   },
   "inventory": {
     "disposables": {
@@ -4290,6 +4336,242 @@
             },
             {
               "flavour": "Watermelon",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Wild Berry",
+              "nicotine": "20mg",
+              "ice": false
+            }
+          ]
+        },
+        {
+          "model": "Lemon Drop Salt Nic",
+          "size": "30mL",
+          "flavours": [
+            {
+              "flavour": "Banana",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blood Orange",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blueberry",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blue Raspberry",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Double Lemon",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Grape",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Green Apple",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Mango",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Peach",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Pineapple",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Pink",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Punch",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Rainbow",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Kiwi",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "White Grape",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Wild Berry",
+              "nicotine": "12mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blood Orange Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Blue Raspberry Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Grape Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Green Apple Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Mango Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Peach Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Pink Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Punch Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Wild Berry Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Blueberry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blue Raspberry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blood Orange",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Double Lemon",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Grape",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Green Apple",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Mango",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Peach",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Pineapple",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Pink",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Punch",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Rainbow",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Kiwi",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "White Grape",
               "nicotine": "20mg",
               "ice": false
             },
