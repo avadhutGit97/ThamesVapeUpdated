@@ -427,7 +427,7 @@
     "disposables-vice-vice-60000-coco-razz-ice": "images/products/disposables/vice/vice/coco-razz-ice-60000-puffs.png",
     "disposables-vice-vice-60000-mango-flow-ice": "images/products/disposables/vice/vice/mango-flow-ice-60000-puffs.png",
     "disposables-vice-vice-60000-litty-spritz-ice": "images/products/disposables/vice/vice/litty-spritz-ice-60000-puffs.png",
-    "disposables-vice-vice-70000-blue-razz": "images/products/disposables/vice/vice/blue-razz-70000-puffs.webp",
+    "disposables-vice-vice-70000-blue-razz": "images/products/disposables/vice/vice/blue-razz-70000-puffs.jpg",
     "disposables-vice-vice-70000-blue-razz-ice": "images/products/disposables/vice/vice/blue-razz-ice-70000-puffs.jpg",
     "disposables-vice-vice-70000-cherry-blast-ice": "images/products/disposables/vice/vice/cherry-blast-ice-70000-puffs.jpg",
     "disposables-vice-vice-70000-grape-ice": "images/products/disposables/vice/vice/grape-ice-70000-puffs.jpg",
@@ -444,7 +444,7 @@
     "disposables-ripper-x-ripper-x-125000-hawaiian-red": "images/products/disposables/ripper-x/ripper-x/hawaiian-red-125000-puffs.jpg",
     "disposables-ripper-x-ripper-x-125000-sour-berries": "images/products/disposables/ripper-x/ripper-x/sour-berries-125000-puffs.jpg",
     "disposables-ripper-x-ripper-x-125000-triple-berry-peach": "images/products/disposables/ripper-x/ripper-x/triple-berry-peach-125000-puffs.jpg",
-    "disposables-ripper-x-ripper-x-125000-popin-peach-raspberry": "images/products/disposables/ripper-x/ripper-x/popin-peach-raspberry-125000-puffs.webp",
+    "disposables-ripper-x-ripper-x-125000-popin-peach-raspberry": "images/products/disposables/ripper-x/ripper-x/popin-peach-raspberry-125000-puffs.jpg",
     "disposables-ripper-x-ripper-x-125000-pink-bomb-ice": "images/products/disposables/ripper-x/ripper-x/pink-bomb-ice-125000-puffs.jpg",
     "disposables-ripper-x-ripper-x-125000-watermelon-strawberry-kiwi": "images/products/disposables/ripper-x/ripper-x/watermelon-strawberry-kiwi-125000-puffs.jpg",
     "disposables-crown-bar-crown-bar-6mg-75000-blue-razz": "images/products/disposables/crown-bar/crown-bar-6mg/blue-razz-75000-puffs.png",
@@ -592,7 +592,7 @@
     "pods-level-x-level-x-g2-ultra-flavour-beast-50000-extreme-mint": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/extreme-mint-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-flavour-beast-50000-flippin-fruit-flash": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/flippin-fruit-flash-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-flavour-beast-50000-frizzy-peach": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/frizzy-peach-50000-puffs.webp",
-    "pods-level-x-level-x-g2-ultra-flavour-beast-50000-fruity-g-green-apple": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/fruity-g-green-apple-50000-puffs.jpg",
+    "pods-level-x-level-x-g2-ultra-flavour-beast-50000-fruity-g-green-apple": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/fruity-g-green-apple-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-flavour-beast-50000-grape-ice": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/grape-ice-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-flavour-beast-50000-groovy-grape-passionfruit": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/groovy-grape-passionfruit-50000-puffs.webp",
     "pods-level-x-level-x-g2-ultra-flavour-beast-50000-gusto-green-apple": "images/products/pods/level-x/level-x-g2-ultra-flavour-beast/gusto-green-apple-50000-puffs.webp",
@@ -894,7 +894,8 @@
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-gb-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/gb-ice-3x2ml.png",
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-watermelon-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/watermelon-ice-3x2ml.png",
     "disposables-breeze-breeze-prime-6000-banana-coconut": "images/products/disposables/breeze/breeze-prime/banana-coconut-6000-puffs.webp",
-    "disposables-breeze-breeze-pro-2000-pink-o": "images/products/disposables/breeze/breeze-pro/pink-o-2000-puffs.png"
+    "disposables-breeze-breeze-pro-2000-pink-o": "images/products/disposables/breeze/breeze-pro/pink-o-2000-puffs.png",
+    "disposables-geek-bar-geek-bar-pulse-25000-sour-blue-razz": "images/products/disposables/geek-bar/geek-bar-pulse/sour-blue-razz-25000-puffs.png"
   },
   "inventory": {
     "disposables": {
