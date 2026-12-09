@@ -459,7 +459,12 @@
             const brand = prod.brand || 'ThamesVape';
             const optionLabel = stepMeta.getOptionLabel(prod);
             const modelTitle = prod.model || brand;
-            const bucketKey = prod.stepKey || slugify(`${modelTitle}-${optionLabel}`);
+            const nic = categoryCode === 'juice' ? ((prod.properties && (prod.properties.Nicotine || prod.properties.nicotine)) || '') : '';
+            const cardTitle = nic ? `${modelTitle} (${nic})` : modelTitle;
+            const bucketKey =
+                categoryCode === 'juice'
+                    ? slugify([modelTitle, optionLabel, nic].filter(Boolean).join('-'))
+                    : prod.stepKey || slugify(`${modelTitle}-${optionLabel}`);
 
             if (!hierarchy[brand]) {
                 hierarchy[brand] = {
@@ -470,7 +475,8 @@
             if (!hierarchy[brand].puffs[bucketKey]) {
                 hierarchy[brand].puffs[bucketKey] = {
                     key: bucketKey,
-                    title: modelTitle,
+                    title: cardTitle,
+                    modelName: modelTitle,
                     optionLabel,
                     label: optionLabel,
                     products: []
@@ -1572,7 +1578,7 @@
                                             title: pf.title || pf.label,
                                             subtitle: `${pf.optionLabel || pf.label} • ${pf.products.length} ${state.category === 'other' ? 'Device' : 'Flavour'}${pf.products.length > 1 ? 's' : ''}`,
                                             imageBrand: showBrandImage ? selectedBrandObj.name : '',
-                                            imageModel: showBrandImage ? (pf.title || '') : '',
+                                            imageModel: showBrandImage ? (pf.modelName || pf.title || '') : '',
                                             imageCategory: state.category,
                                             imageSrc: showBrandImage ? ((pf.products.find((p) => p.image) || {}).image || '') : '',
                                             placeholderSubtitle: pf.optionLabel || pf.label,
