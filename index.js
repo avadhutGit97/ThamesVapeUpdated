@@ -930,12 +930,12 @@
             </div>
 
             <!-- Mobile Search Form -->
-            <div class="d-lg-none p-2 bg-black border-bottom" style="border-color: #1f2937 !important;">
+            <div class="d-lg-none px-2 py-1 bg-black border-bottom" style="border-color: #1f2937 !important;">
                 <form class="form-inline w-100 js-search-form" action="products.html" method="GET">
                     <div class="input-group w-100 align-items-center">
-                        <input class="form-control rounded-0" style="height: 42px;" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products, brands, flavours..." aria-label="Search">
+                        <input class="form-control rounded-0" style="height: 32px; padding: 0 10px;" type="search" name="q" value="${escapeHtml(currentQuery)}" placeholder="Search products, brands, flavours..." aria-label="Search">
                         <div class="input-group-append">
-                            <button class="form-control rounded-0 btn btn-warning border border-dark font-weight-bold px-3" style="height: 42px;" type="submit">Search</button>
+                            <button class="form-control rounded-0 btn btn-warning border border-dark font-weight-bold px-3 py-0" style="height: 32px; font-size: 0.82rem; line-height: 1;" type="submit">Search</button>
                         </div>
                     </div>
                 </form>
