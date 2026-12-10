@@ -1377,6 +1377,24 @@
         return [p.name, p.brand, p.model, p.flavour, p.category, p.details, propsStr].filter(Boolean).join(' ');
     }
 
+    function isIceProduct(product) {
+        if (!product) return false;
+        const iceProp = product.properties && (product.properties.Ice ?? product.properties.ice);
+        if (iceProp !== undefined && iceProp !== null && iceProp !== '') {
+            const val = String(iceProp).toLowerCase();
+            if (val.startsWith('yes') || val === 'true' || val === 'ice' || val === 'iced') return true;
+            if (val.startsWith('no') || val === 'false') return false;
+        }
+        return String(product.label || '').toUpperCase() === 'ICE';
+    }
+
+    function matchesIceFilter(product, iceFilter) {
+        if (!iceFilter || iceFilter === 'all') return true;
+        if (product && product.category === 'other') return true;
+        const isIce = isIceProduct(product);
+        return iceFilter === 'ice' ? isIce : !isIce;
+    }
+
     function initProductsPage(catalog) {
         const params = getQueryParams();
         const qParam = (params.get('q') || '').trim();
@@ -1389,6 +1407,7 @@
             puffs: params.get('puffs') || '',
             q: qParam,
             filter: '',
+            iceFilter: 'all',
             page: Math.max(1, parseInt(params.get('page'), 10) || 1)
         };
 
@@ -1403,6 +1422,24 @@
         const inlineSearchInput = document.getElementById('catalog-inline-search');
         const inlineSearchClear = document.getElementById('catalog-inline-search-clear');
         const inlineSearchForm = document.querySelector('.js-inline-catalog-search');
+        const iceFilterWrap = document.getElementById('ice-filter-wrap');
+        const iceOnlyToggle = document.getElementById('ice-only-toggle');
+
+        function syncIceFilterUI(showControl = false) {
+            const shouldShow = Boolean(showControl) && state.category !== 'other';
+            if (iceFilterWrap) {
+                iceFilterWrap.classList.toggle('d-none', !shouldShow);
+                iceFilterWrap.classList.toggle('d-flex', shouldShow);
+            }
+            const isIceOnly = state.iceFilter === 'ice';
+            if (iceOnlyToggle) {
+                iceOnlyToggle.checked = isIceOnly;
+                const switchEl = iceOnlyToggle.closest('.tv-ice-switch');
+                if (switchEl) {
+                    switchEl.classList.toggle('active', isIceOnly);
+                }
+            }
+        }
 
         const sidebarEl = document.getElementById('catalog-sidebar');
         if (sidebarEl) {
@@ -1432,12 +1469,16 @@
         function renderCurrentView() {
             // 1) Search or "All Products" direct flat view
             if (state.q || state.category === 'all') {
+                syncIceFilterUI(true);
                 let filtered = [...catalog.products];
                 if (state.q) {
                     filtered = filtered.filter((p) => matchesSearchQuery(getProductSearchText(p), state.q));
                 }
                 if (state.filter) {
                     filtered = filtered.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter));
+                }
+                if (state.iceFilter !== 'all') {
+                    filtered = filtered.filter((p) => matchesIceFilter(p, state.iceFilter));
                 }
 
                 updateInlinePlaceholder(state.q ? 'Refine these search results...' : 'Search all products, brands, flavours...');
@@ -1462,6 +1503,7 @@
             const brands = Object.values(hierarchy);
 
             if (brands.length === 0) {
+                syncIceFilterUI(false);
                 updateInlinePlaceholder(`Search ${categoryTitle}...`);
                 if (headingEl) headingEl.textContent = categoryTitle;
                 if (subheadingEl) subheadingEl.textContent = `Browse ${categoryTitle} brands and flavours`;
@@ -1499,13 +1541,20 @@
 
             // Step A: Show all Brands inside this Category tab
             if (!selectedBrandObj) {
-                const visibleBrands = state.filter
-                    ? brands.filter(
-                          (b) =>
-                              matchesSearchQuery(`${b.name} ${categoryTitle}`, state.filter) ||
-                              Object.values(b.puffs).some((pf) => pf.products.some((p) => matchesSearchQuery(getProductSearchText(p), state.filter)))
-                      )
-                    : brands;
+                syncIceFilterUI(false);
+                const visibleBrands = brands.filter((b) => {
+                    const allBrandProducts = Object.values(b.puffs).reduce((acc, pf) => acc.concat(pf.products), []);
+                    const hasIceMatch =
+                        state.iceFilter === 'all' || allBrandProducts.some((p) => matchesIceFilter(p, state.iceFilter));
+                    if (!hasIceMatch) return false;
+                    if (!state.filter) return true;
+                    return (
+                        matchesSearchQuery(`${b.name} ${categoryTitle}`, state.filter) ||
+                        allBrandProducts.some(
+                            (p) => matchesIceFilter(p, state.iceFilter) && matchesSearchQuery(getProductSearchText(p), state.filter)
+                        )
+                    );
+                });
 
                 updateInlinePlaceholder(`Search ${categoryTitle} brands or flavours...`);
                 if (headingEl) headingEl.textContent = categoryTitle;
@@ -1557,6 +1606,7 @@
 
             // For "Devices & Other" (other), skip Step B and show the brand's devices directly
             if (state.category === 'other') {
+                syncIceFilterUI(false);
                 const brandDevices = puffOptions.reduce((acc, pf) => acc.concat(pf.products), []);
                 const filteredDevices = state.filter
                     ? brandDevices.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
@@ -1579,13 +1629,19 @@
 
             // Step B: Brand clicked -> show Options (Puff Counts / Bottle Sizes / Pod Types) inside that Brand
             if (!activeOptionObj) {
-                const visibleOptions = state.filter
-                    ? puffOptions.filter(
-                          (pf) =>
-                              matchesSearchQuery(`${selectedBrandObj.name} ${pf.title || ''} ${pf.optionLabel || pf.label || ''}`, state.filter) ||
-                              pf.products.some((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
-                      )
-                    : puffOptions;
+                syncIceFilterUI(false);
+                const visibleOptions = puffOptions.filter((pf) => {
+                    const hasIceMatch =
+                        state.iceFilter === 'all' || pf.products.some((p) => matchesIceFilter(p, state.iceFilter));
+                    if (!hasIceMatch) return false;
+                    if (!state.filter) return true;
+                    return (
+                        matchesSearchQuery(`${selectedBrandObj.name} ${pf.title || ''} ${pf.optionLabel || pf.label || ''}`, state.filter) ||
+                        pf.products.some(
+                            (p) => matchesIceFilter(p, state.iceFilter) && matchesSearchQuery(getProductSearchText(p), state.filter)
+                        )
+                    );
+                });
 
                 updateInlinePlaceholder(`Search ${selectedBrandObj.name} models or flavours...`);
                 if (headingEl) headingEl.textContent = `${categoryTitle} • ${selectedBrandObj.name}`;
@@ -1640,6 +1696,7 @@
             }
 
             // Step C: Model clicked (or single-model brand) -> show Flavours / Devices for that Brand & Model
+            syncIceFilterUI(true);
             const stepCTitle = activeOptionObj.title || selectedBrandObj.name;
             const stepCOpt = activeOptionObj.optionLabel || activeOptionObj.label;
             const stepCBackUrl = hasSingleOption
@@ -1649,9 +1706,11 @@
                 ? `Back to ${escapeHtml(categoryTitle)} Brands`
                 : `Back to ${escapeHtml(selectedBrandObj.name)} ${escapeHtml(stepMeta.stepCBackLabel)}`;
 
-            const filteredProducts = state.filter
-                ? activeOptionObj.products.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
-                : activeOptionObj.products;
+            const filteredProducts = activeOptionObj.products.filter((p) => {
+                if (!matchesIceFilter(p, state.iceFilter)) return false;
+                if (!state.filter) return true;
+                return matchesSearchQuery(getProductSearchText(p), state.filter);
+            });
 
             updateInlinePlaceholder(`Search ${selectedBrandObj.name} flavours...`);
             if (headingEl) headingEl.textContent = state.category === 'other' ? `${selectedBrandObj.name} • ${stepCTitle}` : `${stepCTitle} • ${stepCOpt}`;
@@ -1671,10 +1730,19 @@
 
         function resetInlineFilter() {
             state.filter = '';
+            state.iceFilter = 'all';
             state.page = 1;
             if (inlineSearchInput) inlineSearchInput.value = '';
             if (inlineSearchClear) inlineSearchClear.classList.add('d-none');
             renderCurrentView();
+        }
+
+        if (iceOnlyToggle) {
+            iceOnlyToggle.addEventListener('change', () => {
+                state.iceFilter = iceOnlyToggle.checked ? 'ice' : 'all';
+                state.page = 1;
+                renderCurrentView();
+            });
         }
 
         if (inlineSearchInput) {
@@ -1722,13 +1790,18 @@
 
         if (gridEl) {
             if (pageItems.length === 0) {
+                const hasActiveFilter = Boolean(state.filter) || (state.iceFilter && state.iceFilter !== 'all');
                 gridEl.innerHTML = `
                     <div class="col-12">
                         <div class="text-center py-5 my-4 rounded bg-white border shadow-sm">
                             <i class="fa-solid fa-box-open fa-3x text-muted mb-3"></i>
                             <h3 class="h5 font-weight-bold text-dark mb-2">No Products Found</h3>
                             <p class="text-muted small mb-4">We couldn't find any products matching your selection.</p>
-                            <a href="products.html" class="btn btn-success font-weight-bold px-4 py-2">Back to Disposables</a>
+                            ${
+                                hasActiveFilter
+                                    ? `<button type="button" class="btn btn-success font-weight-bold px-4 py-2 js-clear-inline-filter">Clear Filters</button>`
+                                    : `<a href="products.html" class="btn btn-success font-weight-bold px-4 py-2">Back to Disposables</a>`
+                            }
                         </div>
                     </div>
                 `;

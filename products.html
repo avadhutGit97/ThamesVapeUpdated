@@ -56,10 +56,19 @@
         <!-- Clean Step View: Brand -> Puff Count -> Flavours -->
         <div id="catalog-step-container"></div>
 
-        <!-- Product Count -->
+        <!-- Product Count & ICE / No Ice Radio Filter -->
         <div class="row align-items-center mb-3">
-            <div class="col-12">
-                <p class="text-muted small m-0 text-center text-md-left" id="products-count-summary"></p>
+            <div class="col-12 col-sm-6 mb-2 mb-sm-0">
+                <p class="text-muted small m-0 text-center text-sm-left" id="products-count-summary"></p>
+            </div>
+            <div class="col-12 col-sm-6">
+                <div class="tv-ice-filter-wrap d-none align-items-center justify-content-center justify-content-sm-end" id="ice-filter-wrap">
+                    <label class="tv-ice-switch mb-0" for="ice-only-toggle">
+                        <input type="checkbox" id="ice-only-toggle" aria-label="Show ICE flavours only">
+                        <span class="tv-ice-switch-track" aria-hidden="true"></span>
+                        <span class="tv-ice-switch-label"><i class="fa-solid fa-snowflake mr-1"></i>ICE Only</span>
+                    </label>
+                </div>
             </div>
         </div>
 

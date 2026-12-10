@@ -118,3 +118,73 @@
 .star-rating-btn.active {
     color: #f59e0b;
 }
+
+.tv-ice-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.tv-ice-switch:hover {
+    border-color: #94a3b8;
+    background: #f8fafc;
+}
+
+.tv-ice-switch input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.tv-ice-switch-track {
+    position: relative;
+    width: 34px;
+    height: 19px;
+    border-radius: 999px;
+    background: #cbd5e1;
+    flex-shrink: 0;
+    transition: background-color 0.18s ease;
+}
+
+.tv-ice-switch-track::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.25);
+    transition: transform 0.18s ease;
+}
+
+.tv-ice-switch input:checked + .tv-ice-switch-track {
+    background: #17a2b8;
+}
+
+.tv-ice-switch input:checked + .tv-ice-switch-track::after {
+    transform: translateX(15px);
+}
+
+.tv-ice-switch input:focus-visible + .tv-ice-switch-track {
+    outline: 2px solid #17a2b8;
+    outline-offset: 2px;
+}
+
+.tv-ice-switch.active {
+    border-color: #17a2b8;
+    background: #ecfeff;
+    color: #0e7490;
+}
