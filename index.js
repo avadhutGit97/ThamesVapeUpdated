@@ -875,7 +875,7 @@
             <!-- Mobile Navigation Bar -->
             <nav class="navbar navbar-expand-lg d-lg-none bg-black text-light px-2 py-2" style="border-bottom: 2px solid #10b981;">
                 <div class="row mx-auto w-100 align-items-center no-gutters py-1">
-                    <div class="col-3 my-auto d-flex justify-content-start">
+                    <div class="col-2 my-auto d-flex justify-content-start">
                         <button class="navbar-toggler p-2 border border-secondary" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" style="min-width: 44px; min-height: 44px;">
                             <span class="fa-solid fa-bars fa-lg text-light"></span>
                         </button>
@@ -895,10 +895,10 @@
                         </a>
                     </div>
 
-                    <div class="col-3 my-auto p-0">
-                        <ul class="list-inline list-unstyled my-auto d-flex justify-content-end align-items-center">
-                            <li class="list-inline-item">
-                                <a href="cart.html" class="nav-link px-2 py-2 text-light js-header-cart-link" aria-label="View your cart">
+                    <div class="col-4 my-auto p-0 d-flex flex-column align-items-end">
+                        <ul class="list-inline list-unstyled my-0 d-flex justify-content-end align-items-center">
+                            <li class="list-inline-item mr-0">
+                                <a href="cart.html" class="nav-link px-2 py-1 text-light js-header-cart-link" aria-label="View your cart">
                                     <div class="position-relative">
                                         <i class="fa-solid fa-cart-shopping fa-lg"></i>
                                         <span class="badge badge-warning badge-pill text-dark position-absolute d-none js-cart-badge" style="top: -8px; right: -10px;">0</span>
@@ -906,6 +906,9 @@
                                 </a>
                             </li>
                         </ul>
+                        <div class="text-nowrap pr-1" style="font-size: 0.65rem; color: #d4f039; line-height: 1.1; font-weight: 600;">
+                            <i class="fa-solid fa-clock text-success mr-1"></i>7:30 AM - 11:00 PM
+                        </div>
                     </div>
                 </div>
 
@@ -924,7 +927,6 @@
             <div class="d-lg-none tv-mobile-info-bar">
                 <span><i class="fa-solid fa-location-dot text-success mr-1"></i>178 St Clair St, Chatham, ON</span>
                 <a href="tel:5193545151" class="text-light font-weight-bold"><i class="fa-solid fa-phone text-success mr-1"></i>(519) 354-5151</a>
-                <span style="color: #d4f039;"><i class="fa-solid fa-clock text-success mr-1"></i>7:30 AM - 11:00 PM</span>
             </div>
 
             <!-- Mobile Search Form -->
