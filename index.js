@@ -1837,11 +1837,7 @@
         const pageItems = items.slice(startIdx, startIdx + pageSize);
 
         if (countEl) {
-            const pageHint =
-                totalPages > 1
-                    ? ` <span class="text-success font-weight-bold">• Page ${safePage} of ${totalPages}${safePage < totalPages ? ' (Move to next page below for more)' : ''}</span>`
-                    : '';
-            countEl.innerHTML = `Showing <span class="text-dark font-weight-bold">${pageItems.length}</span> of <span class="text-dark font-weight-bold">${totalItems}</span> products${pageHint}`;
+            countEl.innerHTML = `Showing <span class="text-dark font-weight-bold">${pageItems.length}</span> of <span class="text-dark font-weight-bold">${totalItems}</span> products`;
         }
 
         if (gridEl) {
