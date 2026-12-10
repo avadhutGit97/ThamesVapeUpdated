@@ -977,8 +977,8 @@
         footerEl.className = 'container-fluid bg-black text-light border-top px-0';
         footerEl.style.borderColor = '#1f2937';
         footerEl.innerHTML = `
-            <div class="row no-gutters py-2 bg-dark border-bottom" style="border-color: #1f2937 !important; background-color: #0b0f19 !important;">
-                <div class="col-12 text-center px-3" style="line-height: 1.35;">
+            <div class="row no-gutters py-1 bg-dark" style="background-color: #0b0f19 !important;">
+                <div class="col-12 text-center px-3" style="line-height: 1.3;">
                     <span class="badge badge-warning text-dark font-weight-bold mr-2" style="font-size: 0.65rem;">HEALTH CANADA WARNING</span>
                     <span class="text-muted font-weight-bold" style="font-size: 0.72rem;">
                         Vaping products contain nicotine. Nicotine is highly addictive. 19+ only.
@@ -1018,9 +1018,9 @@
                 </div>
             </div>
 
-            <div class="row no-gutters border-top py-3" style="border-color: #1f2937 !important;">
+            <div class="row no-gutters border-top py-1" style="border-color: #1f2937 !important;">
                 <div class="col-12 text-center">
-                    <p class="small text-muted m-0">
+                    <p class="text-muted m-0" style="font-size: 0.72rem;">
                         &copy; 2026 ThamesVape Store. All Rights Reserved.
                     </p>
                 </div>
@@ -1122,6 +1122,11 @@
             stripped = name.slice(brand.length + 3).trim();
         } else if (lowerName.startsWith(`${lowerBrand} `)) {
             stripped = name.slice(brand.length + 1).trim();
+        }
+
+        const leadingStrength = stripped.match(/^(?:\()?(\d+\s*mg)(?:\))?\s*[-–—]\s*(.+)$/i);
+        if (leadingStrength) {
+            return `${leadingStrength[2].trim()} (${leadingStrength[1].toLowerCase().replace(/\s+/g, '')})`;
         }
 
         return stripped || name;
