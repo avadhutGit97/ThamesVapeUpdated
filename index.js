@@ -372,7 +372,12 @@
                     (modelEntry.flavours || []).forEach((entry) => {
                         const flavour = entry.flavour || 'Standard';
                         const entryNic = entry.nicotine || '';
-                        const nic = entryNic || modelEntry.nicotine || '';
+                        const mgInModel = String(modelName || '').match(/\b(\d+\s*mg)\b/i);
+                        const nic =
+                            entryNic ||
+                            modelEntry.nicotine ||
+                            (mgInModel ? mgInModel[1].toLowerCase().replace(/\s+/g, '') : '') ||
+                            (categoryCode === 'disposables' || categoryCode === 'pods' ? '20mg' : '');
                         const fSlug = slugify(flavour);
                         const nicSlug = entryNic ? slugify(entryNic) : '';
                         const fullSlug = [categoryCode, brandSlug, modelSlug, optSlug, fSlug, nicSlug].filter(Boolean).join('-');
@@ -398,8 +403,13 @@
                             rawPrice !== null && rawPrice !== undefined && rawPrice !== '' ? Number(rawPrice) : null;
                         const stockLevel = Number(entry.stockLevel ?? defaultStock);
                         const image = entry.image || productImages[fullSlug] || modelImages[modelName] || brandImages[brand] || '';
-                        const nicSuffix = entryNic ? ` (${entryNic})` : '';
                         const displayModel = modelName === brand ? `${brand} ${formatPuffShort(optionKey)}` : modelName;
+                        const hasStrengthInModel = /\b\d+\s*mg\b/i.test(displayModel);
+                        const nicSuffix = entryNic
+                            ? ` (${entryNic})`
+                            : !isDeviceCat && nic && !hasStrengthInModel
+                            ? ` (${nic})`
+                            : '';
                         const productName = isDeviceCat
                             ? (flavour.toLowerCase().startsWith(brand.toLowerCase().split(' ')[0])
                                 ? flavour
@@ -429,6 +439,7 @@
                             stockLevel,
                             inStock: stockLevel > 0,
                             image,
+                            modelNicotine: modelEntry.nicotine || '',
                             properties,
                             details: productDetails
                         });
@@ -480,6 +491,7 @@
             const optionLabel = stepMeta.getOptionLabel(prod);
             const modelTitle = prod.model || brand;
             const prodNic = (prod.properties && (prod.properties.Nicotine || prod.properties.nicotine)) || '';
+            const modelNic = prod.modelNicotine || '';
             const nic = categoryCode === 'juice' ? prodNic : '';
             const cardTitle = nic ? `${modelTitle} (${nic})` : modelTitle;
             const bucketKey =
@@ -500,12 +512,12 @@
                     modelName: modelTitle,
                     optionLabel,
                     label: optionLabel,
-                    nicotine: prodNic,
+                    nicotine: modelNic,
                     products: []
                 };
             }
-            if (!hierarchy[brand].puffs[bucketKey].nicotine && prodNic) {
-                hierarchy[brand].puffs[bucketKey].nicotine = prodNic;
+            if (!hierarchy[brand].puffs[bucketKey].nicotine && modelNic) {
+                hierarchy[brand].puffs[bucketKey].nicotine = modelNic;
             }
             hierarchy[brand].puffs[bucketKey].products.push(prod);
         });
