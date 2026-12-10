@@ -1900,12 +1900,7 @@
                 page: pageNum
             });
 
-        const pageMsg =
-            currentPage < totalPages
-                ? `<p class="text-center small font-weight-bold text-success mb-2 mt-4">More products available — move to next page</p>`
-                : `<p class="text-center small text-muted mb-2 mt-4">Page ${currentPage} of ${totalPages}</p>`;
-
-        let html = `${pageMsg}<ul class="pagination justify-content-center mb-2">`;
+        let html = `<ul class="pagination justify-content-center mt-4 mb-2">`;
         if (currentPage > 1) {
             html += `
                 <li class="page-item">
