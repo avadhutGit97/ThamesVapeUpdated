@@ -69,10 +69,24 @@
 
 .tv-catalog-main > .row.align-items-center:first-child #products-page-heading {
     color: #ffffff !important;
+    font-size: 1.25rem;
+    line-height: 1.25;
 }
 
 .tv-catalog-main > .row.align-items-center:first-child #products-page-subheading {
     color: #cbd5e1 !important;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 575.98px) {
+    .tv-catalog-main > .row.align-items-center:first-child #products-page-heading {
+        font-size: 1.05rem !important;
+        line-height: 1.25;
+    }
+
+    .tv-catalog-main > .row.align-items-center:first-child #products-page-subheading {
+        font-size: 0.78rem;
+    }
 }
 
 .cv-product-card {

@@ -1377,6 +1377,19 @@
         return [p.name, p.brand, p.model, p.flavour, p.category, p.details, propsStr].filter(Boolean).join(' ');
     }
 
+    function splitTitleAndStrength(title) {
+        const raw = String(title || '').trim();
+        const nicParenMatch = raw.match(/^(.*?)\s*\(([^)]*\b\d+\s*mg[^)]*)\)\s*$/i);
+        if (nicParenMatch) {
+            return { baseTitle: nicParenMatch[1].trim(), strength: nicParenMatch[2].trim() };
+        }
+        const nicSuffixMatch = raw.match(/^(.*?)\s+(\d+\s*mg(?:\s+bold)?)\s*$/i);
+        if (nicSuffixMatch) {
+            return { baseTitle: nicSuffixMatch[1].trim(), strength: nicSuffixMatch[2].trim() };
+        }
+        return { baseTitle: raw, strength: '' };
+    }
+
     function isIceProduct(product) {
         if (!product) return false;
         const iceProp = product.properties && (product.properties.Ice ?? product.properties.ice);
@@ -1612,7 +1625,7 @@
                     ? brandDevices.filter((p) => matchesSearchQuery(getProductSearchText(p), state.filter))
                     : brandDevices;
                 updateInlinePlaceholder(`Search ${selectedBrandObj.name} devices...`);
-                if (headingEl) headingEl.textContent = `${categoryTitle} • ${selectedBrandObj.name}`;
+                if (headingEl) headingEl.textContent = selectedBrandObj.name;
                 if (subheadingEl) subheadingEl.textContent = `Available devices for ${selectedBrandObj.name}`;
                 if (stepContainer) {
                     stepContainer.innerHTML = `
@@ -1644,7 +1657,7 @@
                 });
 
                 updateInlinePlaceholder(`Search ${selectedBrandObj.name} models or flavours...`);
-                if (headingEl) headingEl.textContent = `${categoryTitle} • ${selectedBrandObj.name}`;
+                if (headingEl) headingEl.textContent = selectedBrandObj.name;
                 if (subheadingEl) subheadingEl.textContent = `${stepMeta.stepBPrompt} ${selectedBrandObj.name}`;
                 if (stepContainer) {
                     stepContainer.innerHTML = `
@@ -1713,8 +1726,17 @@
             });
 
             updateInlinePlaceholder(`Search ${selectedBrandObj.name} flavours...`);
-            if (headingEl) headingEl.textContent = state.category === 'other' ? `${selectedBrandObj.name} • ${stepCTitle}` : `${stepCTitle} • ${stepCOpt}`;
-            if (subheadingEl) subheadingEl.textContent = state.category === 'other' ? `Available devices for ${selectedBrandObj.name}` : `Available flavours for ${stepCTitle} (${stepCOpt})`;
+            const { baseTitle, strength } = splitTitleAndStrength(stepCTitle);
+            const bottomMeta = [strength, stepCOpt].filter(Boolean).join(' • ');
+            if (headingEl) {
+                headingEl.textContent = state.category === 'other' ? stepCTitle : baseTitle;
+            }
+            if (subheadingEl) {
+                subheadingEl.textContent =
+                    state.category === 'other'
+                        ? selectedBrandObj.name
+                        : bottomMeta || `Available flavours for ${baseTitle}`;
+            }
             if (stepContainer) {
                 stepContainer.innerHTML = `
                     <div class="mb-3">
