@@ -48,7 +48,7 @@ body {
     flex-direction: column;
     font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
     min-height: 100vh;
-    background-color: #ffffff;
+    background-color: #f1f5f9;
     color: #111827;
 }
 
@@ -206,20 +206,29 @@ a:hover {
     text-align: left;
 }
 
-/* Product Card - Clean White Theme */
+/* Product Card - Crisp White Photo + Tinted Footer */
 .cv-product-card {
     background-color: #ffffff !important;
-    border: 1px solid #e5e7eb !important;
-    border-radius: 10px !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 12px !important;
+    overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
     width: 100% !important;
 }
 
 .cv-product-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.1) !important;
-    border-color: #d1d5db !important;
+    box-shadow: 0 12px 24px -6px rgba(16, 185, 129, 0.18) !important;
+    border-color: #10b981 !important;
+}
+
+.cv-product-card .card-body {
+    background-color: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    margin: 0 -1rem -1rem;
+    padding: 0.85rem 1rem 1rem !important;
+    border-radius: 0 0 11px 11px;
 }
 
 .cv-product-img-box {
@@ -236,12 +245,12 @@ a:hover {
 .cv-product-img-box img {
     max-height: 225px;
     object-fit: contain;
-    transform: scale(1.12);
+    transform: scale(1.18);
     transition: transform 0.3s ease;
 }
 
 .cv-product-card:hover .cv-product-img-box img {
-    transform: scale(1.18);
+    transform: scale(1.24);
 }
 
 .cv-detail-img-box {
@@ -319,6 +328,51 @@ a:hover {
 .cv-brand-card:hover .cv-img-breeze-mega img,
 .hover-grow:hover .cv-img-breeze-mega img {
     transform: scale(1.04);
+}
+
+.cv-product-img-box.cv-img-tall {
+    height: 255px;
+}
+
+.cv-product-img-box.cv-img-tall img {
+    max-height: 245px;
+    transform: scale(1.24);
+}
+
+.cv-product-card:hover .cv-product-img-box.cv-img-tall img {
+    transform: scale(1.3);
+}
+
+.cv-product-img-box.cv-img-tank img {
+    transform: scale(1.75);
+}
+
+.cv-product-card:hover .cv-product-img-box.cv-img-tank img {
+    transform: scale(1.82);
+}
+
+.cv-product-img-box.cv-img-zoom-lg img,
+.cv-brand-img-box.cv-img-zoom-lg img {
+    max-width: 100%;
+    max-height: 100%;
+    transform: scale(1.22);
+}
+
+.cv-product-card:hover .cv-product-img-box.cv-img-zoom-lg img,
+.cv-brand-card:hover .cv-brand-img-box.cv-img-zoom-lg img,
+.hover-grow:hover .cv-brand-img-box.cv-img-zoom-lg img {
+    transform: scale(1.28);
+}
+
+.cv-product-img-box.cv-img-juice-lg img,
+.cv-brand-img-box.cv-img-juice-lg img {
+    transform: scale(1.72);
+}
+
+.cv-product-card:hover .cv-product-img-box.cv-img-juice-lg img,
+.cv-brand-card:hover .cv-brand-img-box.cv-img-juice-lg img,
+.hover-grow:hover .cv-brand-img-box.cv-img-juice-lg img {
+    transform: scale(1.8);
 }
 
 .cv-detail-img-box.cv-img-juice img {

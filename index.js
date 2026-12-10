@@ -226,8 +226,18 @@
             ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
             : '';
         const juiceClass = product && product.category === 'juice' ? ' cv-img-juice' : '';
-        const breezeMegaClass = product && String(product.model || '').toLowerCase() === 'breeze mega' ? ' cv-img-breeze-mega' : '';
-        return `<div class="${boxClass}${juiceClass}${breezeMegaClass}">
+        const catLower = product ? String(product.category || '').toLowerCase() : '';
+        const brandLower = product ? String(product.brand || '').toLowerCase() : '';
+        const modelLower = product ? String(product.model || '').toLowerCase() : '';
+        const isZoomLg = brandLower === 'ripper x' || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
+        const isPodNoClip = catLower === 'pods' && !isZoomLg;
+        const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip) ? ' cv-img-breeze-mega' : '';
+        const tankClass = brandLower === 'tank' ? ' cv-img-tank' : '';
+        const zoomLgClass = isZoomLg ? ' cv-img-zoom-lg' : '';
+        const sizeLower = product && product.properties ? String(product.properties.Size || '').toLowerCase() : '';
+        const isLemonDrop30 = brandLower === 'lemon drop' && sizeLower.includes('30');
+        const juiceLgClass = catLower === 'juice' && (['brew house', 'oro', 'chill'].includes(brandLower) || isLemonDrop30) ? ' cv-img-juice-lg' : '';
+        return `<div class="${boxClass}${juiceClass}${breezeMegaClass}${tankClass}${zoomLgClass}${juiceLgClass}">
             <img src="${escapeHtml(src)}" alt="${escapeHtml(product.name || '')}" loading="lazy"${onErrorAttr}>
         </div>`;
     }
@@ -245,8 +255,17 @@
                 ? ` onerror="this.onerror=null;this.src='${placeholderSrc}';"`
                 : '';
             const juiceClass = imageCategory === 'juice' ? ' cv-img-juice' : '';
-            const breezeMegaClass = String(imageModel || '').toLowerCase() === 'breeze mega' ? ' cv-img-breeze-mega' : '';
-            imgHtml = `<div class="cv-brand-img-box${juiceClass}${breezeMegaClass} mb-3">
+            const catLower = String(imageCategory || '').toLowerCase();
+            const brandLower = String(imageBrand || '').toLowerCase();
+            const modelLower = String(imageModel || '').toLowerCase();
+            const isZoomLg = brandLower === 'ripper x' || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
+            const isPodNoClip = catLower === 'pods' && !isZoomLg;
+            const breezeMegaClass = (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip) ? ' cv-img-breeze-mega' : '';
+            const zoomLgClass = isZoomLg ? ' cv-img-zoom-lg' : '';
+            const sizeLower = String(placeholderSubtitle || '').toLowerCase();
+            const isLemonDrop30 = brandLower === 'lemon drop' && sizeLower.includes('30');
+            const juiceLgClass = catLower === 'juice' && (['brew house', 'oro', 'chill'].includes(brandLower) || isLemonDrop30) ? ' cv-img-juice-lg' : '';
+            imgHtml = `<div class="cv-brand-img-box${juiceClass}${breezeMegaClass}${zoomLgClass}${juiceLgClass} mb-3">
                     <img src="${escapeHtml(customSrc)}" alt="${escapeHtml(displayLabel)}"${onErrorAttr}>
                </div>`;
         }
@@ -1175,7 +1194,28 @@
         `;
     }
 
+    function classifyProductImageBox(img) {
+        if (!img || !img.naturalWidth || !img.naturalHeight) return;
+        const box = img.closest('.cv-product-img-box');
+        if (!box || box.classList.contains('cv-img-tank') || box.classList.contains('cv-img-breeze-mega') || box.classList.contains('cv-img-zoom-lg') || box.classList.contains('cv-img-juice-lg')) return;
+        const ratio = img.naturalWidth / img.naturalHeight;
+        box.classList.toggle('cv-img-tall', ratio < 0.72);
+    }
+
     function bindGlobalProductActions() {
+        document.addEventListener(
+            'load',
+            (e) => {
+                const img = e.target;
+                if (img && img.tagName === 'IMG' && img.closest('.cv-product-img-box')) {
+                    classifyProductImageBox(img);
+                }
+            },
+            true
+        );
+        document.querySelectorAll('.cv-product-img-box img').forEach((img) => {
+            if (img.complete) classifyProductImageBox(img);
+        });
         document.addEventListener('click', (e) => {
             const decBtn = e.target.closest('.js-qty-dec');
             if (decBtn) {

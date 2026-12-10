@@ -55,18 +55,41 @@
 .tv-catalog-main {
     min-width: 0;
 }
+
+.tv-catalog-main > .row.align-items-center:first-child {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border: 1px solid #334155;
+    border-left: 4px solid #10b981;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-left: 0;
+    margin-right: 0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+.tv-catalog-main > .row.align-items-center:first-child #products-page-heading {
+    color: #ffffff !important;
+}
+
+.tv-catalog-main > .row.align-items-center:first-child #products-page-subheading {
+    color: #cbd5e1 !important;
+}
+
 .cv-product-card {
     width: 100% !important;
 }
 
 .hover-grow {
+    border-color: #cbd5e1 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
     transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .hover-grow:hover {
     transform: translateY(-3px);
     border-color: #10b981 !important;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25) !important;
+    box-shadow: 0 12px 24px -6px rgba(16, 185, 129, 0.18) !important;
 }
 
 .hierarchy-card {
