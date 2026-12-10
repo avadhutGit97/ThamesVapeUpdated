@@ -969,7 +969,7 @@
                 <div class="col-12 text-center px-3" style="line-height: 1.35;">
                     <span class="badge badge-warning text-dark font-weight-bold mr-2" style="font-size: 0.65rem;">HEALTH CANADA WARNING</span>
                     <span class="text-muted font-weight-bold" style="font-size: 0.72rem;">
-                        Vaping products contain nicotine. Nicotine is highly addictive. Minors under 19 (or legal age in your province) are strictly prohibited from purchasing or consuming vaping products.
+                        Vaping products contain nicotine. Nicotine is highly addictive. 19+ only.
                     </span>
                 </div>
             </div>
