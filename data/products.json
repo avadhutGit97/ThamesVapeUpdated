@@ -56,7 +56,8 @@
     "Twelve Monkeys": "images/brands/twelve-monkeys.webp",
     "SMOK": "images/brands/smok.webp",
     "Uwell Caliburn": "images/brands/uwell-caliburn.jpg",
-    "Vaporesso": "images/brands/vaporesso.webp"
+    "Vaporesso": "images/brands/vaporesso.webp",
+    "other:STLTH": "images/products/other/stlth/devices/stlth-device-red.png"
   },
   "modelImages": {
     "Breeze Mega": "images/models/breeze-mega.png",
@@ -890,6 +891,10 @@
     "other-uwell-caliburn-devices-vape-devices-caliburn-g3-mini": "images/products/other/uwell-caliburn/devices/caliburn-g3-mini-vape-devices.jpg",
     "other-vaporesso-devices-vape-devices-vaporesso-eco-mini": "images/products/other/vaporesso/devices/vaporesso-eco-mini-vape-devices.webp",
     "other-vaporesso-devices-vape-devices-vaporesso-xros": "images/products/other/vaporesso/devices/vaporesso-xros-vape-devices.webp",
+    "other-stlth-devices-vape-devices-stlth-device-red": "images/products/other/stlth/devices/stlth-device-red.png",
+    "other-stlth-devices-vape-devices-stlth-device-blue": "images/products/other/stlth/devices/stlth-device-blue.png",
+    "other-stlth-devices-vape-devices-stlth-device-black": "images/products/other/stlth/devices/stlth-device-black.webp",
+    "other-stlth-devices-vape-devices-stlth-device-gold": "images/products/other/stlth/devices/stlth-device-gold.png",
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-ch-yu": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/ch-yu-3x2ml.png",
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-gb-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/gb-ice-3x2ml.png",
     "pods-pop-hit-pop-hit-hybrid-20mg-3x2ml-watermelon-ice": "images/products/pods/pop-hit/pop-hit-hybrid-g-o-a-t-20mg/watermelon-ice-3x2ml.png",
@@ -4890,6 +4895,30 @@
             },
             {
               "flavour": "Vaporesso XROS",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "STLTH": [
+        {
+          "model": "Devices",
+          "size": "Vape Devices",
+          "flavours": [
+            {
+              "flavour": "STLTH Device - Red",
+              "ice": false
+            },
+            {
+              "flavour": "STLTH Device - Blue",
+              "ice": false
+            },
+            {
+              "flavour": "STLTH Device - Black",
+              "ice": false
+            },
+            {
+              "flavour": "STLTH Device - Gold",
               "ice": false
             }
           ]

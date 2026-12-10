@@ -232,7 +232,12 @@
         const isZoomLg = brandLower === 'ripper x' || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
         const isPodNoClip = catLower === 'pods' && !isZoomLg;
         const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip) ? ' cv-img-breeze-mega' : '';
-        const tankClass = brandLower === 'tank' ? ' cv-img-tank' : '';
+        const flavourLower = product && product.properties ? String(product.properties.Flavour || '').toLowerCase() : '';
+        const geekPulseNoTank = ['peach berry lime ice', 'mango peach ice', 'stranana orange ice', 'tropical orange ice'];
+        const tankClass =
+            brandLower === 'tank' || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
+                ? ' cv-img-tank'
+                : '';
         const zoomLgClass = isZoomLg ? ' cv-img-zoom-lg' : '';
         const sizeLower = product && product.properties ? String(product.properties.Size || '').toLowerCase() : '';
         const isLemonDrop30 = brandLower === 'lemon drop' && sizeLower.includes('30');
