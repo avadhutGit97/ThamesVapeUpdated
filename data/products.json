@@ -456,6 +456,8 @@
     "disposables-crown-bar-crown-bar-6mg-75000-two-apple": "images/products/disposables/crown-bar/crown-bar-6mg/two-apple-75000-puffs.png",
     "disposables-crown-bar-crown-bar-6mg-75000-strawberry-punch": "images/products/disposables/crown-bar/crown-bar-6mg/strawberry-punch-75000-puffs.png",
     "disposables-crown-bar-crown-bar-6mg-75000-watermelon-lime": "images/products/disposables/crown-bar/crown-bar-6mg/watermelon-lime-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-mango-ice": "images/products/disposables/crown-bar/crown-bar-6mg/mango-ice-75000-puffs.png",
+    "disposables-crown-bar-crown-bar-6mg-75000-cherry-blast": "images/products/disposables/crown-bar/crown-bar-6mg/cherry-blast-75000-puffs.png",
     "disposables-geek-bar-stlth-geek-bar-80000-banana-bust-ice": "images/products/disposables/geek-bar/stlth-geek-bar/banana-bust-ice-80000-puffs.png",
     "disposables-geek-bar-stlth-geek-bar-80000-cherry-classic-ice": "images/products/disposables/geek-bar/stlth-geek-bar/cherry-classic-ice-80000-puffs.png",
     "disposables-geek-bar-stlth-geek-bar-80000-blueberry-watermelon-ice": "images/products/disposables/geek-bar/stlth-geek-bar/blueberry-watermelon-ice-80000-puffs.png",
@@ -2503,6 +2505,14 @@
             },
             {
               "flavour": "Watermelon Lime",
+              "ice": false
+            },
+            {
+              "flavour": "Mango Ice",
+              "ice": true
+            },
+            {
+              "flavour": "Cherry Blast",
               "ice": false
             }
           ]

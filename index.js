@@ -233,7 +233,7 @@
         const isPodNoClip = catLower === 'pods' && !isZoomLg;
         const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip) ? ' cv-img-breeze-mega' : '';
         const flavourLower = product && product.properties ? String(product.properties.Flavour || '').toLowerCase() : '';
-        const geekPulseNoTank = ['peach berry lime ice', 'mango peach ice', 'stranana orange ice', 'tropical orange ice'];
+        const geekPulseNoTank = ['peach berry lime ice', 'mango peach ice', 'stranana orange ice', 'tropical orange ice', 'strawberry kiwi', 'sour blue razz'];
         const tankClass =
             brandLower === 'tank' || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
                 ? ' cv-img-tank'
