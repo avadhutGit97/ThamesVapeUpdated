@@ -90,7 +90,7 @@
     "Geek Bar Pulse 2": "images/models/geek-bar-pulse-2.webp",
     "Tank": "images/models/tank.webp",
     "Ripper X by RuffPuff": "images/models/ripper-x-by-ruffpuff.webp",
-    "Level X M Series (Flavour Beast)": "images/models/level-x-m-series-flavour-beast.png",
+    "Level X M Series": "images/models/level-x-m-series-flavour-beast.png",
     "Level X M Series Unleashed": "images/models/level-x-m-series-unleashed.png",
     "Level X M Series Drip'n": "images/models/level-x-m-series-dripn.png",
     "Level X Boost / Flavour Beast": "images/models/level-x-boost-flavour-beast.webp",
@@ -558,15 +558,15 @@
     "pods-ripper-x-ripper-x-by-ruffpuff-75000-watermelon-sour-peach": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/watermelon-sour-peach-75000-puffs.jpg",
     "pods-ripper-x-ripper-x-by-ruffpuff-75000-white-g-b": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/white-g-b-75000-puffs.jpg",
     "pods-ripper-x-ripper-x-by-ruffpuff-75000-wild-white-grape-iced": "images/products/pods/ripper-x/ripper-x-by-ruffpuff/wild-white-grape-iced-75000-puffs.jpg",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-extreme-mint": "images/products/pods/level-x/level-x-m-series-flavour-beast/extreme-mint-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-flippin-fruit-flash": "images/products/pods/level-x/level-x-m-series-flavour-beast/flippin-fruit-flash-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-groovy-grape-passionfruit": "images/products/pods/level-x/level-x-m-series-flavour-beast/groovy-grape-passionfruit-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-gusto-green-apple": "images/products/pods/level-x/level-x-m-series-flavour-beast/gusto-green-apple-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-mad-mango-peach": "images/products/pods/level-x/level-x-m-series-flavour-beast/mad-mango-peach-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-pink-bomb": "images/products/pods/level-x/level-x-m-series-flavour-beast/pink-bomb-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-160000-ragin-razz-mango": "images/products/pods/level-x/level-x-m-series-flavour-beast/ragin-razz-mango-160000-puffs.webp",
-    "pods-level-x-level-x-m-series-flavour-beast-120000-bussin-banana": "images/products/pods/level-x/level-x-m-series-flavour-beast/bussin-banana-120000-puffs.png",
-    "pods-level-x-level-x-m-series-flavour-beast-120000-s-orange-lime": "images/products/pods/level-x/level-x-m-series-flavour-beast/s-orange-lime-120000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-extreme-mint": "images/products/pods/level-x/level-x-m-series-flavour-beast/extreme-mint-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-flippin-fruit-flash": "images/products/pods/level-x/level-x-m-series-flavour-beast/flippin-fruit-flash-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-groovy-grape-passionfruit": "images/products/pods/level-x/level-x-m-series-flavour-beast/groovy-grape-passionfruit-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-gusto-green-apple": "images/products/pods/level-x/level-x-m-series-flavour-beast/gusto-green-apple-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-mad-mango-peach": "images/products/pods/level-x/level-x-m-series-flavour-beast/mad-mango-peach-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-pink-bomb": "images/products/pods/level-x/level-x-m-series-flavour-beast/pink-bomb-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-160000-ragin-razz-mango": "images/products/pods/level-x/level-x-m-series-flavour-beast/ragin-razz-mango-160000-puffs.webp",
+    "pods-level-x-level-x-m-series-120000-bussin-banana": "images/products/pods/level-x/level-x-m-series-flavour-beast/bussin-banana-120000-puffs.png",
+    "pods-level-x-level-x-m-series-120000-s-orange-lime": "images/products/pods/level-x/level-x-m-series-flavour-beast/s-orange-lime-120000-puffs.webp",
     "pods-level-x-level-x-m-series-unleashed-120000-epic-blue-razz": "images/products/pods/level-x/level-x-m-series-unleashed/epic-blue-razz-120000-puffs.png",
     "pods-level-x-level-x-m-series-unleashed-120000-epic-grape": "images/products/pods/level-x/level-x-m-series-unleashed/epic-grape-120000-puffs.png",
     "pods-level-x-level-x-m-series-unleashed-120000-epic-peppermint": "images/products/pods/level-x/level-x-m-series-unleashed/epic-peppermint-120000-puffs.png",
@@ -2963,8 +2963,9 @@
       ],
       "Level X": [
         {
-          "model": "Level X M Series (Flavour Beast)",
+          "model": "Level X M Series",
           "puff": "160000",
+          "nicotine": "20mg",
           "flavours": [
             {
               "flavour": "Extreme Mint",
@@ -2997,7 +2998,7 @@
           ]
         },
         {
-          "model": "Level X M Series (Flavour Beast)",
+          "model": "Level X M Series",
           "puff": "120000",
           "flavours": [
             {

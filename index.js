@@ -371,9 +371,10 @@
 
                     (modelEntry.flavours || []).forEach((entry) => {
                         const flavour = entry.flavour || 'Standard';
-                        const nic = entry.nicotine || '';
+                        const entryNic = entry.nicotine || '';
+                        const nic = entryNic || modelEntry.nicotine || '';
                         const fSlug = slugify(flavour);
-                        const nicSlug = nic ? slugify(nic) : '';
+                        const nicSlug = entryNic ? slugify(entryNic) : '';
                         const fullSlug = [categoryCode, brandSlug, modelSlug, optSlug, fSlug, nicSlug].filter(Boolean).join('-');
                         const isDeviceCat = categoryCode === 'other';
                         const properties = isDeviceCat
@@ -397,7 +398,7 @@
                             rawPrice !== null && rawPrice !== undefined && rawPrice !== '' ? Number(rawPrice) : null;
                         const stockLevel = Number(entry.stockLevel ?? defaultStock);
                         const image = entry.image || productImages[fullSlug] || modelImages[modelName] || brandImages[brand] || '';
-                        const nicSuffix = nic ? ` (${nic})` : '';
+                        const nicSuffix = entryNic ? ` (${entryNic})` : '';
                         const displayModel = modelName === brand ? `${brand} ${formatPuffShort(optionKey)}` : modelName;
                         const productName = isDeviceCat
                             ? (flavour.toLowerCase().startsWith(brand.toLowerCase().split(' ')[0])
@@ -478,7 +479,8 @@
             const brand = prod.brand || 'ThamesVape';
             const optionLabel = stepMeta.getOptionLabel(prod);
             const modelTitle = prod.model || brand;
-            const nic = categoryCode === 'juice' ? ((prod.properties && (prod.properties.Nicotine || prod.properties.nicotine)) || '') : '';
+            const prodNic = (prod.properties && (prod.properties.Nicotine || prod.properties.nicotine)) || '';
+            const nic = categoryCode === 'juice' ? prodNic : '';
             const cardTitle = nic ? `${modelTitle} (${nic})` : modelTitle;
             const bucketKey =
                 categoryCode === 'juice'
@@ -498,8 +500,12 @@
                     modelName: modelTitle,
                     optionLabel,
                     label: optionLabel,
+                    nicotine: prodNic,
                     products: []
                 };
+            }
+            if (!hierarchy[brand].puffs[bucketKey].nicotine && prodNic) {
+                hierarchy[brand].puffs[bucketKey].nicotine = prodNic;
             }
             hierarchy[brand].puffs[bucketKey].products.push(prod);
         });
@@ -959,10 +965,10 @@
         footerEl.className = 'container-fluid bg-black text-light border-top px-0';
         footerEl.style.borderColor = '#1f2937';
         footerEl.innerHTML = `
-            <div class="row no-gutters py-3 bg-dark border-bottom" style="border-color: #1f2937 !important; background-color: #0b0f19 !important;">
-                <div class="col-12 text-center px-3">
-                    <span class="badge badge-warning text-dark font-weight-bold mr-2">HEALTH CANADA WARNING</span>
-                    <span class="small text-muted font-weight-bold">
+            <div class="row no-gutters py-2 bg-dark border-bottom" style="border-color: #1f2937 !important; background-color: #0b0f19 !important;">
+                <div class="col-12 text-center px-3" style="line-height: 1.35;">
+                    <span class="badge badge-warning text-dark font-weight-bold mr-2" style="font-size: 0.65rem;">HEALTH CANADA WARNING</span>
+                    <span class="text-muted font-weight-bold" style="font-size: 0.72rem;">
                         Vaping products contain nicotine. Nicotine is highly addictive. Minors under 19 (or legal age in your province) are strictly prohibited from purchasing or consuming vaping products.
                     </span>
                 </div>
@@ -1679,13 +1685,18 @@
                                 : `
                             <div class="row">
                                 ${visibleOptions
-                                    .map(
-                                        (pf) => `
+                                    .map((pf) => {
+                                        const optParts = [pf.optionLabel || pf.label];
+                                        if (state.category !== 'juice' && pf.nicotine) {
+                                            optParts.push(pf.nicotine);
+                                        }
+                                        optParts.push(`${pf.products.length} ${state.category === 'other' ? 'Device' : 'Flavour'}${pf.products.length > 1 ? 's' : ''}`);
+                                        return `
                                     <div class="col-6 col-md-4 mb-3">
                                         ${renderSelectionCard({
                                             href: buildUrl('products.html', { category: state.category, brand: selectedBrandObj.name, puffs: pf.key || pf.label }),
                                             title: pf.title || pf.label,
-                                            subtitle: `${pf.optionLabel || pf.label} • ${pf.products.length} ${state.category === 'other' ? 'Device' : 'Flavour'}${pf.products.length > 1 ? 's' : ''}`,
+                                            subtitle: optParts.join(' • '),
                                             imageBrand: showBrandImage ? selectedBrandObj.name : '',
                                             imageModel: showBrandImage ? (pf.modelName || pf.title || '') : '',
                                             imageCategory: state.category,
@@ -1694,8 +1705,8 @@
                                             cardClass: stepCardClass
                                         })}
                                     </div>
-                                `
-                                    )
+                                `;
+                                    })
                                     .join('')}
                             </div>
                         `
@@ -1727,7 +1738,7 @@
 
             updateInlinePlaceholder(`Search ${selectedBrandObj.name} flavours...`);
             const { baseTitle, strength } = splitTitleAndStrength(stepCTitle);
-            const bottomMeta = [strength, stepCOpt].filter(Boolean).join(' • ');
+            const bottomMeta = [strength || (state.category !== 'juice' ? activeOptionObj.nicotine : ''), stepCOpt].filter(Boolean).join(' • ');
             if (headingEl) {
                 headingEl.textContent = state.category === 'other' ? stepCTitle : baseTitle;
             }
