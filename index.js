@@ -1462,6 +1462,7 @@
         const inlineSearchForm = document.querySelector('.js-inline-catalog-search');
         const iceFilterWrap = document.getElementById('ice-filter-wrap');
         const iceOnlyToggle = document.getElementById('ice-only-toggle');
+        const noIceOnlyToggle = document.getElementById('no-ice-only-toggle');
 
         function syncIceFilterUI(showControl = false) {
             const shouldShow = Boolean(showControl) && state.category !== 'other';
@@ -1475,6 +1476,14 @@
                 const switchEl = iceOnlyToggle.closest('.tv-ice-switch');
                 if (switchEl) {
                     switchEl.classList.toggle('active', isIceOnly);
+                }
+            }
+            const isNoIceOnly = state.iceFilter === 'no-ice';
+            if (noIceOnlyToggle) {
+                noIceOnlyToggle.checked = isNoIceOnly;
+                const switchEl = noIceOnlyToggle.closest('.tv-ice-switch');
+                if (switchEl) {
+                    switchEl.classList.toggle('active', isNoIceOnly);
                 }
             }
         }
@@ -1792,6 +1801,13 @@
         if (iceOnlyToggle) {
             iceOnlyToggle.addEventListener('change', () => {
                 state.iceFilter = iceOnlyToggle.checked ? 'ice' : 'all';
+                state.page = 1;
+                renderCurrentView();
+            });
+        }
+        if (noIceOnlyToggle) {
+            noIceOnlyToggle.addEventListener('change', () => {
+                state.iceFilter = noIceOnlyToggle.checked ? 'no-ice' : 'all';
                 state.page = 1;
                 renderCurrentView();
             });

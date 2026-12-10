@@ -213,3 +213,17 @@
     background: #ecfeff;
     color: #0e7490;
 }
+
+.tv-no-ice-switch input:checked + .tv-ice-switch-track {
+    background: #10b981;
+}
+
+.tv-no-ice-switch input:focus-visible + .tv-ice-switch-track {
+    outline: 2px solid #10b981;
+}
+
+.tv-no-ice-switch.active {
+    border-color: #10b981;
+    background: #ecfdf5;
+    color: #047857;
+}

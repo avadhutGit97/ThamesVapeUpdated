@@ -123,7 +123,7 @@
     "pods-flavour-beast-flavour-beast-unleashed-60000-epic-sour-berries": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-sour-berries-60000-puffs.png",
     "pods-flavour-beast-flavour-beast-unleashed-60000-epic-strawberry-watermelon": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-strawberry-watermelon-60000-puffs.webp",
     "disposables-breeze-breeze-mega-60000-blue-raspberry": "images/products/disposables/breeze/breeze-mega/blue-raspberry-60000-puffs.png",
-    "disposables-breeze-breeze-mega-60000-blueberry": "images/products/disposables/breeze/breeze-mega/blueberry-60000-puffs.png",
+    "disposables-breeze-breeze-mega-60000-blueberry-lemon": "images/products/disposables/breeze/breeze-mega/blueberry-60000-puffs.png",
     "disposables-breeze-breeze-mega-60000-cherry-lemon": "images/products/disposables/breeze/breeze-mega/cherry-lemon-60000-puffs.png",
     "disposables-breeze-breeze-mega-60000-juicy-peach": "images/products/disposables/breeze/breeze-mega/juicy-peach-60000-puffs.png",
     "disposables-breeze-breeze-mega-60000-lush-ice": "images/products/disposables/breeze/breeze-mega/lush-ice-60000-puffs.png",
@@ -148,7 +148,7 @@
     "disposables-breeze-breeze-elite-4000-blue-raspberry": "images/products/disposables/breeze/breeze-elite/blue-raspberry-4000-puffs.png",
     "disposables-breeze-breeze-elite-4000-cherry-lemon": "images/products/disposables/breeze/breeze-elite/cherry-lemon-4000-puffs.jpg",
     "disposables-breeze-breeze-elite-4000-cherry-watermelon": "images/products/disposables/breeze/breeze-elite/cherry-watermelon-4000-puffs.png",
-    "disposables-breeze-breeze-elite-4000-orange-pineapple-mandarin": "images/products/disposables/breeze/breeze-elite/orange-pineapple-mandarin-4000-puffs.webp",
+    "disposables-breeze-breeze-elite-4000-orange-pineapple-tangerine": "images/products/disposables/breeze/breeze-elite/orange-pineapple-mandarin-4000-puffs.webp",
     "disposables-breeze-breeze-elite-4000-strawberry-banana": "images/products/disposables/breeze/breeze-elite/strawberry-banana-4000-puffs.jpg",
     "disposables-breeze-breeze-pro-2000-banana-coconut": "images/products/disposables/breeze/breeze-pro/banana-coconut-2000-puffs.webp",
     "disposables-breeze-breeze-pro-2000-blue-raspberry": "images/products/disposables/breeze/breeze-pro/blue-raspberry-2000-puffs.png",
@@ -955,7 +955,7 @@
               "ice": false
             },
             {
-              "flavour": "Blueberry",
+              "flavour": "Blueberry Lemon",
               "ice": false
             },
             {
@@ -1071,7 +1071,7 @@
               "ice": false
             },
             {
-              "flavour": "Orange Pineapple Mandarin",
+              "flavour": "Orange Pineapple Tangerine",
               "ice": false
             },
             {
@@ -1310,10 +1310,6 @@
             },
             {
               "flavour": "Strawberry Smash Ice",
-              "ice": true
-            },
-            {
-              "flavour": "Strawberry Watermelon G Ice",
               "ice": true
             },
             {
