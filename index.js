@@ -1837,7 +1837,11 @@
         const pageItems = items.slice(startIdx, startIdx + pageSize);
 
         if (countEl) {
-            countEl.innerHTML = `Showing <span class="text-dark font-weight-bold">${pageItems.length}</span> of <span class="text-dark font-weight-bold">${totalItems}</span> products`;
+            const pageHint =
+                totalPages > 1
+                    ? ` <span class="text-success font-weight-bold">• Page ${safePage} of ${totalPages}${safePage < totalPages ? ' (Move to next page below for more)' : ''}</span>`
+                    : '';
+            countEl.innerHTML = `Showing <span class="text-dark font-weight-bold">${pageItems.length}</span> of <span class="text-dark font-weight-bold">${totalItems}</span> products${pageHint}`;
         }
 
         if (gridEl) {
@@ -1883,9 +1887,8 @@
             return;
         }
 
-        let html = `<ul class="pagination justify-content-center mt-4">`;
-        for (let i = 1; i <= totalPages; i += 1) {
-            const url = buildUrl('products.html', {
+        const buildPageUrl = (pageNum) =>
+            buildUrl('products.html', {
                 category: state.category,
                 brand: state.brand,
                 puffs: state.puffs,
@@ -1894,11 +1897,33 @@
                 clearance: state.clearance ? '1' : '',
                 q: state.q,
                 ordering: state.ordering,
-                page: i
+                page: pageNum
             });
+
+        const pageMsg =
+            currentPage < totalPages
+                ? `<p class="text-center small font-weight-bold text-success mb-2 mt-4">More products available — move to next page</p>`
+                : `<p class="text-center small text-muted mb-2 mt-4">Page ${currentPage} of ${totalPages}</p>`;
+
+        let html = `${pageMsg}<ul class="pagination justify-content-center mb-2">`;
+        if (currentPage > 1) {
+            html += `
+                <li class="page-item">
+                    <a class="page-link" href="${buildPageUrl(currentPage - 1)}">&laquo; Prev</a>
+                </li>
+            `;
+        }
+        for (let i = 1; i <= totalPages; i += 1) {
             html += `
                 <li class="page-item ${i === currentPage ? 'active' : ''}">
-                    <a class="page-link" href="${url}">${i}</a>
+                    <a class="page-link" href="${buildPageUrl(i)}">${i}</a>
+                </li>
+            `;
+        }
+        if (currentPage < totalPages) {
+            html += `
+                <li class="page-item">
+                    <a class="page-link font-weight-bold text-success" href="${buildPageUrl(currentPage + 1)}">Next &raquo;</a>
                 </li>
             `;
         }
