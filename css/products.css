@@ -61,7 +61,7 @@
     border: 1px solid #334155;
     border-left: 4px solid #10b981;
     border-radius: 12px;
-    padding: 16px 18px;
+    padding: 8px 16px;
     margin-left: 0;
     margin-right: 0;
     box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
@@ -69,23 +69,34 @@
 
 .tv-catalog-main > .row.align-items-center:first-child #products-page-heading {
     color: #ffffff !important;
-    font-size: 1.25rem;
-    line-height: 1.25;
+    font-size: 1.15rem;
+    line-height: 1.2;
 }
 
 .tv-catalog-main > .row.align-items-center:first-child #products-page-subheading {
     color: #cbd5e1 !important;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
+    margin-top: 2px !important;
+}
+
+.hover-grow .h5 {
+    font-size: 1rem;
+    line-height: 1.3;
 }
 
 @media (max-width: 575.98px) {
     .tv-catalog-main > .row.align-items-center:first-child #products-page-heading {
-        font-size: 1.05rem !important;
+        font-size: 0.98rem !important;
         line-height: 1.25;
     }
 
     .tv-catalog-main > .row.align-items-center:first-child #products-page-subheading {
-        font-size: 0.78rem;
+        font-size: 0.76rem;
+    }
+
+    .hover-grow .h5 {
+        font-size: 0.88rem;
+        line-height: 1.28;
     }
 }
 
