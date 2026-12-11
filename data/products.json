@@ -300,9 +300,7 @@
     "disposables-elf-bar-elf-bar-bc-pro-80000-blueberry-sour-raspberry": "images/products/disposables/elf-bar/elf-bar-bc-pro/blueberry-sour-raspberry-80000-puffs.png",
     "disposables-elf-bar-elf-bar-bc-pro-80000-green-apple-ice": "images/products/disposables/elf-bar/elf-bar-bc-pro/green-apple-ice-80000-puffs.jpg",
     "disposables-elf-bar-elf-bar-bc-pro-80000-kiwi-passion-fruit-guava": "images/products/disposables/elf-bar/elf-bar-bc-pro/kiwi-passion-fruit-guava-80000-puffs.jpg",
-    "disposables-elf-bar-elf-bar-bc-pro-80000-kiwi-dragon-berry": "images/products/disposables/elf-bar/elf-bar-bc-pro/kiwi-dragon-berry-80000-puffs.jpg",
     "disposables-elf-bar-elf-bar-bc-pro-80000-lychee-ice": "images/products/disposables/elf-bar/elf-bar-bc-pro/lychee-ice-80000-puffs.png",
-    "disposables-elf-bar-elf-bar-bc-pro-80000-miami-mint": "images/products/disposables/elf-bar/elf-bar-bc-pro/miami-mint-80000-puffs.jpg",
     "disposables-elf-bar-elf-bar-bc-pro-80000-pineapple-mango": "images/products/disposables/elf-bar/elf-bar-bc-pro/pineapple-ice-80000-puffs.jpg",
     "disposables-elf-bar-elf-bar-bc-pro-80000-peach-berry": "images/products/disposables/elf-bar/elf-bar-bc-pro/peach-berry-80000-puffs.png",
     "disposables-elf-bar-elf-bar-bc-pro-80000-peach-mango-watermelon": "images/products/disposables/elf-bar/elf-bar-bc-pro/peach-mango-watermelon-80000-puffs.jpg",
@@ -686,7 +684,6 @@
     "pods-z-pods-z-pods-20mg-3x2ml-mint": "images/products/pods/z-pods/z-pods-20mg/mint-3x2ml.jpg",
     "pods-z-pods-z-pods-20mg-3x2ml-pink-glubule": "images/products/pods/z-pods/z-pods-20mg/pink-glubule-3x2ml.webp",
     "pods-z-pods-z-pods-20mg-3x2ml-pink-lemon": "images/products/pods/z-pods/z-pods-20mg/pink-lemon-3x2ml.webp",
-    "pods-z-pods-z-pods-20mg-3x2ml-sb": "images/products/pods/z-pods/z-pods-20mg/sb-3x2ml.webp",
     "pods-z-pods-z-pods-20mg-3x2ml-strawberry-kiwi": "images/products/pods/z-pods/z-pods-20mg/strawberry-kiwi-3x2ml.webp",
     "pods-z-pods-z-pods-20mg-3x2ml-strawnana": "images/products/pods/z-pods/z-pods-20mg/strawnana-3x2ml.webp",
     "pods-z-pods-z-pods-20mg-3x2ml-tobacco": "images/products/pods/z-pods/z-pods-20mg/tobacco-3x2ml.webp",
@@ -997,7 +994,8 @@
     "juice-banana-bang-banana-bang-salts-30ml-peach-mango-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-mango-30ml-20mg.webp",
     "juice-banana-bang-banana-bang-salts-30ml-strawberry-orange-20mg": "images/products/juice/banana-bang/banana-bang-salts/strawberry-orange-30ml-20mg.webp",
     "juice-banana-bang-banana-bang-salts-30ml-peach-pineapple-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-pineapple-30ml-20mg.webp",
-    "juice-salt-nkd-salt-nkd-30ml-lava-flow-20mg": "images/products/juice/salt-nkd/salt-nkd/lava-flow-30ml-20mg.webp"
+    "juice-salt-nkd-salt-nkd-30ml-lava-flow-20mg": "images/products/juice/salt-nkd/salt-nkd/lava-flow-30ml-20mg.webp",
+    "pods-z-pods-z-pods-20mg-3x2ml-savory-strawberry": "images/products/pods/z-pods/z-pods-20mg/sb-3x2ml.webp"
   },
   "inventory": {
     "disposables": {
@@ -1771,15 +1769,7 @@
               "ice": false
             },
             {
-              "flavour": "Kiwi Dragon Berry",
-              "ice": false
-            },
-            {
               "flavour": "Lychee Ice",
-              "ice": true
-            },
-            {
-              "flavour": "Miami Mint",
               "ice": true
             },
             {
@@ -3562,7 +3552,7 @@
               "ice": false
             },
             {
-              "flavour": "SB",
+              "flavour": "Savory Strawberry",
               "ice": false
             },
             {

@@ -1749,7 +1749,7 @@
                                     <div class="col-6 col-md-4 mb-3">
                                         ${renderSelectionCard({
                                             href: buildUrl('products.html', { category: state.category, brand: selectedBrandObj.name, puffs: pf.key || pf.label }),
-                                            title: pf.title || pf.label,
+                                            title: String(pf.title || pf.label).replace(/\bGH20000\b/i, 'GH20K'),
                                             subtitle: optParts.join(' • '),
                                             imageBrand: showBrandImage ? selectedBrandObj.name : '',
                                             imageModel: showBrandImage ? (pf.modelName || pf.title || '') : '',
@@ -1791,7 +1791,7 @@
             });
 
             updateInlinePlaceholder(`Search ${selectedBrandObj.name} flavours...`);
-            const { baseTitle, strength } = splitTitleAndStrength(stepCTitle);
+            const { baseTitle, strength } = splitTitleAndStrength(String(stepCTitle).replace(/\bGH20000\b/i, 'GH20K'));
             const bottomMeta = [strength || (state.category !== 'juice' ? activeOptionObj.nicotine : ''), stepCOpt].filter(Boolean).join(' • ');
             if (headingEl) {
                 headingEl.textContent = state.category === 'other' ? stepCTitle : baseTitle;
