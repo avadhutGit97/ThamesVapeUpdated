@@ -231,7 +231,7 @@
         const flavourLower = product && product.properties ? String(product.properties.Flavour || '').toLowerCase() : '';
         const isFullBottleJuice =
             ['crave', 'banana bang', 'salt nkd', 'suavae', 'brew house', 'flavour drop'].includes(brandLower) ||
-            (modelLower === 'lemon drop bold 50' && ['banana', 'blood orange', 'grape'].includes(flavourLower));
+            modelLower === 'lemon drop bold 50';
         const juiceClass = product && product.category === 'juice' && brandLower !== 'flavour beast' && !isFullBottleJuice ? ' cv-img-juice' : '';
         const isRipper125PinkBomb = brandLower === 'ripper x' && modelLower === 'ripper x' && flavourLower === 'pink bomb ice';
         const isZoomLg = (brandLower === 'ripper x' && !isRipper125PinkBomb) || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth') || brandLower === 'elf bar';
