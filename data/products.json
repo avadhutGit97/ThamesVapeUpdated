@@ -843,6 +843,7 @@
     "juice-flavour-drop-flavour-drop-60ml-bomb-blue-razz-3mg": "images/products/juice/flavour-drop/flavour-drop/bomb-blue-razz-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-cherry-burst-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/cherry-burst-ice-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-classic-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/classic-ice-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-extreme-mint-0mg": "images/products/juice/flavour-drop/flavour-drop/extreme-mint-60ml-3mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-extreme-mint-3mg": "images/products/juice/flavour-drop/flavour-drop/extreme-mint-60ml-3mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-frozen-clouds-3mg": "images/products/juice/flavour-drop/flavour-drop/frozen-clouds-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-frozen-pineapple-3mg": "images/products/juice/flavour-drop/flavour-drop/frozen-pineapple-60ml-3mg.jpg",
@@ -4610,6 +4611,11 @@
             {
               "flavour": "Classic Ice",
               "nicotine": "3mg",
+              "ice": true
+            },
+            {
+              "flavour": "Extreme Mint",
+              "nicotine": "0mg",
               "ice": true
             },
             {
