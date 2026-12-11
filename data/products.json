@@ -998,7 +998,8 @@
     "juice-banana-bang-banana-bang-salts-30ml-pineapple-coconut-20mg": "images/products/juice/banana-bang/banana-bang-salts/pineapple-coconut-30ml-20mg.webp",
     "juice-banana-bang-banana-bang-salts-30ml-peach-mango-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-mango-30ml-20mg.webp",
     "juice-banana-bang-banana-bang-salts-30ml-strawberry-orange-20mg": "images/products/juice/banana-bang/banana-bang-salts/strawberry-orange-30ml-20mg.webp",
-    "juice-banana-bang-banana-bang-salts-30ml-peach-pineapple-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-pineapple-30ml-20mg.webp"
+    "juice-banana-bang-banana-bang-salts-30ml-peach-pineapple-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-pineapple-30ml-20mg.webp",
+    "juice-salt-nkd-salt-nkd-30ml-lava-flow-20mg": "images/products/juice/salt-nkd/salt-nkd/lava-flow-30ml-20mg.webp"
   },
   "inventory": {
     "disposables": {
@@ -5059,6 +5060,11 @@
             },
             {
               "flavour": "American Patriots",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Lava Flow",
               "nicotine": "20mg",
               "ice": false
             }
