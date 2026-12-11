@@ -61,7 +61,9 @@
     "Crave": "images/products/juice/crave/crave-salts/moo-moo-30ml-20mg.webp",
     "Salt NKD": "images/products/juice/salt-nkd/salt-nkd/mint-30ml-20mg.webp",
     "Suavae": "images/products/juice/suavae/suavae-salts/ice-30ml-20mg.webp",
-    "Banana Bang": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp"
+    "Banana Bang": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp",
+    "pods:Z-Block": "images/products/pods/z-block/z-block-20mg/bomb-blue-razz-2x2ml.png",
+    "Z-Block": "images/products/pods/z-block/z-block-20mg/bomb-blue-razz-2x2ml.png"
   },
   "modelImages": {
     "Breeze Mega": "images/models/breeze-mega.png",
@@ -121,7 +123,8 @@
     "Crave Salts": "images/products/juice/crave/crave-salts/moo-moo-30ml-20mg.webp",
     "Salt NKD": "images/products/juice/salt-nkd/salt-nkd/mint-30ml-20mg.webp",
     "Suavae Salts": "images/products/juice/suavae/suavae-salts/ice-30ml-20mg.webp",
-    "Banana Bang Salts": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp"
+    "Banana Bang Salts": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp",
+    "Z-Block 20mg": "images/products/pods/z-block/z-block-20mg/bomb-blue-razz-2x2ml.png"
   },
   "productImages": {
     "pods-flavour-beast-flavour-beast-unleashed-60000-epic-blue-razz": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-blue-razz-60000-puffs.webp",
@@ -995,7 +998,16 @@
     "juice-banana-bang-banana-bang-salts-30ml-strawberry-orange-20mg": "images/products/juice/banana-bang/banana-bang-salts/strawberry-orange-30ml-20mg.webp",
     "juice-banana-bang-banana-bang-salts-30ml-peach-pineapple-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-pineapple-30ml-20mg.webp",
     "juice-salt-nkd-salt-nkd-30ml-lava-flow-20mg": "images/products/juice/salt-nkd/salt-nkd/lava-flow-30ml-20mg.webp",
-    "pods-z-pods-z-pods-20mg-3x2ml-savory-strawberry": "images/products/pods/z-pods/z-pods-20mg/sb-3x2ml.webp"
+    "pods-z-pods-z-pods-20mg-3x2ml-savory-strawberry": "images/products/pods/z-pods/z-pods-20mg/sb-3x2ml.webp",
+    "pods-level-x-level-x-m-series-dripn-120000-canada-d-ice": "images/products/pods/level-x/level-x-m-series-dripn/canada-d-ice-120000-puffs.webp",
+    "pods-z-block-z-block-20mg-2x2ml-blue-razz": "images/products/pods/z-block/z-block-20mg/bomb-blue-razz-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-banana-blast": "images/products/pods/z-block/z-block-20mg/banana-blast-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-epic-peppermint": "images/products/pods/z-block/z-block-20mg/epic-peppermint-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-frizzy-peach": "images/products/pods/z-block/z-block-20mg/frizzy-peach-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-pink-glubule": "images/products/pods/z-block/z-block-20mg/pink-glubule-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-extreme-mint": "images/products/pods/z-block/z-block-20mg/extreme-mint-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-watermelon-chill": "images/products/pods/z-block/z-block-20mg/watermelon-chillz-2x2ml.png",
+    "pods-z-block-z-block-20mg-2x2ml-wiings-red-bull": "images/products/pods/z-block/z-block-20mg/wiings-2x2ml.png"
   },
   "inventory": {
     "disposables": {
@@ -3086,6 +3098,10 @@
           "puff": "120000",
           "flavours": [
             {
+              "flavour": "Canada D Ice",
+              "ice": true
+            },
+            {
               "flavour": "Baja Green D Ice",
               "ice": true
             },
@@ -3710,6 +3726,46 @@
             {
               "flavour": "Watermelon Ice",
               "ice": true
+            }
+          ]
+        }
+      ],
+      "Z-Block": [
+        {
+          "model": "Z-Block 20mg",
+          "size": "2x2mL",
+          "flavours": [
+            {
+              "flavour": "Blue Razz",
+              "ice": false
+            },
+            {
+              "flavour": "Banana Blast",
+              "ice": false
+            },
+            {
+              "flavour": "Epic Peppermint",
+              "ice": true
+            },
+            {
+              "flavour": "Frizzy Peach",
+              "ice": false
+            },
+            {
+              "flavour": "Pink Glubule",
+              "ice": false
+            },
+            {
+              "flavour": "Extreme Mint",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Chill",
+              "ice": true
+            },
+            {
+              "flavour": "Wiings (Red Bull)",
+              "ice": false
             }
           ]
         }

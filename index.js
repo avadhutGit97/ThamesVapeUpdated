@@ -234,9 +234,9 @@
             modelLower === 'lemon drop bold 50';
         const juiceClass = product && product.category === 'juice' && brandLower !== 'flavour beast' && !isFullBottleJuice ? ' cv-img-juice' : '';
         const isRipper125PinkBomb = brandLower === 'ripper x' && modelLower === 'ripper x' && flavourLower === 'pink bomb ice';
-        const isZoomLg = (brandLower === 'ripper x' && !isRipper125PinkBomb) || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth') || brandLower === 'elf bar';
+        const isZoomLg = (brandLower === 'ripper x' && !isRipper125PinkBomb) || brandLower === 'z-pods' || brandLower === 'z-block' || (catLower === 'pods' && (brandLower === 'stlth' || modelLower.includes("drip'n"))) || brandLower === 'elf bar';
         const isPodNoClip = catLower === 'pods' && !isZoomLg;
-        const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip || isRipper125PinkBomb || isFullBottleJuice) ? ' cv-img-breeze-mega' : '';
+        const breezeMegaClass = product && (modelLower === 'breeze mega' || modelLower === 'flavour beast alpha' || brandLower === 'marz' || isPodNoClip || isRipper125PinkBomb || isFullBottleJuice) ? ' cv-img-breeze-mega' : '';
         const oxbarClass = brandLower === 'oxbar' ? ' cv-img-oxbar' : '';
         const puffsLower = product && product.properties ? String(product.properties.Puffs || '').toLowerCase() : '';
         const isStlth8kZoom =
@@ -273,9 +273,9 @@
             const modelLower = String(imageModel || '').toLowerCase();
             const isFullBottleJuice = ['crave', 'banana bang', 'salt nkd', 'suavae', 'brew house', 'flavour drop'].includes(brandLower) || modelLower === 'lemon drop bold 50';
             const juiceClass = imageCategory === 'juice' && brandLower !== 'flavour beast' && !isFullBottleJuice ? ' cv-img-juice' : '';
-            const isZoomLg = brandLower === 'ripper x' || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
+            const isZoomLg = brandLower === 'ripper x' || brandLower === 'z-pods' || brandLower === 'z-block' || (catLower === 'pods' && brandLower === 'stlth');
             const isPodNoClip = catLower === 'pods' && !isZoomLg;
-            const breezeMegaClass = (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip || isFullBottleJuice) ? ' cv-img-breeze-mega' : '';
+            const breezeMegaClass = (modelLower === 'breeze mega' || modelLower === 'flavour beast alpha' || brandLower === 'marz' || isPodNoClip || isFullBottleJuice) ? ' cv-img-breeze-mega' : '';
             const zoomLgClass = isZoomLg ? ' cv-img-zoom-lg' : '';
             const sizeLower = String(placeholderSubtitle || '').toLowerCase();
             const isLemonDrop30 = brandLower === 'lemon drop' && sizeLower.includes('30');
