@@ -229,10 +229,11 @@
         const catLower = product ? String(product.category || '').toLowerCase() : '';
         const brandLower = product ? String(product.brand || '').toLowerCase() : '';
         const modelLower = product ? String(product.model || '').toLowerCase() : '';
-        const isZoomLg = brandLower === 'ripper x' || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
-        const isPodNoClip = catLower === 'pods' && !isZoomLg;
-        const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip) ? ' cv-img-breeze-mega' : '';
         const flavourLower = product && product.properties ? String(product.properties.Flavour || '').toLowerCase() : '';
+        const isRipper125PinkBomb = brandLower === 'ripper x' && modelLower === 'ripper x' && flavourLower === 'pink bomb ice';
+        const isZoomLg = (brandLower === 'ripper x' && !isRipper125PinkBomb) || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
+        const isPodNoClip = catLower === 'pods' && !isZoomLg;
+        const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip || isRipper125PinkBomb) ? ' cv-img-breeze-mega' : '';
         const geekPulseNoTank = ['peach berry lime ice', 'mango peach ice', 'stranana orange ice', 'tropical orange ice', 'strawberry kiwi', 'sour blue razz'];
         const tankClass =
             brandLower === 'tank' || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
