@@ -231,19 +231,23 @@
         const modelLower = product ? String(product.model || '').toLowerCase() : '';
         const flavourLower = product && product.properties ? String(product.properties.Flavour || '').toLowerCase() : '';
         const isRipper125PinkBomb = brandLower === 'ripper x' && modelLower === 'ripper x' && flavourLower === 'pink bomb ice';
-        const isZoomLg = (brandLower === 'ripper x' && !isRipper125PinkBomb) || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth');
+        const isZoomLg = (brandLower === 'ripper x' && !isRipper125PinkBomb) || brandLower === 'z-pods' || (catLower === 'pods' && brandLower === 'stlth') || brandLower === 'elf bar';
         const isPodNoClip = catLower === 'pods' && !isZoomLg;
         const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip || isRipper125PinkBomb) ? ' cv-img-breeze-mega' : '';
+        const oxbarClass = brandLower === 'oxbar' ? ' cv-img-oxbar' : '';
+        const puffsLower = product && product.properties ? String(product.properties.Puffs || '').toLowerCase() : '';
+        const isStlth8kZoom =
+            catLower === 'disposables' && brandLower === 'stlth' && puffsLower === '8k puffs' && flavourLower !== 'juicy peach mint ice';
         const geekPulseNoTank = ['peach berry lime ice', 'mango peach ice', 'stranana orange ice', 'tropical orange ice', 'strawberry kiwi', 'sour blue razz'];
         const tankClass =
-            brandLower === 'tank' || brandLower === 'vice' || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
+            brandLower === 'tank' || brandLower === 'vice' || isStlth8kZoom || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
                 ? ' cv-img-tank'
                 : '';
         const zoomLgClass = isZoomLg ? ' cv-img-zoom-lg' : '';
         const sizeLower = product && product.properties ? String(product.properties.Size || '').toLowerCase() : '';
         const isLemonDrop30 = brandLower === 'lemon drop' && sizeLower.includes('30');
         const juiceLgClass = catLower === 'juice' && (['brew house', 'oro', 'chill'].includes(brandLower) || isLemonDrop30) ? ' cv-img-juice-lg' : '';
-        return `<div class="${boxClass}${juiceClass}${breezeMegaClass}${tankClass}${zoomLgClass}${juiceLgClass}">
+        return `<div class="${boxClass}${juiceClass}${breezeMegaClass}${tankClass}${oxbarClass}${zoomLgClass}${juiceLgClass}">
             <img src="${escapeHtml(src)}" alt="${escapeHtml(product.name || '')}" loading="lazy"${onErrorAttr}>
         </div>`;
     }
@@ -946,6 +950,15 @@
                     </div>
                 </form>
             </div>
+
+            <!-- Chatham Delivery Bar -->
+            <div class="text-center py-1 px-2" style="background-color: #f1f5f9; font-size: 0.82rem; font-weight: 600; color: #0f172a;">
+                <i class="fa-solid fa-truck-fast text-success mr-1"></i>
+                We deliver in Chatham — Call
+                <a href="tel:5193545151" class="text-dark font-weight-bold text-nowrap ml-1">
+                    <i class="fa-solid fa-phone text-success mr-1"></i>(519) 354-5151
+                </a>
+            </div>
         `;
 
         updateHeaderCartUI();
@@ -1131,6 +1144,7 @@
         } else if (lowerName.startsWith(`${lowerBrand} `)) {
             stripped = name.slice(brand.length + 1).trim();
         }
+        stripped = stripped.replace(/\bGH20000\b/i, 'GH20K');
 
         const leadingStrength = stripped.match(/^(?:\()?(\d+\s*mg)(?:\))?\s*[-–—]\s*(.+)$/i);
         if (leadingStrength) {
@@ -1228,7 +1242,7 @@
     function classifyProductImageBox(img) {
         if (!img || !img.naturalWidth || !img.naturalHeight) return;
         const box = img.closest('.cv-product-img-box');
-        if (!box || box.classList.contains('cv-img-tank') || box.classList.contains('cv-img-breeze-mega') || box.classList.contains('cv-img-zoom-lg') || box.classList.contains('cv-img-juice-lg')) return;
+        if (!box || box.classList.contains('cv-img-tank') || box.classList.contains('cv-img-oxbar') || box.classList.contains('cv-img-breeze-mega') || box.classList.contains('cv-img-zoom-lg') || box.classList.contains('cv-img-juice-lg')) return;
         const ratio = img.naturalWidth / img.naturalHeight;
         box.classList.toggle('cv-img-tall', ratio < 0.72);
     }

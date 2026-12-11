@@ -351,6 +351,17 @@ a:hover {
     transform: scale(1.82);
 }
 
+.cv-product-img-box.cv-img-oxbar img,
+.cv-brand-img-box.cv-img-oxbar img {
+    transform: scale(1.42);
+}
+
+.cv-product-card:hover .cv-product-img-box.cv-img-oxbar img,
+.cv-brand-card:hover .cv-brand-img-box.cv-img-oxbar img,
+.hover-grow:hover .cv-brand-img-box.cv-img-oxbar img {
+    transform: scale(1.48);
+}
+
 .cv-product-img-box.cv-img-zoom-lg img,
 .cv-brand-img-box.cv-img-zoom-lg img {
     max-width: 100%;

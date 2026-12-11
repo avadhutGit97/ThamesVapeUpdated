@@ -95,6 +95,7 @@
     .cv-product-img-box.cv-img-tall { height: 165px; }
     .cv-product-img-box.cv-img-tall img { max-height: 158px; transform: scale(1.18); }
     .cv-product-img-box.cv-img-tank img { transform: scale(1.6); }
+    .cv-product-img-box.cv-img-oxbar img, .cv-brand-img-box.cv-img-oxbar img { transform: scale(1.32); }
     .cv-product-img-box.cv-img-zoom-lg img, .cv-brand-img-box.cv-img-zoom-lg img { transform: scale(1.14); }
     .cv-product-img-box.cv-img-juice-lg img, .cv-brand-img-box.cv-img-juice-lg img { transform: scale(1.55); }
     .cv-prod-title { font-size: 0.82rem; line-height: 1.3; }
