@@ -236,7 +236,7 @@
         const breezeMegaClass = product && (modelLower === 'breeze mega' || brandLower === 'marz' || isPodNoClip || isRipper125PinkBomb) ? ' cv-img-breeze-mega' : '';
         const geekPulseNoTank = ['peach berry lime ice', 'mango peach ice', 'stranana orange ice', 'tropical orange ice', 'strawberry kiwi', 'sour blue razz'];
         const tankClass =
-            brandLower === 'tank' || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
+            brandLower === 'tank' || brandLower === 'vice' || (modelLower === 'geek bar pulse' && !geekPulseNoTank.includes(flavourLower))
                 ? ' cv-img-tank'
                 : '';
         const zoomLgClass = isZoomLg ? ' cv-img-zoom-lg' : '';
@@ -2020,7 +2020,23 @@
             .filter((p) => p.id !== product.id && (p.brand === product.brand || p.category === product.category))
             .slice(0, 3);
 
+        const detailStepMeta = getCategoryStepMeta(product.category);
+        const detailOptLabel = detailStepMeta.getOptionLabel(product);
+        const detailNic = product.category === 'juice' ? ((product.properties && (product.properties.Nicotine || product.properties.nicotine)) || '') : '';
+        const detailPuffsKey = product.category === 'juice'
+            ? slugify([product.model || product.brand, detailOptLabel, detailNic].filter(Boolean).join('-'))
+            : (product.stepKey || '');
+        const fallbackBackUrl = product.category === 'other'
+            ? buildUrl('products.html', { category: product.category, brand: product.brand })
+            : buildUrl('products.html', { category: product.category, brand: product.brand, puffs: detailPuffsKey });
+
         mainEl.innerHTML = `
+            <div class="mb-3">
+                <a href="${fallbackBackUrl}" class="btn btn-sm btn-outline-success font-weight-bold js-detail-back">
+                    <i class="fa-solid fa-chevron-left fa-xs mr-1"></i> Back
+                </a>
+            </div>
+
             <nav aria-label="breadcrumb" class="mb-4">
                 <ol class="breadcrumb bg-light p-2 px-3 rounded small">
                     <li class="breadcrumb-item"><a href="products.html?category=disposables">Home</a></li>
@@ -2156,6 +2172,16 @@
                     : ''
             }
         `;
+
+        const backLink = mainEl.querySelector('.js-detail-back');
+        if (backLink) {
+            backLink.addEventListener('click', (e) => {
+                if (window.history.length > 1 && document.referrer && document.referrer.includes(window.location.host)) {
+                    e.preventDefault();
+                    window.history.back();
+                }
+            });
+        }
     }
 
     // -------------------------------------------------------------------------
