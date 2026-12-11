@@ -57,7 +57,11 @@
     "SMOK": "images/brands/smok.webp",
     "Uwell Caliburn": "images/brands/uwell-caliburn.jpg",
     "Vaporesso": "images/brands/vaporesso.webp",
-    "other:STLTH": "images/products/other/stlth/devices/stlth-device-red.png"
+    "other:STLTH": "images/products/other/stlth/devices/stlth-device-red.png",
+    "Crave": "images/products/juice/crave/crave-salts/moo-moo-30ml-20mg.webp",
+    "Salt NKD": "images/products/juice/salt-nkd/salt-nkd/mint-30ml-20mg.webp",
+    "Suavae": "images/products/juice/suavae/suavae-salts/ice-30ml-20mg.webp",
+    "Banana Bang": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp"
   },
   "modelImages": {
     "Breeze Mega": "images/models/breeze-mega.png",
@@ -104,7 +108,6 @@
     "Pop Hit Hybrid 20mg": "images/models/pop-hit-hybrid-20mg.webp",
     "Flavour Beast Salts": "images/models/flavour-beast-salts.webp",
     "Flavour Beast Unleashed Salts": "images/models/flavour-beast-unleashed-salts.webp",
-    "Flavour Beast Unleashed Cravin Salts": "images/models/flavour-beast-unleashed-cravin-salts.png",
     "Flavour Beast Cravin Series Salts": "images/models/flavour-beast-cravin-series-salts.png",
     "Lemon Drop Freebase": "images/models/lemon-drop-freebase.png",
     "Lemon Drop Salt Nic": "images/models/lemon-drop-salt-nic.webp",
@@ -113,7 +116,12 @@
     "ORO": "images/models/oro.jpg",
     "Chill": "images/models/chill.jpg",
     "Twelve Monkeys Iced Salts": "images/models/twelve-monkeys-iced-salts.webp",
-    "Devices": ""
+    "Devices": "",
+    "Lemon Drop Bold 50": "images/products/juice/lemon-drop/lemon-drop-bold-50/blood-orange-30ml-20mg.webp",
+    "Crave Salts": "images/products/juice/crave/crave-salts/moo-moo-30ml-20mg.webp",
+    "Salt NKD": "images/products/juice/salt-nkd/salt-nkd/mint-30ml-20mg.webp",
+    "Suavae Salts": "images/products/juice/suavae/suavae-salts/ice-30ml-20mg.webp",
+    "Banana Bang Salts": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp"
   },
   "productImages": {
     "pods-flavour-beast-flavour-beast-unleashed-60000-epic-blue-razz": "images/products/pods/flavour-beast/flavour-beast-unleashed/epic-blue-razz-60000-puffs.webp",
@@ -807,10 +815,12 @@
     "juice-flavour-beast-flavour-beast-unleashed-salts-30ml-epic-fruit-bomb-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-salts/epic-fruit-bomb-30ml-20mg.webp",
     "juice-flavour-beast-flavour-beast-unleashed-salts-30ml-epic-grape-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-salts/epic-grape-30ml-20mg.webp",
     "juice-flavour-beast-flavour-beast-unleashed-salts-30ml-epic-peach-mango-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-salts/epic-peach-mango-30ml-20mg.webp",
-    "juice-flavour-beast-flavour-beast-unleashed-cravin-salts-30ml-killa-vanilla-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-cravin-salts/killa-vanilla-30ml-20mg.png",
-    "juice-flavour-beast-flavour-beast-unleashed-cravin-salts-30ml-strawberry-chill-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-cravin-salts/strawberry-chill-30ml-20mg.webp",
+    "juice-flavour-beast-flavour-beast-cravin-series-salts-30ml-killa-vanilla-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-cravin-salts/killa-vanilla-30ml-20mg.png",
+    "juice-flavour-beast-flavour-beast-cravin-series-salts-30ml-strawberry-chill-20mg": "images/products/juice/flavour-beast/flavour-beast-unleashed-cravin-salts/strawberry-chill-30ml-20mg.webp",
     "juice-flavour-beast-flavour-beast-cravin-series-salts-30ml-pistachio-dream-20mg": "images/products/juice/flavour-beast/flavour-beast-cravin-series-salts/pistachio-dream-30ml-20mg.png",
     "juice-flavour-beast-flavour-beast-cravin-series-salts-30ml-strawberry-dream-crunch-20mg": "images/products/juice/flavour-beast/flavour-beast-cravin-series-salts/strawberry-dream-crunch-30ml-20mg.png",
+    "juice-flavour-beast-flavour-beast-cravin-series-salts-30ml-birthday-confetti-20mg": "images/products/juice/flavour-beast/flavour-beast-cravin-series-salts/birthday-confetti-30ml-20mg.webp",
+    "juice-flavour-beast-flavour-beast-cravin-series-salts-30ml-loco-cocoa-latte-ice-20mg": "images/products/juice/flavour-beast/flavour-beast-cravin-series-salts/loco-cocoa-latte-ice-30ml-20mg.jpg",
     "juice-lemon-drop-lemon-drop-freebase-60ml-banana-0mg": "images/products/juice/lemon-drop/lemon-drop-freebase/banana-60ml-0mg.png",
     "juice-lemon-drop-lemon-drop-freebase-60ml-blue-raspberry-0mg": "images/products/juice/lemon-drop/lemon-drop-freebase/blue-raspberry-60ml-0mg.webp",
     "juice-lemon-drop-lemon-drop-freebase-60ml-grape-0mg": "images/products/juice/lemon-drop/lemon-drop-freebase/grape-60ml-0mg.png",
@@ -843,13 +853,12 @@
     "juice-flavour-drop-flavour-drop-60ml-bomb-blue-razz-3mg": "images/products/juice/flavour-drop/flavour-drop/bomb-blue-razz-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-cherry-burst-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/cherry-burst-ice-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-classic-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/classic-ice-60ml-3mg.png",
-    "juice-flavour-drop-flavour-drop-60ml-extreme-mint-0mg": "images/products/juice/flavour-drop/flavour-drop/extreme-mint-60ml-3mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-extreme-mint-3mg": "images/products/juice/flavour-drop/flavour-drop/extreme-mint-60ml-3mg.jpg",
-    "juice-flavour-drop-flavour-drop-60ml-frozen-clouds-3mg": "images/products/juice/flavour-drop/flavour-drop/frozen-clouds-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-frozen-clouds-strawberry-raspberry-3mg": "images/products/juice/flavour-drop/flavour-drop/frozen-clouds-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-frozen-pineapple-3mg": "images/products/juice/flavour-drop/flavour-drop/frozen-pineapple-60ml-3mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-icy-blue-razz-3mg": "images/products/juice/flavour-drop/flavour-drop/icy-blue-razz-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-juicy-peach-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/juicy-peach-ice-60ml-3mg.jpg",
-    "juice-flavour-drop-flavour-drop-60ml-moon-rocket-3mg": "images/products/juice/flavour-drop/flavour-drop/moon-rocket-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-moon-rocket-blue-razz-cherry-lemon-3mg": "images/products/juice/flavour-drop/flavour-drop/moon-rocket-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-orange-peach-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/orange-peach-ice-60ml-3mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-sour-grape-freeze-3mg": "images/products/juice/flavour-drop/flavour-drop/sour-grape-freeze-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-strawnana-chill-3mg": "images/products/juice/flavour-drop/flavour-drop/strawnana-chill-60ml-3mg.png",
@@ -857,14 +866,15 @@
     "juice-flavour-drop-flavour-drop-60ml-watermelon-honeydew-ice-3mg": "images/products/juice/flavour-drop/flavour-drop/watermelon-honeydew-ice-60ml-3mg.png",
     "juice-flavour-drop-flavour-drop-60ml-banana-breeze-20mg": "images/products/juice/flavour-drop/flavour-drop/banana-breeze-60ml-20mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-bomb-blue-razz-20mg": "images/products/juice/flavour-drop/flavour-drop/bomb-blue-razz-60ml-20mg.jpg",
-    "juice-flavour-drop-flavour-drop-60ml-frozen-belts-20mg": "images/products/juice/flavour-drop/flavour-drop/frozen-belts-60ml-20mg.jpg",
-    "juice-flavour-drop-flavour-drop-60ml-frozen-clouds-20mg": "images/products/juice/flavour-drop/flavour-drop/frozen-clouds-60ml-20mg.jpg",
+    "juice-flavour-drop-flavour-drop-60ml-frozen-belts-strawberry-lime-20mg": "images/products/juice/flavour-drop/flavour-drop/frozen-belts-60ml-20mg.jpg",
+    "juice-flavour-drop-flavour-drop-60ml-frozen-clouds-strawberry-raspberry-20mg": "images/products/juice/flavour-drop/flavour-drop/frozen-clouds-60ml-20mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-icy-blue-razz-20mg": "images/products/juice/flavour-drop/flavour-drop/icy-blue-razz-60ml-20mg.jpg",
-    "juice-flavour-drop-flavour-drop-60ml-moon-rocket-20mg": "images/products/juice/flavour-drop/flavour-drop/moon-rocket-60ml-20mg.jpg",
+    "juice-flavour-drop-flavour-drop-60ml-moon-rocket-blue-razz-cherry-lemon-20mg": "images/products/juice/flavour-drop/flavour-drop/moon-rocket-60ml-20mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-sour-blue-cherry-ice-20mg": "images/products/juice/flavour-drop/flavour-drop/sour-blue-cherry-ice-60ml-20mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-sour-grape-freeze-20mg": "images/products/juice/flavour-drop/flavour-drop/sour-grape-freeze-60ml-20mg.jpg",
     "juice-flavour-drop-flavour-drop-60ml-strawberry-kiwi-ice-20mg": "images/products/juice/flavour-drop/flavour-drop/strawberry-kiwi-ice-60ml-20mg.jpg",
     "juice-brew-house-brew-house-30ml-cafe-del-latte-20mg": "images/products/juice/brew-house/brew-house/cafe-del-latte-30ml-20mg.jpg",
+    "juice-brew-house-brew-house-30ml-macchiato-20mg": "images/products/juice/brew-house/brew-house/macchiato-30ml-20mg.webp",
     "juice-brew-house-brew-house-30ml-mocha-mocha-20mg": "images/products/juice/brew-house/brew-house/mocha-mocha-30ml-20mg.jpg",
     "juice-brew-house-brew-house-30ml-sugar-rush-20mg": "images/products/juice/brew-house/brew-house/sugar-rush-30ml-20mg.webp",
     "juice-oro-oro-30ml-ancho-grape-20mg": "images/products/juice/oro/oro/ancho-grape-30ml-20mg.jpg",
@@ -881,6 +891,8 @@
     "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-kanzi-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/kanzi-30ml-20mg.webp",
     "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-mangabeys-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/mangabeys-30ml-20mg.png",
     "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-matata-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/matata-30ml-20mg.png",
+    "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-tropika-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/tropika-30ml-20mg.webp",
+    "juice-twelve-monkeys-twelve-monkeys-iced-salts-30ml-jungle-secrets-20mg": "images/products/juice/twelve-monkeys/twelve-monkeys-iced-salts/jungle-secrets-30ml-20mg.webp",
     "other-smok-devices-vape-devices-nord-6": "images/products/other/smok/devices/nord-6-vape-devices.jpg",
     "other-smok-devices-vape-devices-nord-5": "images/products/other/smok/devices/nord-5-vape-devices.webp",
     "other-smok-devices-vape-devices-ipx-80": "images/products/other/smok/devices/ipx-80-vape-devices.webp",
@@ -947,7 +959,46 @@
     "juice-lemon-drop-lemon-drop-salt-nic-30ml-strawberry-kiwi-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/strawberry-kiwi.webp",
     "juice-lemon-drop-lemon-drop-salt-nic-30ml-watermelon-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/watermelon.webp",
     "juice-lemon-drop-lemon-drop-salt-nic-30ml-white-grape-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/white-grape.webp",
-    "juice-lemon-drop-lemon-drop-salt-nic-30ml-wild-berry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/wild-berry.jpg"
+    "juice-lemon-drop-lemon-drop-salt-nic-30ml-wild-berry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic-30ml/wild-berry.jpg",
+    "juice-flavour-drop-flavour-drop-60ml-classic-ice-6mg": "images/products/juice/flavour-drop/flavour-drop/classic-ice-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-cherry-burst-ice-6mg": "images/products/juice/flavour-drop/flavour-drop/cherry-burst-ice-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-extreme-mint-6mg": "images/products/juice/flavour-drop/flavour-drop/extreme-mint-60ml-3mg.jpg",
+    "juice-flavour-drop-flavour-drop-60ml-frozen-pineapple-6mg": "images/products/juice/flavour-drop/flavour-drop/frozen-pineapple-60ml-3mg.jpg",
+    "juice-flavour-drop-flavour-drop-60ml-frozen-clouds-strawberry-raspberry-6mg": "images/products/juice/flavour-drop/flavour-drop/frozen-clouds-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-moon-rocket-blue-razz-cherry-lemon-6mg": "images/products/juice/flavour-drop/flavour-drop/moon-rocket-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-sour-blue-razz-6mg": "images/products/juice/flavour-drop/flavour-drop/icy-blue-razz-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-strawnana-chill-6mg": "images/products/juice/flavour-drop/flavour-drop/strawnana-chill-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-strawberry-kiwi-ice-6mg": "images/products/juice/flavour-drop/flavour-drop/strawberry-kiwi-ice-60ml-3mg.png",
+    "juice-flavour-drop-flavour-drop-60ml-watermelon-honeydew-ice-6mg": "images/products/juice/flavour-drop/flavour-drop/watermelon-honeydew-ice-60ml-3mg.png",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-blue-razz-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/blue-raspberry-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-banana-20mg": "images/products/juice/lemon-drop/lemon-drop-bold-50/banana-30ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-blood-orange-20mg": "images/products/juice/lemon-drop/lemon-drop-bold-50/blood-orange-30ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-grape-20mg": "images/products/juice/lemon-drop/lemon-drop-bold-50/grape-30ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-mango-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/mango-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-peach-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/peach-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-punch-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/punch-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-pink-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/pink-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-strawberry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/strawberry-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-wild-berry-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/wild-berry-60ml-20mg.webp",
+    "juice-lemon-drop-lemon-drop-bold-50-30ml-watermelon-20mg": "images/products/juice/lemon-drop/lemon-drop-salt-nic/watermelon-60ml-20mg.webp",
+    "juice-crave-crave-salts-30ml-moo-moo-20mg": "images/products/juice/crave/crave-salts/moo-moo-30ml-20mg.webp",
+    "juice-crave-crave-salts-30ml-crunch-20mg": "images/products/juice/crave/crave-salts/crunch-30ml-20mg.webp",
+    "juice-crave-crave-salts-30ml-cinna-20mg": "images/products/juice/crave/crave-salts/cinna-30ml-20mg.webp",
+    "juice-crave-crave-salts-30ml-vanilla-20mg": "images/products/juice/crave/crave-salts/vanilla-30ml-20mg.webp",
+    "juice-salt-nkd-salt-nkd-30ml-mint-20mg": "images/products/juice/salt-nkd/salt-nkd/mint-30ml-20mg.webp",
+    "juice-salt-nkd-salt-nkd-30ml-euro-gold-20mg": "images/products/juice/salt-nkd/salt-nkd/euro-gold-30ml-20mg.webp",
+    "juice-salt-nkd-salt-nkd-30ml-american-patriots-20mg": "images/products/juice/salt-nkd/salt-nkd/american-patriots-30ml-20mg.webp",
+    "juice-suavae-suavae-salts-30ml-ice-20mg": "images/products/juice/suavae/suavae-salts/ice-30ml-20mg.webp",
+    "juice-suavae-suavae-salts-30ml-flavourless-20mg": "images/products/juice/suavae/suavae-salts/flavourless-30ml-20mg.webp",
+    "juice-suavae-suavae-salts-30ml-flavourless-bold-50-20mg": "images/products/juice/suavae/suavae-salts/flavourless-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-apple-grape-20mg": "images/products/juice/banana-bang/banana-bang-salts/apple-grape-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-lemon-lime-20mg": "images/products/juice/banana-bang/banana-bang-salts/lemon-lime-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-blueberry-raspberry-20mg": "images/products/juice/banana-bang/banana-bang-salts/blueberry-raspberry-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-kiwi-strawberry-20mg": "images/products/juice/banana-bang/banana-bang-salts/kiwi-strawberry-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-pineapple-coconut-20mg": "images/products/juice/banana-bang/banana-bang-salts/pineapple-coconut-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-peach-mango-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-mango-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-strawberry-orange-20mg": "images/products/juice/banana-bang/banana-bang-salts/strawberry-orange-30ml-20mg.webp",
+    "juice-banana-bang-banana-bang-salts-30ml-peach-pineapple-20mg": "images/products/juice/banana-bang/banana-bang-salts/peach-pineapple-30ml-20mg.webp"
   },
   "inventory": {
     "disposables": {
@@ -4166,7 +4217,7 @@
           ]
         },
         {
-          "model": "Flavour Beast Unleashed Cravin Salts",
+          "model": "Flavour Beast Cravin Series Salts",
           "size": "30mL",
           "flavours": [
             {
@@ -4178,13 +4229,7 @@
               "flavour": "Strawberry Chill",
               "nicotine": "20mg",
               "ice": true
-            }
-          ]
-        },
-        {
-          "model": "Flavour Beast Cravin Series Salts",
-          "size": "30mL",
-          "flavours": [
+            },
             {
               "flavour": "Pistachio Dream",
               "nicotine": "20mg",
@@ -4194,6 +4239,16 @@
               "flavour": "Strawberry Dream Crunch",
               "nicotine": "20mg",
               "ice": false
+            },
+            {
+              "flavour": "Birthday Confetti",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Loco Cocoa Latte Ice",
+              "nicotine": "20mg",
+              "ice": true
             }
           ]
         }
@@ -4586,6 +4641,67 @@
               "ice": false
             }
           ]
+        },
+        {
+          "model": "Lemon Drop Bold 50",
+          "size": "30mL",
+          "flavours": [
+            {
+              "flavour": "Blue Razz",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Banana",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blood Orange",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Grape",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Mango",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Peach",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Punch",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Pink",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Wild Berry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Watermelon",
+              "nicotine": "20mg",
+              "ice": false
+            }
+          ]
         }
       ],
       "Flavour Drop": [
@@ -4615,16 +4731,11 @@
             },
             {
               "flavour": "Extreme Mint",
-              "nicotine": "0mg",
-              "ice": true
-            },
-            {
-              "flavour": "Extreme Mint",
               "nicotine": "3mg",
               "ice": true
             },
             {
-              "flavour": "Frozen Clouds",
+              "flavour": "Frozen Clouds (Strawberry Raspberry)",
               "nicotine": "3mg",
               "ice": true
             },
@@ -4644,7 +4755,7 @@
               "ice": true
             },
             {
-              "flavour": "Moon Rocket",
+              "flavour": "Moon Rocket (Blue Razz Cherry Lemon)",
               "nicotine": "3mg",
               "ice": false
             },
@@ -4674,6 +4785,56 @@
               "ice": true
             },
             {
+              "flavour": "Classic Ice",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Cherry Burst Ice",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Extreme Mint",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Frozen Pineapple",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Frozen Clouds (Strawberry Raspberry)",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Moon Rocket (Blue Razz Cherry Lemon)",
+              "nicotine": "6mg",
+              "ice": false
+            },
+            {
+              "flavour": "Sour Blue Razz",
+              "nicotine": "6mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawnana Chill",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Strawberry Kiwi Ice",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
+              "flavour": "Watermelon Honeydew Ice",
+              "nicotine": "6mg",
+              "ice": true
+            },
+            {
               "flavour": "Banana Breeze",
               "nicotine": "20mg",
               "ice": false
@@ -4684,12 +4845,12 @@
               "ice": false
             },
             {
-              "flavour": "Frozen Belts",
+              "flavour": "Frozen Belts (Strawberry Lime)",
               "nicotine": "20mg",
               "ice": true
             },
             {
-              "flavour": "Frozen Clouds",
+              "flavour": "Frozen Clouds (Strawberry Raspberry)",
               "nicotine": "20mg",
               "ice": true
             },
@@ -4699,7 +4860,7 @@
               "ice": true
             },
             {
-              "flavour": "Moon Rocket",
+              "flavour": "Moon Rocket (Blue Razz Cherry Lemon)",
               "nicotine": "20mg",
               "ice": false
             },
@@ -4738,6 +4899,11 @@
             },
             {
               "flavour": "Sugar Rush",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Macchiato",
               "nicotine": "20mg",
               "ice": false
             }
@@ -4834,6 +5000,138 @@
               "flavour": "Matata",
               "nicotine": "20mg",
               "ice": true
+            },
+            {
+              "flavour": "Tropika",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Jungle Secrets",
+              "nicotine": "20mg",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Crave": [
+        {
+          "model": "Crave Salts",
+          "size": "30mL",
+          "flavours": [
+            {
+              "flavour": "Moo Moo",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Crunch",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Cinna",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Vanilla",
+              "nicotine": "20mg",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Salt NKD": [
+        {
+          "model": "Salt NKD",
+          "size": "30mL",
+          "flavours": [
+            {
+              "flavour": "Mint",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Euro Gold",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "American Patriots",
+              "nicotine": "20mg",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Suavae": [
+        {
+          "model": "Suavae Salts",
+          "size": "30mL",
+          "flavours": [
+            {
+              "flavour": "Ice",
+              "nicotine": "20mg",
+              "ice": true
+            },
+            {
+              "flavour": "Flavourless",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Flavourless Bold 50",
+              "nicotine": "20mg",
+              "ice": false
+            }
+          ]
+        }
+      ],
+      "Banana Bang": [
+        {
+          "model": "Banana Bang Salts",
+          "size": "30mL",
+          "flavours": [
+            {
+              "flavour": "Apple Grape",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Lemon Lime",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Blueberry Raspberry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Kiwi Strawberry",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Pineapple Coconut",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Mango",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Strawberry Orange",
+              "nicotine": "20mg",
+              "ice": false
+            },
+            {
+              "flavour": "Peach Pineapple",
+              "nicotine": "20mg",
+              "ice": false
             }
           ]
         }
